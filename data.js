@@ -601,6 +601,10 @@ async function pollEspnOnce() {
   try { renderWeekHeader(data); } catch (e) { console.error(e); }
   try { renderSOS(data); } catch (e) { console.error(e); }
   try { renderSeasonTable(data); } catch (e) { console.error(e); }
+  try { renderSeasonResults(data); } catch (e) { console.error(e); }
+  try { renderPlayoffPath(data); } catch (e) { console.error(e); }
+  try { renderPowerRankings(data); } catch (e) { console.error(e); }
+  try { renderScheduleSwap(data); } catch (e) { console.error(e); }
 
   /*
    * Tell the page a poll landed. index.html's Head-to-Head matrix listens for
@@ -1308,6 +1312,585 @@ function renderWeek1Results(data) {
 }
 
 /* ===========================================================================
+ * PATH TO THE PLAYOFFS
+ *
+ * Two questions, answered separately because they are different questions:
+ *
+ *   DETERMINISTIC  — what is still arithmetically possible? Win out and you
+ *                    finish on X. Lose out and you finish on Y. If your best
+ *                    case cannot catch the sixth seed's worst case, you are
+ *                    mathematically out, and that is a fact rather than a
+ *                    projection.
+ *   PROBABILISTIC  — given how everyone actually scores, how often do you make
+ *                    it? Monte Carlo over the remaining fixtures, each team
+ *                    drawn from its own season mean and standard deviation,
+ *                    so a volatile team gets credit for its upside.
+ *
+ * Seeding follows the league's rule: record first, points-for as the
+ * tiebreaker. Six of twelve advance.
+ * =========================================================================== */
+const PLAYOFF_SPOTS = 6;
+
+function computePlayoffPath(data, sims) {
+  const live = data.live || {};
+  const season = live.season;
+  const sched = (live.fullSchedule && live.fullSchedule.length)
+    ? live.fullSchedule : (live.seasonMatchups || []);
+  const reg = sched.filter((g) => (g.playoffTierType || "NONE") === "NONE");
+  if (!reg.length) return null;
+  const done = reg.filter((g) => g.winner && g.winner !== "UNDECIDED");
+  const left = reg.filter((g) => !g.winner || g.winner === "UNDECIDED");
+  if (!done.length) return null;
+
+  const teams = [...new Set(done.flatMap((g) => [g.homeTeamId, g.awayTeamId]))];
+  const rec = {}, scores = {};
+  teams.forEach((t) => { rec[t] = { w: 0, l: 0, pf: 0 }; scores[t] = []; });
+  done.forEach((g) => {
+    rec[g.homeTeamId].pf += g.homeScore; rec[g.awayTeamId].pf += g.awayScore;
+    scores[g.homeTeamId].push(g.homeScore); scores[g.awayTeamId].push(g.awayScore);
+    if (g.homeScore > g.awayScore) { rec[g.homeTeamId].w++; rec[g.awayTeamId].l++; }
+    else if (g.homeScore < g.awayScore) { rec[g.awayTeamId].w++; rec[g.homeTeamId].l++; }
+  });
+
+  const mean = (a) => a.reduce((x, y) => x + y, 0) / a.length;
+  const mu = {}, sd = {};
+  teams.forEach((t) => {
+    mu[t] = mean(scores[t]);
+    const m = mu[t];
+    sd[t] = scores[t].length > 1
+      ? Math.sqrt(mean(scores[t].map((s) => (s - m) * (s - m)))) : 20;
+  });
+
+  const gamesLeft = {}; teams.forEach((t) => { gamesLeft[t] = 0; });
+  left.forEach((g) => { gamesLeft[g.homeTeamId]++; gamesLeft[g.awayTeamId]++; });
+
+  // ---- deterministic envelope -------------------------------------------
+  const envelope = {};
+  teams.forEach((t) => {
+    envelope[t] = { maxW: rec[t].w + gamesLeft[t], minW: rec[t].w };
+  });
+  // The sixth seed's floor: the 6th-best "minimum wins" across the league.
+  const floors = teams.map((t) => envelope[t].minW).sort((a, b) => b - a);
+  const sixthFloor = floors[PLAYOFF_SPOTS - 1] ?? 0;
+  const ceilings = teams.map((t) => envelope[t].maxW).sort((a, b) => b - a);
+  const sixthCeiling = ceilings[PLAYOFF_SPOTS - 1] ?? 0;
+
+  // ---- Monte Carlo -------------------------------------------------------
+  const N = sims || 20000;
+  let seed = 20261202;
+  const rnd = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
+  const gauss = () => {
+    const u = rnd() || 1e-9, v = rnd();
+    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+  };
+  const made = {}, seedSum = {}, byeCount = {};
+  teams.forEach((t) => { made[t] = 0; seedSum[t] = 0; byeCount[t] = 0; });
+
+  for (let i = 0; i < N; i++) {
+    const w = {}, pf = {};
+    teams.forEach((t) => { w[t] = rec[t].w; pf[t] = rec[t].pf; });
+    left.forEach((g) => {
+      const hs = mu[g.homeTeamId] + gauss() * sd[g.homeTeamId];
+      const as = mu[g.awayTeamId] + gauss() * sd[g.awayTeamId];
+      pf[g.homeTeamId] += hs; pf[g.awayTeamId] += as;
+      if (hs >= as) w[g.homeTeamId]++; else w[g.awayTeamId]++;
+    });
+    const order = teams.slice().sort((a, b) => (w[b] - w[a]) || (pf[b] - pf[a]));
+    order.forEach((t, idx) => {
+      seedSum[t] += idx + 1;
+      if (idx < PLAYOFF_SPOTS) made[t]++;
+      if (idx < 2) byeCount[t]++;   // top two typically get a first-round bye
+    });
+  }
+
+  const rows = teams.map((t) => ({
+    teamId: t, w: rec[t].w, l: rec[t].l, pf: rec[t].pf,
+    gamesLeft: gamesLeft[t],
+    maxW: envelope[t].maxW, minW: envelope[t].minW,
+    odds: made[t] / N, avgSeed: seedSum[t] / N, byeOdds: byeCount[t] / N,
+    ppg: mu[t], sd: sd[t],
+    // Clinched if even losing out keeps you ahead of the 6th-place ceiling;
+    // eliminated if winning out cannot reach the 6th-place floor.
+    clinched: envelope[t].minW > sixthCeiling
+      || (made[t] / N) >= 0.9995,
+    eliminated: envelope[t].maxW < sixthFloor || (made[t] / N) <= 0.0005,
+  })).sort((a, b) => (b.odds - a.odds) || (b.w - a.w) || (b.pf - a.pf));
+
+  return { season, rows, gamesRemaining: left.length,
+    weeksLeft: [...new Set(left.map((g) => g.matchupPeriodId))].sort((a, b) => a - b),
+    spots: PLAYOFF_SPOTS, sims: N,
+    remainingByTeam: (() => {
+      const m = {}; teams.forEach((t) => { m[t] = []; });
+      left.sort((a, b) => a.matchupPeriodId - b.matchupPeriodId).forEach((g) => {
+        m[g.homeTeamId].push({ wk: g.matchupPeriodId, opp: g.awayTeamId });
+        m[g.awayTeamId].push({ wk: g.matchupPeriodId, opp: g.homeTeamId });
+      });
+      return m;
+    })() };
+}
+
+function renderPlayoffPath(data) {
+  const el = document.getElementById("playoff-path");
+  if (!el) return;
+  const p = computePlayoffPath(data);
+  if (!p) {
+    el.innerHTML = '<p class="note" style="border:none;padding-left:0">'
+      + "The playoff picture appears once games have been played.</p>";
+    return;
+  }
+  const nameAt = data.managerNameAt;
+  const nm = (id) => escHtml(nameAt(id, p.season));
+  const pct = (v) => v >= 0.9995 ? "&gt;99.9%" : v <= 0.0005 ? "&lt;0.1%"
+    : (v * 100).toFixed(1) + "%";
+
+  const rows = p.rows.map((r, i) => {
+    const cut = i === p.spots
+      ? `<div class="pp-cut"><span>Playoff cut &mdash; top ${p.spots}</span></div>` : "";
+    const state = r.clinched ? '<span class="pp-tag in">Clinched</span>'
+      : r.eliminated ? '<span class="pp-tag out">Eliminated</span>'
+      : r.odds >= 0.75 ? '<span class="pp-tag likely">Strong</span>'
+      : r.odds >= 0.35 ? '<span class="pp-tag bubble">Bubble</span>'
+      : '<span class="pp-tag longshot">Long shot</span>';
+    const rem = (p.remainingByTeam[r.teamId] || [])
+      .map((g) => `wk${g.wk} ${nm(g.opp)}`).join(" &middot; ") || "&mdash;";
+    return cut + `<div class="pp-row${i < p.spots ? "" : " out"}">
+      <span class="pp-rank">${i + 1}</span>
+      <span class="pp-mgr">${nm(r.teamId)}</span>
+      <span class="pp-rec">${r.w}&ndash;${r.l}</span>
+      <span class="pp-bar"><span class="pp-fill" style="width:${Math.round(r.odds * 100)}%"></span></span>
+      <span class="pp-odds">${pct(r.odds)}</span>
+      <span class="pp-range">${r.minW}&ndash;${r.maxW}</span>
+      <span class="pp-seed">${r.avgSeed.toFixed(1)}</span>
+      <span class="pp-state">${state}</span>
+      <span class="pp-rem">${rem}</span>
+    </div>`;
+  }).join("");
+
+  const bubble = p.rows.filter((r) => !r.clinched && !r.eliminated);
+  const inCount = p.rows.filter((r) => r.clinched).length;
+  const outCount = p.rows.filter((r) => r.eliminated).length;
+
+  el.innerHTML = `<div class="pp-head">${p.weeksLeft.length} week${p.weeksLeft.length === 1 ? "" : "s"}`
+    + ` left &middot; ${p.gamesRemaining} games &middot; ${p.sims.toLocaleString()} simulations`
+    + freshnessLabel() + `</div>
+    <div class="pp-list">
+      <div class="pp-row head"><span class="pp-rank">#</span><span class="pp-mgr">Manager</span>
+        <span class="pp-rec">W&ndash;L</span><span class="pp-bar"></span>
+        <span class="pp-odds">Make</span><span class="pp-range">Win Range</span>
+        <span class="pp-seed">Avg Seed</span><span class="pp-state">Status</span>
+        <span class="pp-rem">Remaining</span></div>
+      ${rows}
+    </div>
+    <p class="note"><strong>Win Range</strong> is arithmetic, not a projection: lose out
+    and win out. <strong>Make</strong> comes from ${p.sims.toLocaleString()} simulations of
+    the remaining ${p.gamesRemaining} games, each team drawn from its own scoring average
+    and volatility &mdash; so a wild team gets credit for its ceiling.
+    ${inCount ? `<strong>${inCount}</strong> clinched. ` : ""}
+    ${outCount ? `<strong>${outCount}</strong> eliminated. ` : ""}
+    <strong>${bubble.length}</strong> still live for
+    ${p.spots - inCount} remaining spot${p.spots - inCount === 1 ? "" : "s"}.
+    Seeding is record first, points-for as the tiebreaker.</p>`;
+}
+
+/* ===========================================================================
+ * SCHEDULE SWAP — "what would your record be with his schedule?"
+ *
+ * Fantasy records are badly polluted by who you happened to draw each week.
+ * The all-play column on the standings hints at it; this answers it directly.
+ *
+ * For manager M running manager S's schedule: in each week, take the opponent
+ * S actually faced and compare M's real score that week against that
+ * opponent's real score. One wrinkle that has to be handled or the whole
+ * table is subtly wrong: when S's opponent in some week IS M, M cannot play
+ * himself, so he inherits S as the opponent instead. Every manager therefore
+ * plays exactly the same number of games under every schedule.
+ *
+ * The diagonal is each manager's real record, which doubles as a correctness
+ * check — if the diagonal doesn't reproduce the actual standings, the
+ * calculation is broken.
+ * =========================================================================== */
+function computeScheduleSwap(data) {
+  const live = data.live || {};
+  const season = live.season;
+  const played = (live.seasonMatchups || []).filter((g) =>
+    (g.playoffTierType || "NONE") === "NONE" && g.winner && g.winner !== "UNDECIDED");
+  if (!played.length) return null;
+
+  // week -> teamId -> score, and week -> teamId -> opponentId
+  const score = {}, opp = {};
+  played.forEach((g) => {
+    const w = g.matchupPeriodId;
+    (score[w] = score[w] || {})[g.homeTeamId] = g.homeScore;
+    score[w][g.awayTeamId] = g.awayScore;
+    (opp[w] = opp[w] || {})[g.homeTeamId] = g.awayTeamId;
+    opp[w][g.awayTeamId] = g.homeTeamId;
+  });
+  const weeks = Object.keys(score).map(Number).sort((a, b) => a - b);
+  const teams = [...new Set(played.flatMap((g) => [g.homeTeamId, g.awayTeamId]))]
+    .sort((a, b) => a - b);
+
+  const grid = {};
+  teams.forEach((m) => {
+    grid[m] = {};
+    teams.forEach((s) => {
+      let w = 0, l = 0, t = 0;
+      weeks.forEach((wk) => {
+        const mine = score[wk][m];
+        if (mine == null) return;
+        let o = opp[wk][s];
+        if (o == null) return;
+        if (o === m) o = s;             // can't play yourself — inherit the owner
+        const theirs = score[wk][o];
+        if (theirs == null) return;
+        if (mine > theirs) w++; else if (mine < theirs) l++; else t++;
+      });
+      grid[m][s] = { w, l, t };
+    });
+  });
+
+  // Actual record, straight from the games, to validate the diagonal.
+  const actual = {};
+  teams.forEach((m) => { actual[m] = { w: 0, l: 0, t: 0 }; });
+  played.forEach((g) => {
+    const h = actual[g.homeTeamId], a = actual[g.awayTeamId];
+    if (g.homeScore === g.awayScore) { h.t++; a.t++; }
+    else if (g.homeScore > g.awayScore) { h.w++; a.l++; }
+    else { a.w++; h.l++; }
+  });
+  let diagonalOk = true;
+  teams.forEach((m) => {
+    const d = grid[m][m], a = actual[m];
+    if (d.w !== a.w || d.l !== a.l) diagonalOk = false;
+  });
+
+  // Best and worst schedule each manager could have had.
+  const rows = teams.map((m) => {
+    const runs = teams.map((s) => ({ s, ...grid[m][s] }));
+    runs.sort((x, y) => (y.w - x.w) || (x.l - y.l));
+    const best = runs[0], worst = runs[runs.length - 1];
+    const avg = runs.reduce((a, r) => a + r.w, 0) / runs.length;
+    return { teamId: m, actual: actual[m], best, worst, avgWins: avg,
+      luck: actual[m].w - avg };
+  });
+  rows.sort((a, b) => (b.actual.w - a.actual.w) || (b.luck - a.luck));
+
+  return { teams, grid, rows, weeks: weeks.length, season, diagonalOk };
+}
+
+function renderScheduleSwap(data) {
+  const el = document.getElementById("schedule-swap");
+  if (!el) return;
+  const s = computeScheduleSwap(data);
+  if (!s) {
+    el.innerHTML = '<p class="note" style="border:none;padding-left:0">'
+      + "This table appears once games have been played.</p>";
+    return;
+  }
+  const nameAt = data.managerNameAt;
+  const short = (id) => escHtml(nameAt(id, s.season)).split(" ").pop();
+
+  const head = `<div class="sw-row head"><span class="sw-mgr">Record with &rarr;</span>`
+    + s.teams.map((t) => `<span class="sw-c">${short(t)}</span>`).join("")
+    + `<span class="sw-c sw-sum">Best</span><span class="sw-c sw-sum">Worst</span></div>`;
+
+  const body = s.rows.map((r) => {
+    const cells = s.teams.map((t) => {
+      const g = s.grid[r.teamId][t];
+      const own = t === r.teamId;
+      const d = g.w - r.actual.w;
+      const cls = own ? " own" : d > 0 ? " up" : d < 0 ? " down" : "";
+      return `<span class="sw-c${cls}" title="${escHtml(nameAt(r.teamId, s.season))} with `
+        + `${escHtml(nameAt(t, s.season))}'s schedule: ${g.w}-${g.l}">${g.w}&ndash;${g.l}</span>`;
+    }).join("");
+    return `<div class="sw-row">
+      <span class="sw-mgr">${escHtml(nameAt(r.teamId, s.season))}
+        <b>${r.actual.w}&ndash;${r.actual.l}</b></span>
+      ${cells}
+      <span class="sw-c sw-sum">${r.best.w}&ndash;${r.best.l}</span>
+      <span class="sw-c sw-sum">${r.worst.w}&ndash;${r.worst.l}</span>
+    </div>`;
+  }).join("");
+
+  // Who gained and lost most from their own draw.
+  const byLuck = s.rows.slice().sort((a, b) => b.luck - a.luck);
+  const lucky = byLuck[0], unlucky = byLuck[byLuck.length - 1];
+  const swing = s.rows.map((r) => ({ ...r, range: r.best.w - r.worst.w }))
+    .sort((a, b) => b.range - a.range)[0];
+
+  el.innerHTML = `<div class="sw-head">${s.season} &middot; through ${s.weeks} weeks`
+    + ` &middot; every manager under every schedule${freshnessLabel()}</div>`
+    + `<div class="sw-wrap"><div class="sw-grid">${head}${body}</div></div>`
+    + `<p class="note">Read across: <strong>${escHtml(nameAt(s.rows[0].teamId, s.season))}</strong>'s
+      row is his record playing each manager's schedule. The shaded diagonal is his real
+      record. <span class="sw-key up">Green</span> means that schedule would have been kinder
+      than his own, <span class="sw-key down">red</span> harsher.
+      <strong>${escHtml(nameAt(lucky.teamId, s.season))}</strong> gained the most from his draw
+      (${lucky.actual.w} wins vs ${lucky.avgWins.toFixed(1)} average across all schedules);
+      <strong>${escHtml(nameAt(unlucky.teamId, s.season))}</strong> lost the most
+      (${unlucky.actual.w} vs ${unlucky.avgWins.toFixed(1)}).
+      <strong>${escHtml(nameAt(swing.teamId, s.season))}</strong> is the most
+      schedule-dependent &mdash; ${swing.worst.w} to ${swing.best.w} wins depending on
+      whose slate he runs.</p>`
+    + (s.diagonalOk ? "" : '<p class="note" style="border-left-color:#B3261E">'
+        + "<strong>Check failed:</strong> the diagonal does not reproduce the real standings, "
+        + "so this table is not trustworthy. Treat it as broken rather than surprising.</p>");
+}
+
+/* ===========================================================================
+ * WEEKLY POWER RANKINGS
+ *
+ * Record alone is a bad ranking in a league where a third of outcomes are the
+ * schedule. This blends three things that are all visible and checkable, and
+ * shows the components so nobody has to take the number on faith:
+ *
+ *   50%  all-play win rate to date  — how you'd do against the whole league
+ *   30%  season points per game     — sustained scoring
+ *   20%  last three weeks PPG       — current form
+ *
+ * Each component is converted to a 0-100 scale across the league that week,
+ * so the blend is of like with like. Recomputed from scratch for every week,
+ * which is what makes the movement column meaningful.
+ * =========================================================================== */
+function computePowerRankings(data) {
+  const live = data.live || {};
+  const season = live.season;
+  const played = (live.seasonMatchups || []).filter((g) =>
+    (g.playoffTierType || "NONE") === "NONE" && g.winner && g.winner !== "UNDECIDED");
+  if (!played.length) return null;
+
+  const byWeek = {};
+  played.forEach((g) => {
+    (byWeek[g.matchupPeriodId] = byWeek[g.matchupPeriodId] || []).push(g);
+  });
+  const weeks = Object.keys(byWeek).map(Number).sort((a, b) => a - b);
+  const teams = [...new Set(played.flatMap((g) => [g.homeTeamId, g.awayTeamId]))];
+
+  const scale = (vals) => {
+    const lo = Math.min(...vals), hi = Math.max(...vals);
+    return (v) => (hi === lo ? 50 : ((v - lo) / (hi - lo)) * 100);
+  };
+
+  const snapshots = weeks.map((upto) => {
+    const upToWeeks = weeks.filter((w) => w <= upto);
+    const scores = {}, apw = {}, apl = {};
+    teams.forEach((t) => { scores[t] = []; apw[t] = 0; apl[t] = 0; });
+    upToWeeks.forEach((w) => {
+      const wk = [];
+      byWeek[w].forEach((g) => {
+        wk.push([g.homeTeamId, g.homeScore], [g.awayTeamId, g.awayScore]);
+        scores[g.homeTeamId].push(g.homeScore);
+        scores[g.awayTeamId].push(g.awayScore);
+      });
+      wk.forEach(([id, pts]) => wk.forEach(([oid, opts]) => {
+        if (id === oid) return;
+        if (pts > opts) apw[id]++; else if (pts < opts) apl[id]++;
+      }));
+    });
+    const live3 = {};
+    teams.forEach((t) => {
+      const last = scores[t].slice(-3);
+      live3[t] = last.length ? last.reduce((a, b) => a + b, 0) / last.length : 0;
+    });
+    const ppg = {};
+    teams.forEach((t) => {
+      ppg[t] = scores[t].length ? scores[t].reduce((a, b) => a + b, 0) / scores[t].length : 0;
+    });
+    const apPct = {};
+    teams.forEach((t) => {
+      const n = apw[t] + apl[t]; apPct[t] = n ? apw[t] / n : 0;
+    });
+    const sAp = scale(teams.map((t) => apPct[t]));
+    const sPpg = scale(teams.map((t) => ppg[t]));
+    const s3 = scale(teams.map((t) => live3[t]));
+    const rows = teams.map((t) => ({
+      teamId: t,
+      power: 0.5 * sAp(apPct[t]) + 0.3 * sPpg(ppg[t]) + 0.2 * s3(live3[t]),
+      apPct: apPct[t], apW: apw[t], apL: apl[t], ppg: ppg[t], last3: live3[t],
+    })).sort((a, b) => b.power - a.power);
+    rows.forEach((r, i) => { r.rank = i + 1; });
+    return { week: upto, rows };
+  });
+
+  // Attach movement vs the previous week.
+  snapshots.forEach((snap, i) => {
+    if (!i) { snap.rows.forEach((r) => { r.move = 0; r.prev = null; }); return; }
+    const prev = {};
+    snapshots[i - 1].rows.forEach((r) => { prev[r.teamId] = r.rank; });
+    snap.rows.forEach((r) => {
+      r.prev = prev[r.teamId] ?? null;
+      r.move = r.prev == null ? 0 : r.prev - r.rank;
+    });
+  });
+
+  return { season, weeks, snapshots, latest: snapshots[snapshots.length - 1] };
+}
+
+function renderPowerRankings(data) {
+  const el = document.getElementById("power-rankings");
+  if (!el) return;
+  const p = computePowerRankings(data);
+  if (!p) {
+    el.innerHTML = '<p class="note" style="border:none;padding-left:0">'
+      + "Power rankings appear once games have been played.</p>";
+    return;
+  }
+  const nameAt = data.managerNameAt;
+  const L = p.latest;
+  const arrow = (m) => m > 0 ? `<span class="pr-up">&#9650;${m}</span>`
+    : m < 0 ? `<span class="pr-down">&#9660;${-m}</span>`
+    : `<span class="pr-flat">&ndash;</span>`;
+
+  const rows = L.rows.map((r) => `<div class="pr-row">
+      <span class="pr-rank">${r.rank}</span>
+      <span class="pr-move">${arrow(r.move)}</span>
+      <span class="pr-mgr">${escHtml(nameAt(r.teamId, p.season))}</span>
+      <span class="pr-bar"><span class="pr-fill" style="width:${Math.max(2, r.power).toFixed(0)}%"></span></span>
+      <span class="pr-score">${r.power.toFixed(1)}</span>
+      <span class="pr-c">${r.apW}&ndash;${r.apL}</span>
+      <span class="pr-c">${r.ppg.toFixed(1)}</span>
+      <span class="pr-c">${r.last3.toFixed(1)}</span>
+    </div>`).join("");
+
+  const risers = L.rows.filter((r) => r.move > 0).sort((a, b) => b.move - a.move)[0];
+  const fallers = L.rows.filter((r) => r.move < 0).sort((a, b) => a.move - b.move)[0];
+
+  el.innerHTML = `<div class="pr-head">Week ${L.week} &middot; recomputed from scratch each week`
+    + freshnessLabel() + `</div>
+    <div class="pr-list">
+      <div class="pr-row head"><span class="pr-rank">#</span><span class="pr-move"></span>
+        <span class="pr-mgr">Manager</span><span class="pr-bar"></span>
+        <span class="pr-score">Power</span><span class="pr-c">All&ndash;Play</span>
+        <span class="pr-c">PPG</span><span class="pr-c">Last 3</span></div>
+      ${rows}
+    </div>
+    <p class="note">Power is <strong>50% all-play win rate</strong>, <strong>30% season
+    points per game</strong>, <strong>20% last-three-week scoring</strong>, each scaled
+    0&ndash;100 across the league so the pieces are comparable. The arrow is movement since
+    last week.${risers ? ` Biggest riser: <strong>${escHtml(nameAt(risers.teamId, p.season))}</strong>
+    (+${risers.move}).` : ""}${fallers ? ` Biggest faller:
+    <strong>${escHtml(nameAt(fallers.teamId, p.season))}</strong> (${fallers.move}).` : ""}</p>`;
+}
+
+/* ===========================================================================
+ * FULL-SEASON RESULTS
+ *
+ * The Schedule Book held fourteen hand-written preview cards with preseason
+ * betting lines and storylines — written in August, never updated, and
+ * carrying no results at all. Twelve weeks of actual football had happened
+ * and the page could not tell you a single final score.
+ *
+ * This renders every week from the live fixture list: real scores, winners,
+ * margins, and a short read on each week. The preview cards stay below as
+ * period colour; this is the record.
+ * =========================================================================== */
+function computeSeasonResults(data) {
+  const live = data.live || {};
+  const season = live.season;
+  const sched = (live.fullSchedule && live.fullSchedule.length)
+    ? live.fullSchedule
+    : (live.seasonMatchups || []);
+  const reg = sched.filter((g) => (g.playoffTierType || "NONE") === "NONE");
+  if (!reg.length) return null;
+
+  const byWeek = {};
+  reg.forEach((g) => { (byWeek[g.matchupPeriodId] = byWeek[g.matchupPeriodId] || []).push(g); });
+
+  const weeks = Object.keys(byWeek).map(Number).sort((a, b) => a - b).map((wk) => {
+    const games = byWeek[wk].map((g) => {
+      const done = !!(g.winner && g.winner !== "UNDECIDED");
+      const hs = g.homeScore || 0, as = g.awayScore || 0;
+      return { ...g, done, hs, as,
+        margin: done ? Math.abs(hs - as) : null,
+        total: done ? hs + as : null,
+        winnerId: !done ? null : (hs === as ? null : (hs > as ? g.homeTeamId : g.awayTeamId)),
+        loserId:  !done ? null : (hs === as ? null : (hs > as ? g.awayTeamId : g.homeTeamId)) };
+    });
+    const played = games.filter((g) => g.done);
+    let high = null, low = null, blowout = null, nailbiter = null;
+    played.forEach((g) => {
+      [[g.homeTeamId, g.hs], [g.awayTeamId, g.as]].forEach(([id, pts]) => {
+        if (!high || pts > high.pts) high = { teamId: id, pts };
+        if (!low || pts < low.pts) low = { teamId: id, pts };
+      });
+      if (!blowout || g.margin > blowout.margin) blowout = g;
+      if (!nailbiter || g.margin < nailbiter.margin) nailbiter = g;
+    });
+    return { week: wk, games, played: played.length, total: games.length,
+      high, low, blowout, nailbiter,
+      avg: played.length
+        ? played.reduce((a, g) => a + g.total, 0) / (played.length * 2) : null };
+  });
+
+  const complete = weeks.filter((w) => w.played === w.total && w.total > 0);
+  return { season, weeks,
+    lastComplete: complete.length ? complete[complete.length - 1].week : 0,
+    // Season-wide superlatives, for the header strip.
+    best: weeks.reduce((b, w) => (w.high && (!b || w.high.pts > b.pts))
+      ? { ...w.high, week: w.week } : b, null),
+    worst: weeks.reduce((b, w) => (w.low && (!b || w.low.pts < b.pts))
+      ? { ...w.low, week: w.week } : b, null),
+    biggest: weeks.reduce((b, w) => (w.blowout && (!b || w.blowout.margin > b.margin))
+      ? { ...w.blowout, week: w.week } : b, null),
+    closest: weeks.reduce((b, w) => (w.nailbiter && (!b || w.nailbiter.margin < b.margin))
+      ? { ...w.nailbiter, week: w.week } : b, null) };
+}
+
+function renderSeasonResults(data) {
+  const el = document.getElementById("season-results");
+  if (!el) return;
+  const s = computeSeasonResults(data);
+  if (!s) {
+    el.innerHTML = '<p class="note" style="border:none;padding-left:0">'
+      + "Results appear here as weeks are played.</p>";
+    return;
+  }
+  const nameAt = data.managerNameAt;
+  const nm = (id) => escHtml(nameAt(id, s.season));
+  const f = (v) => (v == null ? "&mdash;" : v.toFixed(2));
+  const curWeek = (data.live && data.live.currentMatchupPeriod) || s.lastComplete;
+
+  const weekBlocks = s.weeks.map((w) => {
+    const open = w.week === s.lastComplete || w.week === curWeek;
+    const rows = w.games.map((g) => {
+      const hw = g.winnerId === g.homeTeamId, aw = g.winnerId === g.awayTeamId;
+      return `<div class="fr-game${g.done ? "" : " pending"}">
+        <span class="fr-team${aw ? " win" : hw ? " lose" : ""}">${nm(g.awayTeamId)}</span>
+        <span class="fr-score${aw ? " win" : ""}">${g.done ? f(g.as) : "&ndash;"}</span>
+        <span class="fr-at">${g.done ? "FINAL" : "vs"}</span>
+        <span class="fr-score${hw ? " win" : ""}">${g.done ? f(g.hs) : "&ndash;"}</span>
+        <span class="fr-team fr-right${hw ? " win" : aw ? " lose" : ""}">${nm(g.homeTeamId)}</span>
+        <span class="fr-marg">${g.done ? (g.margin < 1 ? "&lt;1" : g.margin.toFixed(1)) : ""}</span>
+      </div>`;
+    }).join("");
+    const note = w.played
+      ? `<div class="fr-wknote">High <b>${nm(w.high.teamId)} ${w.high.pts.toFixed(2)}</b>`
+        + ` &middot; Low <b>${nm(w.low.teamId)} ${w.low.pts.toFixed(2)}</b>`
+        + ` &middot; Avg <b>${w.avg.toFixed(1)}</b>`
+        + (w.nailbiter && w.nailbiter.margin < 10
+            ? ` &middot; Closest <b>${w.nailbiter.margin.toFixed(2)}</b>` : "")
+        + `</div>` : "";
+    return `<details class="fr-week"${open ? " open" : ""}>
+      <summary><span class="fr-wk">Week ${w.week}</span>
+        <span class="fr-wkstate">${w.played === w.total ? "Complete"
+          : w.played ? `${w.played}/${w.total} final` : "Upcoming"}</span></summary>
+      <div class="fr-games">${rows}</div>${note}
+    </details>`;
+  }).join("");
+
+  const sup = (label, body) => `<div class="fr-sup"><span>${label}</span><b>${body}</b></div>`;
+  const strip = s.best ? `<div class="fr-strip">
+      ${sup("Highest Week", `${nm(s.best.teamId)} ${s.best.pts.toFixed(2)} <i>wk ${s.best.week}</i>`)}
+      ${sup("Lowest Week", `${nm(s.worst.teamId)} ${s.worst.pts.toFixed(2)} <i>wk ${s.worst.week}</i>`)}
+      ${sup("Biggest Blowout", `${s.biggest.margin.toFixed(1)} <i>wk ${s.biggest.week}</i>`)}
+      ${sup("Closest Game", `${s.closest.margin.toFixed(2)} <i>wk ${s.closest.week}</i>`)}
+    </div>` : "";
+
+  el.innerHTML = `<div class="fr-head">${s.season} &middot; Weeks 1&ndash;${s.weeks.length}`
+    + ` &middot; ${s.lastComplete} complete${freshnessLabel()}</div>`
+    + strip + `<div class="fr-list">${weekBlocks}</div>`;
+}
+
+/* ===========================================================================
  * CURRENT-SEASON STANDINGS
  *
  * The Manager Stats page was a hand-written 2023-2025 table and nothing else.
@@ -1678,6 +2261,10 @@ document.addEventListener("DOMContentLoaded", () => {
       renderWeekHeader(data);
       renderSOS(data);
       renderSeasonTable(data);
+      renderSeasonResults(data);
+      renderPlayoffPath(data);
+      renderPowerRankings(data);
+      renderScheduleSwap(data);
       startEspnPolling();   // upgrade from the 30-min snapshot to 45-second live
       renderRostersPage(data);
     })

@@ -1,0 +1,55 @@
+{
+  "_source": "Transcribed from the league's own trade map (built from ESPN trade screenshots), supplied 2026-12-02.",
+  "_why": "ESPN's API does NOT expose the contents of executed trades. All 473 TRADE line-items in the transaction log live inside CANCELED proposals; the 19 EXECUTED TRADE_ACCEPT records carry empty item arrays and their relatedTransactionId resolves to nothing the API returns. Reconstructing deals by diffing rosters week-to-week also found 23 deals and agreed on most, but it cannot tell a trade from a drop-then-claim, and it misses swaps where a player was traded and dropped inside the same scoring period. This file is therefore the authority.",
+  "_teamNames": {
+    "comment": "Managers renamed teams mid-season; the map uses the late-season names.",
+    "Beland Copemaxxing Canc...": "Jake Joyce",
+    "Joyce Copemaxxing Tuten": "Nick Carullo",
+    "Copemaxxing Fat Henry": "Aidan Goss",
+    "Nick's Nitty Team": "Nick Furnari",
+    "Curse of Ra": "Nick Hawkins",
+    "Flat Feet": "Drew Sanford",
+    "Fortnite Grinder": "Jojo Guarnaccia",
+    "Josh's Scary Team": "Josh Sweeney",
+    "Da Bears": "Joseph Lisa",
+    "For Puka": "Jalen Peretz",
+    "Team Dann": "Ryan Dann",
+    "Team Beland": "Brandon Beland"
+  },
+  "_teamIds": {
+    "Nick Carullo": 1, "Drew Sanford": 2, "Jake Joyce": 3, "Josh Sweeney": 4,
+    "Joseph Lisa": 5, "Jalen Peretz": 6, "Aidan Goss": 7, "Nick Hawkins": 8,
+    "Nick Furnari": 9, "Brandon Beland": 10, "Jojo Guarnaccia": 11, "Ryan Dann": 12
+  },
+  "_schema": "a/b are manager names; aGot/bGot are the players each RECEIVED. 'week' is filled in from the roster-diff cross-check where the two agree, else null.",
+  "trades": [
+    { "n": 1,  "a": "Jake Joyce",     "b": "Joseph Lisa",     "aGot": ["Malik Washington"], "bGot": ["Keenan Allen"], "week": null },
+    { "n": 2,  "a": "Nick Carullo",   "b": "Josh Sweeney",    "aGot": ["Makai Lemon"], "bGot": ["Denzel Boston"], "week": 2 },
+    { "n": 3,  "a": "Nick Carullo",   "b": "Jojo Guarnaccia", "aGot": ["Deebo Samuel Sr."], "bGot": ["Travis Kelce", "Baker Mayfield"], "week": 2 },
+    { "n": 4,  "a": "Nick Hawkins",   "b": "Josh Sweeney",    "aGot": ["Brock Bowers", "Dak Prescott"], "bGot": ["Sam LaPorta", "Rashod Bateman", "Zay Flowers"], "week": 3 },
+    { "n": 5,  "a": "Nick Carullo",   "b": "Ryan Dann",       "aGot": ["Ollie Gordon II"], "bGot": ["Bryce Young"], "week": 4 },
+    { "n": 6,  "a": "Jake Joyce",     "b": "Ryan Dann",       "aGot": ["Josh Jacobs"], "bGot": ["Zach Charbonnet"], "week": 4 },
+    { "n": 7,  "a": "Nick Carullo",   "b": "Jojo Guarnaccia", "aGot": ["Jacoby Brissett"], "bGot": ["Kirk Cousins"], "week": null },
+    { "n": 8,  "a": "Aidan Goss",     "b": "Nick Hawkins",    "aGot": ["Omarion Hampton", "Tre' Harris"], "bGot": ["Tony Pollard", "Kyle Monangai"], "week": 5 },
+    { "n": 9,  "a": "Josh Sweeney",   "b": "Nick Hawkins",    "aGot": ["Dak Prescott", "Mike Gesicki"], "bGot": ["Michael Mayer", "Marvin Harrison Jr."], "week": 6 },
+    { "n": 10, "a": "Jake Joyce",     "b": "Aidan Goss",      "aGot": ["Woody Marks", "Omarion Hampton"], "bGot": ["Emeka Egbuka"], "week": 6 },
+    { "n": 11, "a": "Nick Carullo",   "b": "Aidan Goss",      "aGot": ["Mark Andrews"], "bGot": ["DeMario Douglas"], "week": null },
+    { "n": 12, "a": "Nick Furnari",   "b": "Ryan Dann",       "aGot": ["Bryce Young"], "bGot": ["Tank Dell"], "week": 10 },
+    { "n": 13, "a": "Drew Sanford",   "b": "Nick Furnari",    "aGot": ["Malik Washington", "Josh Allen"], "bGot": ["Matthew Stafford", "Josh Downs", "Trey McBride"], "week": 10 },
+    { "n": 14, "a": "Nick Carullo",   "b": "Jake Joyce",      "aGot": ["Bo Nix", "Tutu Atwell"], "bGot": ["Malachi Fields", "J.J. McCarthy"], "week": 11 },
+    { "n": 15, "a": "Josh Sweeney",   "b": "Jalen Peretz",    "aGot": ["Mark Andrews", "Joe Burrow"], "bGot": ["Dak Prescott", "Jameson Williams", "Sam LaPorta", "Elic Ayomanor"], "week": 11 },
+    { "n": 16, "a": "Jalen Peretz",   "b": "Jojo Guarnaccia", "aGot": ["Emmett Johnson", "Blake Corum"], "bGot": ["Dak Prescott", "Jacory Croskey-Merritt"], "week": 12 },
+    { "n": 17, "a": "Drew Sanford",   "b": "Jalen Peretz",    "aGot": ["Bucky Irving", "Jameson Williams", "Blake Corum"], "bGot": ["Justice Hill", "Davante Adams", "Christian McCaffrey"], "week": 12 },
+    { "n": 18, "a": "Jalen Peretz",   "b": "Nick Hawkins",    "aGot": ["Tony Pollard", "Luther Burden III", "Brock Bowers", "Panthers D/ST"], "bGot": ["KC Concepcion", "Kenneth Walker III", "Sam LaPorta", "Emmett Johnson"], "week": 13 },
+    { "n": 19, "a": "Jake Joyce",     "b": "Jojo Guarnaccia", "aGot": ["CeeDee Lamb"], "bGot": ["Justin Jefferson"], "week": 13 },
+    { "n": 20, "a": "Aidan Goss",     "b": "Jojo Guarnaccia", "aGot": ["Mike Evans", "Carnell Tate"], "bGot": ["Drake London"], "week": 13 },
+    { "n": 21, "a": "Drew Sanford",   "b": "Nick Hawkins",    "aGot": ["Tetairoa McMillan", "Ashton Jeanty"], "bGot": ["Blake Corum", "Rashee Rice"], "week": 13 },
+    { "n": 22, "a": "Aidan Goss",     "b": "Brandon Beland",  "aGot": ["Derrick Henry", "Adonai Mitchell"], "bGot": ["Jadarian Price", "Carnell Tate"], "week": 13 },
+    { "n": 23, "a": "Nick Carullo",   "b": "Joseph Lisa",     "aGot": ["D'Andre Swift"], "bGot": ["Javonte Williams"], "week": 13 }
+  ],
+  "_reconstructionNotes": {
+    "agreed": "Both the map and the roster-diff found exactly 23 deals, and agreed on the player sets for the large multi-player swaps (e.g. Kelce+Mayfield for Deebo; Bowers+Prescott for LaPorta+Bateman+Flowers; Pollard+Monangai for Hampton+Harris; the four-for-four Peretz/Hawkins deal in Week 13).",
+    "diffOnlyFoundByMap": "Trades 1, 7, 11 and 12 did not surface as two-way roster moves — most likely because one side was dropped within the same scoring period, so the diff never saw them on the new roster.",
+    "diffOnlyFoundByDiff": "The diff produced four one-player one-direction 'deals' (Makai Lemon, Bryce Young, Blake Corum, Carnell Tate moving alone). The map shows each of those was genuinely half of a two-way trade whose other leg the diff missed, which is why one-way moves were never safe to publish as trades."
+  }
+}

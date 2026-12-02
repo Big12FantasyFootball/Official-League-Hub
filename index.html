@@ -170,7 +170,7 @@ main{max-width:1240px;margin:0 auto;padding:3rem 1.5rem 6rem}
 .odds-note2{padding:.8rem 1.2rem;font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--muted);border-top:1px solid var(--border)}
 .odds-table2 td.r{text-align:right;white-space:nowrap}
 .odds-num2{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.95rem;color:var(--gold)}
-.odds-total2{font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--ink)}
+.proj-total2{font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--ink)}
 
 /* ===== League Format ===== */
 .division-board{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-bottom:2.5rem}
@@ -682,6 +682,244 @@ table.sch-table tr:last-child td{border-bottom:none}
 .w1r-cut{padding:.35rem .9rem;background:var(--ink);color:#f4d876;font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.11em;text-transform:uppercase}
 @media(max-width:620px){.w1r-row{grid-template-columns:1.7rem 1fr 4.2rem 4.6rem}.w1r-rec{display:none}}
 
+/* --- Deep Dive: lineup mistakes (lm-), trades (tr-), draft (dg-),
+       awards (aw-), what-if (wi-), manager profiles (mp-) --- */
+.lm-head,.tr-head,.dg-head,.aw-head,.wi-head{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.lm-list,.tr-ledger,.dg-list{border:1px solid var(--border);border-radius:12px;background:#fff;overflow:hidden;margin-bottom:1rem}
+.lm-row{display:grid;grid-template-columns:1.8rem 1fr 4.4rem 4.2rem 3.8rem minmax(60px,1fr) 4.2rem;gap:.5rem;align-items:center;padding:.5rem .9rem;border-bottom:1px solid var(--border);font-size:.78rem}
+.lm-row:last-child{border-bottom:none}
+.lm-row.head{font-family:'JetBrains Mono',monospace;font-size:.5rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);background:var(--bg)}
+.lm-rank{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--muted);text-align:center}
+.lm-mgr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1rem;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lm-n{font-family:'JetBrains Mono',monospace;font-size:.74rem;text-align:right;color:var(--muted)}
+.lm-n.bad{color:#B3261E;font-weight:500}
+.lm-bar{position:relative;height:7px;background:var(--bg);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.lm-fill{position:absolute;inset:0 auto 0 0;background:var(--gold);border-radius:3px}
+.lm-eff{font-family:'JetBrains Mono',monospace;font-size:.74rem;text-align:right;color:var(--gold);font-weight:500}
+.lm-row.head .lm-n,.lm-row.head .lm-eff{color:var(--muted);font-weight:400}
+.lm-cases{margin-top:1rem}
+.lm-cases-h{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.05rem;text-transform:uppercase;margin-bottom:.5rem}
+.lm-case{border:1px solid var(--border);border-left:3px solid #B3261E;border-radius:9px;background:#fff;padding:.6rem .8rem;margin-bottom:.5rem}
+.lm-case-top{font-size:.78rem;color:var(--muted);margin-bottom:.25rem}
+.lm-case-top b{color:var(--ink)}
+.lm-case-tag{font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.06em;text-transform:uppercase;color:#B3261E;margin-left:.4rem}
+.lm-case-body{font-size:.76rem;line-height:1.6;color:var(--muted)}
+.lm-case-body b{color:var(--ink)}
+.tr-verdict{border:1px solid var(--gold);border-left-width:3px;border-radius:9px;background:rgba(161,98,7,.06);padding:.65rem .85rem;margin-bottom:1rem;font-size:.8rem;line-height:1.6;color:var(--muted)}
+.tr-verdict b{color:var(--ink)}
+.tr-lrow{display:grid;grid-template-columns:1.8rem 1fr 4rem 4.6rem 4.6rem 4.6rem;gap:.5rem;align-items:center;padding:.45rem .9rem;border-bottom:1px solid var(--border);font-size:.78rem}
+.tr-lrow:last-child{border-bottom:none}
+.tr-lrow.head{font-family:'JetBrains Mono',monospace;font-size:.5rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);background:var(--bg)}
+.tr-lrank{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--muted);text-align:center}
+.tr-lmgr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1rem;text-transform:uppercase}
+.tr-ln{font-family:'JetBrains Mono',monospace;font-size:.72rem;text-align:right;color:var(--muted)}
+.tr-ln.up{color:#2f9e44}.tr-ln.down{color:#B3261E}
+.tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:.7rem}
+.tr-card{border:1px solid var(--border);border-radius:11px;background:#fff;overflow:hidden}
+.tr-card.best{border-color:var(--gold);border-width:2px}
+.tr-top{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.4rem .75rem;background:var(--bg);border-bottom:1px solid var(--border)}
+.tr-n{font-family:'JetBrains Mono',monospace;font-size:.53rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tr-tag{font-family:'JetBrains Mono',monospace;font-size:.55rem;color:var(--gold)}
+.tr-body{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.tr-side{padding:.5rem .7rem;border-right:1px solid var(--border)}
+.tr-side:last-child{border-right:none}
+.tr-mgr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.92rem;text-transform:uppercase;margin-bottom:.35rem}
+.tr-val{display:block;font-family:'JetBrains Mono',monospace;font-size:.52rem;font-weight:400;letter-spacing:.05em;color:var(--gold);text-transform:none}
+.tr-p{display:grid;grid-template-columns:1fr 2.4rem .7rem 2.4rem 2.2rem;gap:.2rem;align-items:center;font-size:.66rem;padding:.14rem 0}
+.tr-pn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ink)}
+.tr-pn i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:.5rem;color:var(--muted);margin-left:.25rem}
+.tr-ppg{font-family:'JetBrains Mono',monospace;font-size:.64rem;text-align:right;color:var(--muted)}
+.tr-ppg.up{color:#2f9e44}.tr-ppg.down{color:#B3261E}
+.tr-arrow{font-size:.55rem;text-align:center;color:var(--muted)}
+.tr-gs{font-family:'JetBrains Mono',monospace;font-size:.58rem;text-align:right;color:var(--gold)}
+.dg-row{display:grid;grid-template-columns:1.8rem 2.6rem 1fr 4rem 5rem 4.4rem;gap:.5rem;align-items:center;padding:.45rem .9rem;border-bottom:1px solid var(--border);font-size:.78rem}
+.dg-row:last-child{border-bottom:none}
+.dg-row.head{font-family:'JetBrains Mono',monospace;font-size:.5rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);background:var(--bg)}
+.dg-rank{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--muted);text-align:center}
+.dg-grade{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.1rem;text-align:center;color:var(--muted)}
+.dg-grade.dg-A{color:#2f9e44}.dg-grade.dg-B{color:var(--gold)}.dg-grade.dg-C{color:var(--muted)}.dg-grade.dg-D{color:#B3261E}
+.dg-row.head .dg-grade{font-family:'JetBrains Mono',monospace;font-size:.5rem;font-weight:400}
+.dg-mgr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1rem;text-transform:uppercase}
+.dg-n{font-family:'JetBrains Mono',monospace;font-size:.72rem;text-align:right;color:var(--muted)}
+.dg-n.up{color:#2f9e44}.dg-n.down{color:#B3261E}
+.dg-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:.8rem}
+.dg-col{border:1px solid var(--border);border-radius:11px;background:#fff;overflow:hidden}
+.dg-col-h{font-family:'JetBrains Mono',monospace;font-size:.53rem;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);padding:.45rem .8rem;background:var(--bg);border-bottom:1px solid var(--border)}
+.dg-pick{display:grid;grid-template-columns:2.6rem 1fr 3rem 3rem;gap:.4rem;align-items:center;padding:.35rem .8rem;border-bottom:1px solid var(--border);font-size:.72rem}
+.dg-pick:last-child{border-bottom:none}
+.dg-pn{font-size:.74rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dg-pn i{display:block;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:.5rem;color:var(--muted)}
+.dg-pk{font-family:'JetBrains Mono',monospace;font-size:.58rem;color:var(--muted)}
+.dg-ppts{font-family:'JetBrains Mono',monospace;font-size:.68rem;text-align:right;color:var(--muted)}
+.dg-pval{font-family:'JetBrains Mono',monospace;font-size:.68rem;text-align:right;font-weight:500}
+.dg-pval.up{color:#2f9e44}.dg-pval.down{color:#B3261E}
+.aw-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:.7rem}
+.aw-card{border:1px solid var(--border);border-radius:11px;background:#fff;padding:.75rem .85rem}
+.aw-title{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.1rem;text-transform:uppercase;margin-bottom:.15rem}
+.aw-blurb{font-size:.68rem;line-height:1.5;color:var(--muted);margin-bottom:.6rem}
+.aw-leader,.aw-chase{display:grid;grid-template-columns:1.1rem 1fr auto;gap:.4rem;align-items:center;padding:.22rem 0;font-size:.8rem}
+.aw-leader{border-bottom:1px solid var(--border);margin-bottom:.2rem;padding-bottom:.35rem}
+.aw-crown{color:var(--gold);font-size:.7rem;text-align:center}
+.aw-pos{font-family:'JetBrains Mono',monospace;font-size:.55rem;color:var(--muted);text-align:center}
+.aw-name{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.95rem;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.aw-leader .aw-name{color:var(--ink)}
+.aw-chase .aw-name{color:var(--muted)}
+.aw-val{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--gold)}
+.aw-chase .aw-val{color:var(--muted)}
+.aw-gap{font-family:'JetBrains Mono',monospace;font-size:.5rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:.4rem;padding-top:.35rem;border-top:1px solid var(--border)}
+.wi-wrap{display:grid;grid-template-columns:minmax(230px,1fr) 1.3fr;gap:.8rem}
+.wi-games{border:1px solid var(--border);border-radius:11px;background:#fff;padding:.5rem .6rem;max-height:430px;overflow-y:auto}
+.wi-week{margin-bottom:.5rem}
+.wi-wk{font-family:'JetBrains Mono',monospace;font-size:.5rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.25rem}
+.wi-game{display:grid;grid-template-columns:1fr 1.2rem 1fr;gap:.25rem;align-items:center;margin-bottom:.25rem}
+.wi-pick{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.78rem;text-transform:uppercase;padding:.28rem .3rem;border:1px solid var(--border);border-radius:6px;background:#fff;color:var(--muted);cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wi-pick:hover{border-color:var(--gold);color:var(--ink)}
+.wi-pick.on{background:var(--ink);color:#f4d876;border-color:var(--ink)}
+.wi-at{font-family:'JetBrains Mono',monospace;font-size:.45rem;text-align:center;color:var(--muted)}
+.wi-reset{width:100%;margin-top:.3rem;font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.08em;text-transform:uppercase;padding:.35rem;border:1px solid var(--border);border-radius:6px;background:var(--bg);color:var(--muted);cursor:pointer}
+.wi-reset:hover{border-color:#B3261E;color:#B3261E}
+.wi-board{border:1px solid var(--border);border-radius:11px;background:#fff;overflow:hidden;align-self:start}
+.wi-row{display:grid;grid-template-columns:1.6rem 1fr minmax(50px,1fr) 3rem 2.6rem;gap:.45rem;align-items:center;padding:.42rem .8rem;border-bottom:1px solid var(--border);font-size:.78rem}
+.wi-row:last-child{border-bottom:none}
+.wi-row.head{font-family:'JetBrains Mono',monospace;font-size:.5rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);background:var(--bg)}
+.wi-row.out{background:#FCFBF9}
+.wi-rank{font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--muted);text-align:center}
+.wi-mgr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.95rem;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.wi-row.out .wi-mgr{color:var(--muted)}
+.wi-bar{position:relative;height:6px;background:var(--bg);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.wi-fill{position:absolute;inset:0 auto 0 0;background:var(--gold);border-radius:3px}
+.wi-odds{font-family:'JetBrains Mono',monospace;font-size:.72rem;text-align:right;color:var(--gold)}
+.wi-delta{font-family:'JetBrains Mono',monospace;font-size:.64rem;text-align:right;color:var(--muted)}
+.wi-delta.up{color:#2f9e44}.wi-delta.down{color:#B3261E}
+@media(max-width:760px){.wi-wrap{grid-template-columns:1fr}}
+.mp-tabs{display:flex;flex-wrap:wrap;gap:.3rem;margin-bottom:1rem}
+.mp-tab{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.85rem;text-transform:uppercase;padding:.35rem .6rem;border:1px solid var(--border);border-radius:7px;background:#fff;color:var(--muted);cursor:pointer}
+.mp-tab:hover{border-color:var(--gold);color:var(--ink)}
+.mp-tab.on{background:var(--ink);color:#f4d876;border-color:var(--ink)}
+.mp-body{border:1px solid var(--border);border-radius:12px;background:#fff;padding:1.1rem 1.2rem}
+.mp-name{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:2rem;line-height:1;text-transform:uppercase;margin-bottom:.9rem}
+.mp-name span{display:block;font-family:'JetBrains Mono',monospace;font-size:.58rem;font-weight:400;letter-spacing:.08em;color:var(--muted);margin-top:.25rem}
+.mp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:.5rem;margin-bottom:1.1rem}
+.mp-stat{border:1px solid var(--border);border-radius:9px;background:var(--bg);padding:.5rem .6rem}
+.mp-stat span{display:block;font-family:'JetBrains Mono',monospace;font-size:.47rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.mp-stat b{display:block;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.3rem;line-height:1.1;color:var(--ink);margin-top:.15rem}
+.mp-stat i{display:block;font-style:normal;font-family:'JetBrains Mono',monospace;font-size:.52rem;color:var(--muted)}
+.mp-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.8rem}
+.mp-col{border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.mp-col-h{font-family:'JetBrains Mono',monospace;font-size:.52rem;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);padding:.4rem .7rem;background:var(--bg);border-bottom:1px solid var(--border)}
+.mp-h2h,.mp-pick{display:grid;align-items:center;padding:.3rem .7rem;border-bottom:1px solid var(--border);font-size:.74rem}
+.mp-h2h{grid-template-columns:1fr auto}
+.mp-h2h:last-child,.mp-pick:last-child{border-bottom:none}
+.mp-h2h b{font-family:'JetBrains Mono',monospace;font-size:.7rem}
+.mp-pick{grid-template-columns:2.4rem 1fr 2.6rem;gap:.35rem}
+.mp-pk{font-family:'JetBrains Mono',monospace;font-size:.55rem;color:var(--muted)}
+.mp-pn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mp-pn i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:.5rem;color:var(--muted);margin-left:.25rem}
+.mp-pv{font-family:'JetBrains Mono',monospace;font-size:.64rem;text-align:right}
+.mp-pv.up{color:#2f9e44}.mp-pv.down{color:#B3261E}
+.mp-trade{padding:.45rem .7rem;border-bottom:1px solid var(--border);font-size:.72rem}
+.mp-trade:last-child{border-bottom:none}
+.mp-tt{font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem;display:flex;justify-content:space-between;gap:.4rem}
+.mp-tnet.up{color:#2f9e44}.mp-tnet.down{color:#B3261E}
+.mp-tb{color:var(--muted);line-height:1.45}
+.mp-tb b{font-family:'JetBrains Mono',monospace;font-size:.52rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin-right:.2rem}
+.mp-empty{padding:.6rem .7rem;font-size:.72rem;color:var(--muted)}
+.mp-picks,.mp-h2hs,.mp-trades{max-height:300px;overflow-y:auto}
+
+/* --- Path to the playoffs (pp-) --- */
+.pp-head{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.pp-list{border:1px solid var(--border);border-radius:12px;background:#fff;overflow:hidden}
+.pp-row{display:grid;grid-template-columns:1.8rem 1fr 3.4rem minmax(60px,1fr) 4.2rem 4rem 3.6rem 5.4rem 1.3fr;gap:.5rem;align-items:center;padding:.5rem .9rem;border-bottom:1px solid var(--border);font-size:.78rem}
+.pp-row:last-child{border-bottom:none}
+.pp-row.head{font-family:'JetBrains Mono',monospace;font-size:.5rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);background:var(--bg)}
+.pp-row.out{background:#FCFBF9}
+.pp-rank{font-family:'JetBrains Mono',monospace;font-size:.62rem;color:var(--muted);text-align:center}
+.pp-mgr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1rem;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pp-row.out .pp-mgr{color:var(--muted)}
+.pp-rec{font-family:'JetBrains Mono',monospace;font-size:.78rem;text-align:center}
+.pp-bar{position:relative;height:7px;background:var(--bg);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.pp-fill{position:absolute;inset:0 auto 0 0;background:var(--gold);border-radius:3px}
+.pp-row.out .pp-fill{background:#C9B896}
+.pp-odds{font-family:'JetBrains Mono',monospace;font-size:.74rem;font-weight:500;text-align:right;color:var(--gold)}
+.pp-row.out .pp-odds{color:var(--muted)}
+.pp-range,.pp-seed{font-family:'JetBrains Mono',monospace;font-size:.68rem;text-align:center;color:var(--muted)}
+.pp-rem{font-size:.62rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pp-tag{font-family:'JetBrains Mono',monospace;font-size:.5rem;letter-spacing:.05em;text-transform:uppercase;padding:.14rem .36rem;border-radius:4px;border:1px solid var(--border);color:var(--muted);white-space:nowrap}
+.pp-tag.in{background:var(--ink);color:#f4d876;border-color:var(--ink)}
+.pp-tag.out{background:#B3261E;color:#fff;border-color:#B3261E}
+.pp-tag.likely{color:#2f9e44;border-color:#2f9e44}
+.pp-tag.bubble{color:var(--gold);border-color:var(--gold)}
+.pp-cut{padding:.35rem .9rem;background:var(--ink);color:#f4d876;font-family:'JetBrains Mono',monospace;font-size:.55rem;letter-spacing:.11em;text-transform:uppercase}
+.pp-row.head .pp-odds{color:var(--muted);font-weight:400}
+@media(max-width:980px){.pp-row{grid-template-columns:1.7rem 1fr 3.2rem minmax(50px,1fr) 4rem 5.2rem}.pp-range,.pp-seed,.pp-rem{display:none}}
+@media(max-width:560px){.pp-row{grid-template-columns:1.6rem 1fr 3.1rem 4rem}.pp-bar,.pp-state{display:none}}
+
+/* --- Weekly power rankings (pr-) --- */
+.pr-head{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.pr-list{border:1px solid var(--border);border-radius:12px;background:#fff;overflow:hidden}
+.pr-row{display:grid;grid-template-columns:1.8rem 2.4rem 1fr minmax(70px,1.4fr) 3.4rem 4.4rem 3.4rem 3.4rem;gap:.5rem;align-items:center;padding:.5rem .9rem;border-bottom:1px solid var(--border);font-size:.78rem}
+.pr-row:last-child{border-bottom:none}
+.pr-row.head{font-family:'JetBrains Mono',monospace;font-size:.5rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);background:var(--bg)}
+.pr-rank{font-family:'JetBrains Mono',monospace;font-size:.68rem;font-weight:500;text-align:center}
+.pr-move{font-family:'JetBrains Mono',monospace;font-size:.6rem;text-align:center}
+.pr-up{color:#2f9e44}.pr-down{color:#B3261E}.pr-flat{color:var(--muted)}
+.pr-mgr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1rem;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pr-bar{position:relative;height:7px;background:var(--bg);border:1px solid var(--border);border-radius:4px;overflow:hidden}
+.pr-fill{position:absolute;inset:0 auto 0 0;background:var(--gold);border-radius:3px}
+.pr-score{font-family:'JetBrains Mono',monospace;font-size:.76rem;font-weight:500;text-align:right;color:var(--gold)}
+.pr-c{font-family:'JetBrains Mono',monospace;font-size:.68rem;text-align:right;color:var(--muted)}
+.pr-row.head .pr-score,.pr-row.head .pr-c{color:var(--muted);font-weight:400}
+@media(max-width:820px){.pr-row{grid-template-columns:1.7rem 2.2rem 1fr minmax(50px,1fr) 3.2rem}.pr-c{display:none}}
+
+/* --- Schedule swap matrix (sw-) --- */
+.sw-head{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+.sw-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:12px;background:#fff}
+.sw-grid{min-width:860px}
+.sw-row{display:grid;grid-template-columns:10rem repeat(12,1fr) 3.4rem 3.4rem;gap:.18rem;align-items:center;padding:.3rem .6rem;border-bottom:1px solid var(--border)}
+.sw-row:last-child{border-bottom:none}
+.sw-row.head{font-family:'JetBrains Mono',monospace;font-size:.48rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);background:var(--bg)}
+.sw-mgr{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.9rem;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sw-mgr b{font-family:'JetBrains Mono',monospace;font-size:.62rem;font-weight:500;color:var(--gold);margin-left:.3rem}
+.sw-row.head .sw-mgr{font-family:'JetBrains Mono',monospace;font-size:.48rem;font-weight:400}
+.sw-c{font-family:'JetBrains Mono',monospace;font-size:.62rem;text-align:center;padding:.2rem 0;border-radius:3px;color:var(--muted)}
+.sw-c.own{background:var(--ink);color:#f4d876;font-weight:500}
+.sw-c.up{background:rgba(47,158,68,.14);color:#2f9e44}
+.sw-c.down{background:rgba(179,38,30,.1);color:#B3261E}
+.sw-c.sw-sum{font-weight:500;color:var(--ink)}
+.sw-key{padding:0 .25rem;border-radius:3px}
+.sw-key.up{background:rgba(47,158,68,.14);color:#2f9e44}
+.sw-key.down{background:rgba(179,38,30,.1);color:#B3261E}
+
+/* --- Full-season results board (fr-) in the Schedule Book --- */
+.fr-head{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.6rem}
+.fr-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem;margin-bottom:1rem}
+.fr-sup{border:1px solid var(--border);border-radius:9px;background:#fff;padding:.55rem .7rem}
+.fr-sup span{display:block;font-family:'JetBrains Mono',monospace;font-size:.5rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
+.fr-sup b{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.05rem;text-transform:uppercase;color:var(--ink)}
+.fr-sup b i{font-style:normal;font-family:'JetBrains Mono',monospace;font-size:.56rem;color:var(--muted);letter-spacing:.06em}
+.fr-list{border:1px solid var(--border);border-radius:12px;background:#fff;overflow:hidden}
+.fr-week{border-bottom:1px solid var(--border)}
+.fr-week:last-child{border-bottom:none}
+.fr-week>summary{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.6rem .9rem;cursor:pointer;background:var(--bg);list-style:none}
+.fr-week>summary::-webkit-details-marker{display:none}
+.fr-week[open]>summary{border-bottom:1px solid var(--border)}
+.fr-wk{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:1.05rem;text-transform:uppercase;color:var(--ink)}
+.fr-wkstate{font-family:'JetBrains Mono',monospace;font-size:.53rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.fr-games{padding:.2rem 0}
+.fr-game{display:grid;grid-template-columns:1fr 4.4rem 3.4rem 4.4rem 1fr 3.2rem;gap:.5rem;align-items:center;padding:.4rem .9rem;font-size:.8rem}
+.fr-game.pending{opacity:.55}
+.fr-team{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:.95rem;text-transform:uppercase;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fr-team.win{color:var(--ink)}
+.fr-team.lose{color:var(--muted)}
+.fr-right{text-align:right}
+.fr-score{font-family:'JetBrains Mono',monospace;font-size:.82rem;text-align:center;color:var(--muted)}
+.fr-score.win{color:var(--gold);font-weight:500}
+.fr-at{font-family:'JetBrains Mono',monospace;font-size:.5rem;letter-spacing:.08em;text-align:center;color:var(--muted)}
+.fr-marg{font-family:'JetBrains Mono',monospace;font-size:.62rem;text-align:right;color:var(--muted)}
+.fr-wknote{padding:.45rem .9rem .7rem;font-size:.72rem;color:var(--muted);border-top:1px solid var(--border);background:#FCFBF9}
+.fr-wknote b{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--ink);font-weight:500}
+@media(max-width:620px){.fr-game{grid-template-columns:1fr 3.6rem 2.4rem 3.6rem 1fr}.fr-marg{display:none}}
+
 /* --- Live current-season standings (st-) on the Manager Stats page --- */
 .st-head{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
 .st-list{border:1px solid var(--border);border-radius:12px;background:#fff;overflow:hidden}
@@ -1085,6 +1323,8 @@ table.sch-table tr:last-child td{border-bottom:none}
           <button class="tab" role="tab" aria-selected="false" data-tab="h2h">Head-to-Head</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="hist">Season History</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="thisweek" id="wkTabLabel">Week 2</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="profiles">Manager Profiles</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="analysis">Deep Dive</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="week1">Week 1 Results</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="rosters">Rosters</button>
           <button class="tab" role="tab" aria-selected="false" data-tab="schedule">Schedule</button>
@@ -1661,6 +1901,9 @@ table.sch-table tr:last-child td{border-bottom:none}
     <div class="road-title">This Season</div>
     <div id="season-table"></div>
 
+    <div class="road-title" style="margin-top:2.5rem">Record With Every Schedule</div>
+    <div id="schedule-swap"></div>
+
     <div class="road-title" style="margin-top:2.5rem">Historical Manager Stats &middot; 2023&ndash;2025</div>
     <!-- Filled by renderMgrReconcile(): a live check that this table and the
          Head-to-Head grid actually agree. They disagreed for months. -->
@@ -2027,12 +2270,53 @@ table.sch-table tr:last-child td{border-bottom:none}
     <div class="road-title" style="margin-top:2.5rem">League Scoreboard</div>
     <div id="week2-scoreboard"></div>
 
+    <div class="road-title" style="margin-top:2.5rem">Path To The Playoffs</div>
+    <div id="playoff-path"></div>
+
+    <div class="road-title" style="margin-top:2.5rem">Power Rankings</div>
+    <div id="power-rankings"></div>
+
     <div class="road-title" style="margin-top:2.5rem">Strength Of Schedule</div>
     <div id="sos-live"></div>
 
     <div class="road-title" style="margin-top:2.5rem">Week 1 Final &mdash; How The Field Was Set</div>
     <div id="week1-results"></div>
     <p class="note">Full Week 1 detail, matchup previews and the original lines are in the <a href="#" data-tab="week1" style="text-decoration:underline">Week 1 Results</a> tab. The bracket lives in <a href="#" data-tab="cup" style="text-decoration:underline">Hawkins Cup</a>.</p>
+  </section>
+
+  <!-- Everything about one manager in one place: season line, head-to-head,
+       draft class and every trade. All of it re-sliced from the same numbers
+       the rest of the site uses, so nothing here can disagree with the
+       standings or the Elo board. -->
+  <section class="panel" id="panel-profiles" role="tabpanel">
+    <div class="panel-kicker">08 &middot; Managers</div>
+    <h1>Manager Profiles</h1>
+    <p class="sec-lede">Pick a manager. Record, all-play, playoff odds, lineup efficiency, draft grade, trade ledger and schedule luck &mdash; plus their head-to-head against every opponent, their draft class graded against the slot, and every deal they made.</p>
+    <div id="manager-profiles"></div>
+  </section>
+
+  <!-- The analysis that needs per-week, per-player history. This is fetched
+       from ESPN on demand rather than read from the committed snapshot,
+       which is why it keeps working when the nightly pull is down. -->
+  <section class="panel" id="panel-analysis" role="tabpanel">
+    <div class="panel-kicker">09 &middot; Deep Dive</div>
+    <h1>Deep Dive</h1>
+    <p class="sec-lede">Lineup mistakes that actually cost wins, the real value of every trade, draft steals and busts measured against what each slot returned, the award races, and a what-if machine for the rest of the season.</p>
+
+    <div class="road-title">Lineup Mistakes</div>
+    <div id="lineup-mistakes"></div>
+
+    <div class="road-title" style="margin-top:2.5rem">What If&hellip;</div>
+    <div id="what-if"></div>
+
+    <div class="road-title" style="margin-top:2.5rem">Award Race</div>
+    <div id="award-race"></div>
+
+    <div class="road-title" style="margin-top:2.5rem">Trade Ledger</div>
+    <div id="trade-ledger"></div>
+
+    <div class="road-title" style="margin-top:2.5rem">Draft Grades, Steals &amp; Busts</div>
+    <div id="draft-grades-live"></div>
   </section>
 
   <section class="panel" id="panel-week1" role="tabpanel">
@@ -2064,42 +2348,42 @@ table.sch-table tr:last-child td{border-bottom:none}
       <article class="match-card">
         <div class="match-top"><div class="match-label">Game 1 &middot; Week 1</div><span class="match-tag">Replacement Bowl</span></div>
         <div class="match-teams"><div class="match-team"><strong>Flat Foot</strong><span>Drew Sanford</span></div><div class="match-vs">@</div><div class="match-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland</span></div></div>
-        <div class="match-line" data-away="sanford" data-home="beland"><div class="line-chip"><b>Spread</b><span>PK</span></div><div class="line-chip total-line"><b>O/U</b><span>231.5</span></div><div class="line-chip"><b>Lean</b><span>Coin flip</span></div></div>
+        <div class="match-line" data-away="sanford" data-home="beland"><div class="line-chip"><b>Proj Spread</b><span>PK</span></div></div>
         <div class="match-copy">Two brand-new managers, head to head, in their first game. Drew took over Dillon Jacobs' 2024 title-winning slot; Brandon inherited Braden Lord's. Neither has a rating, a reputation, or an excuse &mdash; and the loser starts 0&ndash;1 with the whole league watching.</div>
         <div class="match-cup">Week 1 is Hawkins Cup qualification &mdash; a high-scoring loss can still matter.</div>
       </article>
       <article class="match-card">
         <div class="match-top"><div class="match-label">Game 2 &middot; Week 1</div><span class="match-tag">Defending Champ</span></div>
         <div class="match-teams"><div class="match-team"><strong>Bourne with Downs</strong><span>Jalen Peretz</span></div><div class="match-vs">@</div><div class="match-team"><strong>Seal Team Nix</strong><span>Jake Joyce</span></div></div>
-        <div class="match-line" data-away="peretz" data-home="joyce"><div class="line-chip"><b>Spread</b><span>Joyce -15.5</span></div><div class="line-chip total-line"><b>O/U</b><span>234.5</span></div><div class="line-chip"><b>Lean</b><span>Seal Team Nix</span></div></div>
+        <div class="match-line" data-away="peretz" data-home="joyce"><div class="line-chip"><b>Proj Spread</b><span>Joyce -15.5</span></div></div>
         <div class="match-copy">The biggest mismatch on the board by rating &mdash; Joyce enters at 1616 Elo, the highest in the league, and Peretz at 1432. The champ opens at home against a manager who has every reason to want this one.</div>
         <div class="match-cup">Week 1 is Hawkins Cup qualification &mdash; a high-scoring loss can still matter.</div>
       </article>
       <article class="match-card">
         <div class="match-top"><div class="match-label">Game 3 &middot; Week 1</div><span class="match-tag">Cup Namesake</span></div>
         <div class="match-teams"><div class="match-team"><strong>Curse of Ra</strong><span>Nick Hawkins</span></div><div class="match-vs">@</div><div class="match-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia</span></div></div>
-        <div class="match-line" data-away="hawkins" data-home="guarnaccia"><div class="line-chip"><b>Spread</b><span>Hawkins -2.0</span></div><div class="line-chip total-line"><b>O/U</b><span>237.5</span></div><div class="line-chip"><b>Lean</b><span>Curse of Ra</span></div></div>
+        <div class="match-line" data-away="hawkins" data-home="guarnaccia"><div class="line-chip"><b>Proj Spread</b><span>Hawkins -2.0</span></div></div>
         <div class="match-copy">Second and third in the league by Elo, and the highest projected total on the slate. The Cup's namesake opens against the 2023 champion &mdash; both should score enough to qualify, which makes this purely about the head-to-head.</div>
         <div class="match-cup">Week 1 is Hawkins Cup qualification &mdash; a high-scoring loss can still matter.</div>
       </article>
       <article class="match-card">
         <div class="match-top"><div class="match-label">Game 4 &middot; Week 1</div><span class="match-tag">Rookie Debut</span></div>
         <div class="match-teams"><div class="match-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari</span></div><div class="match-vs">@</div><div class="match-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss</span></div></div>
-        <div class="match-line" data-away="furnari" data-home="goss"><div class="line-chip"><b>Spread</b><span>Furnari -2.5</span></div><div class="line-chip total-line"><b>O/U</b><span>232.5</span></div><div class="line-chip"><b>Lean</b><span>Nick's Nitty Team</span></div></div>
+        <div class="match-line" data-away="furnari" data-home="goss"><div class="line-chip"><b>Proj Spread</b><span>Furnari -2.5</span></div></div>
         <div class="match-copy">Aidan's first game as a Big 12 manager, and he draws one of the league's steadiest scorers. Furnari is favored on rating alone, but a rookie with a top-eight Week 1 is in the Cup regardless of the result.</div>
         <div class="match-cup">Week 1 is Hawkins Cup qualification &mdash; a high-scoring loss can still matter.</div>
       </article>
       <article class="match-card">
         <div class="match-top"><div class="match-label">Game 5 &middot; Week 1</div><span class="match-tag">Grade Test</span></div>
         <div class="match-teams"><div class="match-team"><strong>Drake London and Friends</strong><span>Nick Carullo</span></div><div class="match-vs">@</div><div class="match-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney</span></div></div>
-        <div class="match-line" data-away="carullo" data-home="sweeney"><div class="line-chip"><b>Spread</b><span>Sweeney -6.0</span></div><div class="line-chip total-line"><b>O/U</b><span>231.0</span></div><div class="line-chip"><b>Lean</b><span>Josh's Scary Team</span></div></div>
+        <div class="match-line" data-away="carullo" data-home="sweeney"><div class="line-chip"><b>Proj Spread</b><span>Sweeney -6.0</span></div></div>
         <div class="match-copy">Sweeney enters 62 Elo points clear of Carullo despite Carullo's 2024 top seed &mdash; a gap built on consistency rather than ceiling. Carullo's draft has to answer for that immediately.</div>
         <div class="match-cup">Week 1 is Hawkins Cup qualification &mdash; a high-scoring loss can still matter.</div>
       </article>
       <article class="match-card">
         <div class="match-top"><div class="match-label">Game 6 &middot; Week 1</div><span class="match-tag">Opening Grind</span></div>
         <div class="match-teams"><div class="match-team"><strong>Team Dann</strong><span>Ryan Dann</span></div><div class="match-vs">@</div><div class="match-team"><strong>Team Lisa</strong><span>Joseph Lisa</span></div></div>
-        <div class="match-line" data-away="dann" data-home="lisa"><div class="line-chip"><b>Spread</b><span>Lisa -5.5</span></div><div class="line-chip total-line"><b>O/U</b><span>227.5</span></div><div class="line-chip"><b>Lean</b><span>Team Lisa</span></div></div>
+        <div class="match-line" data-away="dann" data-home="lisa"><div class="line-chip"><b>Proj Spread</b><span>Lisa -5.5</span></div></div>
         <div class="match-copy">The lowest projected total of the week, with the league's lowest-rated manager on the road and a host sitting in the bottom third himself. Neither can afford a quiet Week 1 &mdash; in a qualification week, a low-scoring win may not be worth much.</div>
         <div class="match-cup">Week 1 is Hawkins Cup qualification &mdash; a high-scoring loss can still matter.</div>
       </article>
@@ -2114,7 +2398,13 @@ table.sch-table tr:last-child td{border-bottom:none}
 
     <!-- Live from ESPN. Both render a "when the season starts" note until the
          daily pull actually has games/rosters to show. -->
-    <div class="road-title">This Week&rsquo;s Scoreboard</div>
+    <!-- The record of what actually happened. The fourteen preview cards
+         further down were written in August with betting lines and have never
+         carried a result; this is rendered from the live fixture list. -->
+    <div class="road-title">Full Season Results</div>
+    <div id="season-results"></div>
+
+    <div class="road-title" style="margin-top:2.5rem">This Week&rsquo;s Scoreboard</div>
     <div id="live-scoreboard"></div>
 
     <p class="note" style="margin-top:1rem">Looking for who's on which team? That moved to its own <a href="#" data-tab="rosters" style="text-decoration:underline">Rosters</a> tab.</p>
@@ -2153,47 +2443,47 @@ table.sch-table tr:last-child td{border-bottom:none}
     <div class="sch-board">
       <article class="sch-week qualifier">
         <div class="sch-week-head"><h3>NFL Week 1</h3><span class="sch-week-tag">Rivalry Week I · Hawkins Cup Qualifier</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Brandon's Brilliant Team -1.5</span></td>
-            <td><span class="sch-total">238.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Brandon (rookie, three-day suspension on record) hosts Drew (rookie replacement manager).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><span class="sch-line">Seal Team Nix -3.0</span></td>
-            <td><span class="sch-total">253.0</span></td>
+            
             <td><div class="sch-note">Defending champ vs. 2023 runner-up. Peretz still owes the league a title-game comeback.</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -5.0</span></td>
-            <td><span class="sch-total">245.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (steady contender) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -1.0</span></td>
-            <td><span class="sch-total">254.0</span></td>
+            
             <td><div class="sch-note">2023 champ vs. the runner-up curse. This one has playoff residue every single year.</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><span class="sch-line">Drake London and Friends -1.0</span></td>
-            <td><span class="sch-total">243.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Nick (president, bounce-back candidate) hosts Josh (on write-up watch).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><span class="sch-line">Team Lisa -1.0</span></td>
-            <td><span class="sch-total">246.5</span></td>
+            
             <td><div class="sch-note">Two managers still chasing a real identity, fighting over who finds it first.</div></td>
           </tr>
         </tbody></table>
@@ -2201,611 +2491,611 @@ table.sch-table tr:last-child td{border-bottom:none}
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 2</h3><span class="sch-week-tag">NFL Week 2</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><span class="sch-line">Seal Team Nix -7.0</span></td>
-            <td><span class="sch-total">247.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Aidan (rookie) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><span class="sch-line">Bourne with Downs -2.0</span></td>
-            <td><span class="sch-total">246.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Nick (president, bounce-back candidate) hosts Jalen (2023 runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><span class="sch-line">Team Lisa -2.0</span></td>
-            <td><span class="sch-total">245.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Josh (on write-up watch) hosts Joseph (still finding a team identity).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -3.5</span></td>
-            <td><span class="sch-total">250.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Ryan (foundation-year manager) hosts Nick (defending Hawkins Cup namesake, 3x runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Fortnite Grinder -5.0</span></td>
-            <td><span class="sch-total">246.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Brandon (rookie, three-day suspension on record) hosts Jojo (2023 champion, record-book king).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -5.5</span></td>
-            <td><span class="sch-total">244.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Drew (rookie replacement manager) hosts Nick (steady contender).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 3</h3><span class="sch-week-tag">NFL Week 3</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><span class="sch-line">Seal Team Nix -5.0</span></td>
-            <td><span class="sch-total">250.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Nick (president, bounce-back candidate) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><span class="sch-line">Bourne with Downs -4.0</span></td>
-            <td><span class="sch-total">244.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Jalen (2023 runner-up) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -3.0</span></td>
-            <td><span class="sch-total">251.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (defending Hawkins Cup namesake, 3x runner-up) hosts Joseph (still finding a team identity).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><span class="sch-line">Fortnite Grinder -4.0</span></td>
-            <td><span class="sch-total">247.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Jojo (2023 champion, record-book king) hosts Josh (on write-up watch).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><span class="sch-line">Team Dann -3.5</span></td>
-            <td><span class="sch-total">241.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Drew (rookie replacement manager) hosts Ryan (foundation-year manager).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -4.0</span></td>
-            <td><span class="sch-total">246.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Brandon (rookie, three-day suspension on record) hosts Nick (steady contender).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 4</h3><span class="sch-week-tag">NFL Week 4</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><span class="sch-line">Seal Team Nix -3.5</span></td>
-            <td><span class="sch-total">252.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Joseph (still finding a team identity) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><span class="sch-line">Drake London and Friends -2.0</span></td>
-            <td><span class="sch-total">241.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Nick (president, bounce-back candidate) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><span class="sch-line">Bourne with Downs -3.0</span></td>
-            <td><span class="sch-total">246.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Josh (on write-up watch) hosts Jalen (2023 runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -5.5</span></td>
-            <td><span class="sch-total">247.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Brandon (rookie, three-day suspension on record) hosts Nick (defending Hawkins Cup namesake, 3x runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -2.0</span></td>
-            <td><span class="sch-total">248.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Nick (steady contender) hosts Ryan (foundation-year manager).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><span class="sch-line">Fortnite Grinder -6.5</span></td>
-            <td><span class="sch-total">245.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Drew (rookie replacement manager) hosts Jojo (2023 champion, record-book king).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 5</h3><span class="sch-week-tag">Secondary Rivalry Week I</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><span class="sch-line">Seal Team Nix -1.5</span></td>
-            <td><span class="sch-total">255.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Jojo (2023 champion, record-book king) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><span class="sch-line">Bourne with Downs -3.5</span></td>
-            <td><span class="sch-total">245.0</span></td>
+            
             <td><div class="sch-note">Beland's pick, straight off the ranking sheet. Peretz gets a second walk-on villain.</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><span class="sch-line">Aidan's Astounding Team -1.0</span></td>
-            <td><span class="sch-total">237.5</span></td>
+            
             <td><div class="sch-note">East vs. West. Aidan (rookie) hosts Drew (rookie replacement manager).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><span class="sch-line">Team Dann -1.5</span></td>
-            <td><span class="sch-total">244.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Ryan (foundation-year manager) hosts Josh (on write-up watch).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -1.5</span></td>
-            <td><span class="sch-total">253.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Nick (steady contender) hosts Nick (defending Hawkins Cup namesake, 3x runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><span class="sch-line">Team Lisa -1.5</span></td>
-            <td><span class="sch-total">246.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Nick (president, bounce-back candidate) hosts Joseph (still finding a team identity).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 6</h3><span class="sch-week-tag">NFL Week 6</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><span class="sch-line">Seal Team Nix -5.5</span></td>
-            <td><span class="sch-total">249.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Josh (on write-up watch) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><span class="sch-line">Team Lisa -3.5</span></td>
-            <td><span class="sch-total">243.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Joseph (still finding a team identity) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -2.0</span></td>
-            <td><span class="sch-total">252.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (defending Hawkins Cup namesake, 3x runner-up) hosts Jalen (2023 runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><span class="sch-line">Drake London and Friends -3.0</span></td>
-            <td><span class="sch-total">240.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Drew (rookie replacement manager) hosts Nick (president, bounce-back candidate).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Team Dann -2.0</span></td>
-            <td><span class="sch-total">243.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Brandon (rookie, three-day suspension on record) hosts Ryan (foundation-year manager).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Fortnite Grinder -1.0</span></td>
-            <td><span class="sch-total">252.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Nick (steady contender) hosts Jojo (2023 champion, record-book king).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 7</h3><span class="sch-week-tag">NFL Week 7</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><span class="sch-line">Seal Team Nix -1.0</span></td>
-            <td><span class="sch-total">255.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (defending Hawkins Cup namesake, 3x runner-up) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><span class="sch-line">Josh's Scary Team -1.5</span></td>
-            <td><span class="sch-total">240.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Josh (on write-up watch) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -1.0</span></td>
-            <td><span class="sch-total">250.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (steady contender) hosts Jalen (2023 runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Drake London and Friends -1.5</span></td>
-            <td><span class="sch-total">242.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Brandon (rookie, three-day suspension on record) hosts Nick (president, bounce-back candidate).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><span class="sch-line">Team Lisa -4.0</span></td>
-            <td><span class="sch-total">242.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Drew (rookie replacement manager) hosts Joseph (still finding a team identity).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><span class="sch-line">Fortnite Grinder -3.0</span></td>
-            <td><span class="sch-total">249.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Jojo (2023 champion, record-book king) hosts Ryan (foundation-year manager).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 8</h3><span class="sch-week-tag">Rivalry Week II</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Brandon's Brilliant Team -1.5</span></td>
-            <td><span class="sch-total">238.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Brandon (rookie, three-day suspension on record) hosts Drew (rookie replacement manager).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><span class="sch-line">Seal Team Nix -3.0</span></td>
-            <td><span class="sch-total">253.0</span></td>
+            
             <td><div class="sch-note">Defending champ vs. 2023 runner-up. Peretz still owes the league a title-game comeback.</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -5.0</span></td>
-            <td><span class="sch-total">245.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (steady contender) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -1.0</span></td>
-            <td><span class="sch-total">254.0</span></td>
+            
             <td><div class="sch-note">2023 champ vs. the runner-up curse. This one has playoff residue every single year.</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><span class="sch-line">Drake London and Friends -1.0</span></td>
-            <td><span class="sch-total">243.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Nick (president, bounce-back candidate) hosts Josh (on write-up watch).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><span class="sch-line">Team Lisa -1.0</span></td>
-            <td><span class="sch-total">246.5</span></td>
+            
             <td><div class="sch-note">Two managers still chasing a real identity, fighting over who finds it first.</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 9</h3><span class="sch-week-tag">NFL Week 9</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><span class="sch-line">Seal Team Nix -4.0</span></td>
-            <td><span class="sch-total">251.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Ryan (foundation-year manager) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -6.5</span></td>
-            <td><span class="sch-total">246.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (defending Hawkins Cup namesake, 3x runner-up) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><span class="sch-line">Fortnite Grinder -1.5</span></td>
-            <td><span class="sch-total">251.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Jojo (2023 champion, record-book king) hosts Jalen (2023 runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -3.0</span></td>
-            <td><span class="sch-total">247.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (steady contender) hosts Nick (president, bounce-back candidate).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Team Lisa -3.0</span></td>
-            <td><span class="sch-total">244.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Brandon (rookie, three-day suspension on record) hosts Joseph (still finding a team identity).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><span class="sch-line">Josh's Scary Team -2.0</span></td>
-            <td><span class="sch-total">239.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Drew (rookie replacement manager) hosts Josh (on write-up watch).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 10</h3><span class="sch-week-tag">NFL Week 10</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Seal Team Nix -2.0</span></td>
-            <td><span class="sch-total">254.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (steady contender) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><span class="sch-line">Team Dann -3.0</span></td>
-            <td><span class="sch-total">242.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Ryan (foundation-year manager) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><span class="sch-line">Bourne with Downs -1.0</span></td>
-            <td><span class="sch-total">248.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Joseph (still finding a team identity) hosts Jalen (2023 runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><span class="sch-line">Fortnite Grinder -3.5</span></td>
-            <td><span class="sch-total">248.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Jojo (2023 champion, record-book king) hosts Nick (president, bounce-back candidate).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Josh's Scary Team -1.0</span></td>
-            <td><span class="sch-total">241.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Brandon (rookie, three-day suspension on record) hosts Josh (on write-up watch).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -7.0</span></td>
-            <td><span class="sch-total">246.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Drew (rookie replacement manager) hosts Nick (defending Hawkins Cup namesake, 3x runner-up).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 11</h3><span class="sch-week-tag">Secondary Rivalry Week II</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><span class="sch-line">Seal Team Nix -1.5</span></td>
-            <td><span class="sch-total">255.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Jojo (2023 champion, record-book king) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><span class="sch-line">Bourne with Downs -3.5</span></td>
-            <td><span class="sch-total">245.0</span></td>
+            
             <td><div class="sch-note">Beland's pick, straight off the ranking sheet. Peretz gets a second walk-on villain.</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><span class="sch-line">Aidan's Astounding Team -1.0</span></td>
-            <td><span class="sch-total">237.5</span></td>
+            
             <td><div class="sch-note">East vs. West. Aidan (rookie) hosts Drew (rookie replacement manager).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><span class="sch-line">Team Dann -1.5</span></td>
-            <td><span class="sch-total">244.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Ryan (foundation-year manager) hosts Josh (on write-up watch).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -1.5</span></td>
-            <td><span class="sch-total">253.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Nick (steady contender) hosts Nick (defending Hawkins Cup namesake, 3x runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><span class="sch-line">Team Lisa -1.5</span></td>
-            <td><span class="sch-total">246.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Nick (president, bounce-back candidate) hosts Joseph (still finding a team identity).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 12</h3><span class="sch-week-tag">NFL Week 12</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Seal Team Nix -6.5</span></td>
-            <td><span class="sch-total">248.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Brandon (rookie, three-day suspension on record) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><span class="sch-line">Fortnite Grinder -5.5</span></td>
-            <td><span class="sch-total">246.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Jojo (2023 champion, record-book king) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><span class="sch-line">Bourne with Downs -5.0</span></td>
-            <td><span class="sch-total">243.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Drew (rookie replacement manager) hosts Jalen (2023 runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><span class="sch-line">Team Dann -1.0</span></td>
-            <td><span class="sch-total">245.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Ryan (foundation-year manager) hosts Nick (president, bounce-back candidate).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -1.5</span></td>
-            <td><span class="sch-total">249.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (steady contender) hosts Joseph (still finding a team identity).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -5.0</span></td>
-            <td><span class="sch-total">248.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (defending Hawkins Cup namesake, 3x runner-up) hosts Josh (on write-up watch).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 13</h3><span class="sch-week-tag">NFL Week 13</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><span class="sch-line">Seal Team Nix -7.5</span></td>
-            <td><span class="sch-total">246.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Drew (rookie replacement manager) hosts Jake (2025 league champion).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Brandon's Brilliant Team -1.0</span></td>
-            <td><span class="sch-total">239.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Brandon (rookie, three-day suspension on record) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><span class="sch-line">Bourne with Downs -1.5</span></td>
-            <td><span class="sch-total">247.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Ryan (foundation-year manager) hosts Jalen (2023 runner-up).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -4.0</span></td>
-            <td><span class="sch-total">249.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (defending Hawkins Cup namesake, 3x runner-up) hosts Nick (president, bounce-back candidate).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><span class="sch-line">Fortnite Grinder -2.0</span></td>
-            <td><span class="sch-total">250.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Jojo (2023 champion, record-book king) hosts Joseph (still finding a team identity).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -3.5</span></td>
-            <td><span class="sch-total">246.5</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (steady contender) hosts Josh (on write-up watch).</div></td>
           </tr>
         </tbody></table>
       </article>
       <article class="sch-week">
         <div class="sch-week-head"><h3>NFL Week 14</h3><span class="sch-week-tag">Rivalry Week III</span></div>
-        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Line</th><th>O/U</th><th>Storyline</th></tr></thead><tbody>
+        <table class="sch-table"><thead><tr><th>Away</th><th>Home</th><th>Proj Spread</th><th>Storyline</th></tr></thead><tbody>
           <tr>
             <td><div class="sch-team"><strong>Team Sanford</strong><span>Drew Sanford · East</span></div></td>
             <td><div class="sch-team"><strong>Brandon's Brilliant Team</strong><span>Brandon Beland · East</span></div></td>
             <td><span class="sch-line">Brandon's Brilliant Team -1.5</span></td>
-            <td><span class="sch-total">238.5</span></td>
+            
             <td><div class="sch-note">Same-division tilt (East). Brandon (rookie, three-day suspension on record) hosts Drew (rookie replacement manager).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Seal Team Nix</strong><span>Jake Joyce · West</span></div></td>
             <td><div class="sch-team"><strong>Bourne with Downs</strong><span>Jalen Peretz · West</span></div></td>
             <td><span class="sch-line">Seal Team Nix -3.0</span></td>
-            <td><span class="sch-total">253.0</span></td>
+            
             <td><div class="sch-note">Defending champ vs. 2023 runner-up. Peretz still owes the league a title-game comeback.</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Aidan's Astounding Team</strong><span>Aidan Goss · West</span></div></td>
             <td><div class="sch-team"><strong>Nick's Nitty Team</strong><span>Nick Furnari · East</span></div></td>
             <td><span class="sch-line">Nick's Nitty Team -5.0</span></td>
-            <td><span class="sch-total">245.0</span></td>
+            
             <td><div class="sch-note">West vs. East. Nick (steady contender) hosts Aidan (rookie).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Fortnite Grinder</strong><span>Jojo Guarnaccia · East</span></div></td>
             <td><div class="sch-team"><strong>Curse of Ra</strong><span>Nick Hawkins · East</span></div></td>
             <td><span class="sch-line">Curse of Ra -1.0</span></td>
-            <td><span class="sch-total">254.0</span></td>
+            
             <td><div class="sch-note">2023 champ vs. the runner-up curse. This one has playoff residue every single year.</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Josh's Scary Team</strong><span>Josh Sweeney · West</span></div></td>
             <td><div class="sch-team"><strong>Drake London and Friends</strong><span>Nick Carullo · West</span></div></td>
             <td><span class="sch-line">Drake London and Friends -1.0</span></td>
-            <td><span class="sch-total">243.0</span></td>
+            
             <td><div class="sch-note">Same-division tilt (West). Nick (president, bounce-back candidate) hosts Josh (on write-up watch).</div></td>
           </tr>
           <tr>
             <td><div class="sch-team"><strong>Team Dann</strong><span>Ryan Dann · East</span></div></td>
             <td><div class="sch-team"><strong>Team Lisa</strong><span>Joseph Lisa · West</span></div></td>
             <td><span class="sch-line">Team Lisa -1.0</span></td>
-            <td><span class="sch-total">246.5</span></td>
+            
             <td><div class="sch-note">Two managers still chasing a real identity, fighting over who finds it first.</div></td>
           </tr>
         </tbody></table>
@@ -2818,56 +3108,56 @@ table.sch-table tr:last-child td{border-bottom:none}
     <p class="sec-lede">Preseason lines for championship odds, division winners, Hawkins Cup odds, regular-season awards, rookie awards, and win totals &mdash; entertainment lines only, not real betting. The model leans on recognized 2023&ndash;2025 champions, runners-up, regular-season results, playoff finishes, points profiles, past draft grades, manager tendencies, and rookie uncertainty.</p>
 
     <div class="sch-hero">
-      <div class="road-title" style="margin-bottom:1rem">2026 Futures Board &middot; Big 12 Sportsbook</div>
+      <div class="road-title" style="margin-bottom:1rem">2026 Preseason Projections</div>
       <div class="sch-mini-grid">
-        <div class="sch-mini"><b>+500</b><span>Co-Favorites to Win Title &middot; Jojo Guarnaccia / Jake Joyce</span></div>
-        <div class="sch-mini"><b>+850</b><span>Best Cup Value &middot; Jalen Peretz</span></div>
+        <div class="sch-mini"><b>Co-Favorites</b><span>Projected Title Contenders &middot; Jojo Guarnaccia / Jake Joyce</span></div>
+        <div class="sch-mini"><b>Dark Horse</b><span>Most Undervalued for the Cup &middot; Jalen Peretz</span></div>
         <div class="sch-mini"><b>7.0</b><span>Win Total &middot; Every Manager</span></div>
         <div class="sch-mini"><b>Joyce / Jojo</b><span>Division Favorites &middot; West / East</span></div>
       </div>
     </div>
 
-    <div class="road-title">Week 1 Spreads &amp; Over/Unders</div>
+    <div class="road-title">Week 1 Projected Spreads</div>
     <div class="sch-board" style="margin-bottom:.9rem">
       <article class="sch-week qualifier">
         <div class="sch-week-head"><h3>Hawkins Cup Qualifying Week</h3><span class="sch-week-tag">Updated from 2026 schedule</span></div>
         <table class="sch-table">
-          <thead><tr><th>Matchup</th><th>Spread</th><th>O/U</th><th>Book Note</th></tr></thead>
+          <thead><tr><th>Matchup</th><th>Proj Spread</th><th>Note</th></tr></thead>
           <tbody>
             <tr>
               <td><div class="sch-team"><strong>Aidan&rsquo;s Astounding Team</strong><span>at Team Lisa</span></div></td>
               <td><span class="sch-line">Team Lisa &minus;1.5</span></td>
-              <td><span class="sch-total">233.0</span></td>
+              
               <td><div class="sch-note">Aidan debut watch. Lisa gets the rookie before anyone has a scouting report.</div></td>
             </tr>
             <tr>
               <td><div class="sch-team"><strong>Josh&rsquo;s Scary Team</strong><span>at Team Dann</span></div></td>
               <td><span class="sch-line">Josh&rsquo;s Scary Team &minus;2.0</span></td>
-              <td><span class="sch-total">237.5</span></td>
+              
               <td><div class="sch-note">Josh opens against the reigning 2025 draft-grade winner &mdash; points floor vs. roster-build bragging rights.</div></td>
             </tr>
             <tr>
               <td><div class="sch-team"><strong>Brandon&rsquo;s Brilliant Team</strong><span>at Bourne with Downs</span></div></td>
               <td><span class="sch-line">Bourne with Downs &minus;3.0</span></td>
-              <td><span class="sch-total">235.5</span></td>
+              
               <td><div class="sch-note">Brandon gets a former finalist immediately. Rookie of the Year starts with a real test.</div></td>
             </tr>
             <tr>
               <td><div class="sch-team"><strong>Team Sanford</strong><span>at Drake London and Friends</span></div></td>
               <td><span class="sch-line">Drake London and Friends &minus;3.0</span></td>
-              <td><span class="sch-total">242.0</span></td>
+              
               <td><div class="sch-note">Replacement manager debut against Carullo.</div></td>
             </tr>
             <tr>
               <td><div class="sch-team"><strong>Curse of Ra</strong><span>at Seal Team Nix</span></div></td>
               <td><span class="sch-line">Seal Team Nix &minus;1.5</span></td>
-              <td><span class="sch-total">247.5</span></td>
+              
               <td><div class="sch-note">Runner-up curse meets defending champ &mdash; the loudest Week 1 game on the slate.</div></td>
             </tr>
             <tr>
               <td><div class="sch-team"><strong>Nick&rsquo;s Nitty Team</strong><span>at Fortnite Grinder</span></div></td>
               <td><span class="sch-line">Fortnite Grinder &minus;2.5</span></td>
-              <td><span class="sch-total">250.0</span></td>
+              
               <td><div class="sch-note">Two regular-season grinders open with a playoff-caliber line.</div></td>
             </tr>
           </tbody>
@@ -2876,7 +3166,7 @@ table.sch-table tr:last-child td{border-bottom:none}
     </div>
     <div class="note" style="margin-bottom:2rem">Week 1 book rule: lines match the 2026 schedule. The matchup win matters, but the Hawkins Cup cares about total points &mdash; top 8 scores qualify.</div>
 
-    <div class="road-title">Season-Long Markets</div>
+    <div class="road-title">Season-Long Projections</div>
     <div class="odds-grid2" style="margin-bottom:1.25rem">
       <div class="odds-card2 gold">
         <div class="odds-card2-title"><h3>Championship Odds</h3><span>Win the $1,500 chip game</span></div>
@@ -2899,20 +3189,20 @@ table.sch-table tr:last-child td{border-bottom:none}
       <div class="odds-card2">
         <div class="odds-card2-title"><h3>Win Totals</h3><span>Flat 7.0 line &middot; every manager</span></div>
         <table class="odds-table2"><tbody>
-          <tr><td><div class="odds-manager2">Jojo Guarnaccia</div><div class="odds-team2">Fortnite Grinder</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Jake Joyce</div><div class="odds-team2">Seal Team Nix</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Nick Hawkins</div><div class="odds-team2">Curse of Ra</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Nick Furnari</div><div class="odds-team2">Nick&rsquo;s Nitty Team</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Josh Sweeney</div><div class="odds-team2">Josh&rsquo;s Scary Team</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Nick Carullo</div><div class="odds-team2">Drake London and Friends</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Jalen Peretz</div><div class="odds-team2">Bourne with Downs</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Drew Sanford</div><div class="odds-team2">Team Sanford</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Brandon Beland</div><div class="odds-team2">Brandon&rsquo;s Brilliant Team</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Aidan Goss</div><div class="odds-team2">Aidan&rsquo;s Astounding Team</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Joseph Lisa</div><div class="odds-team2">Team Lisa</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
-          <tr><td><div class="odds-manager2">Ryan Dann</div><div class="odds-team2">Team Dann</div></td><td class="r"><span class="odds-total2">7.0</span></td><td class="r"><span class="odds-pill2">-120 O/U</span></td></tr>
+          <tr><td><div class="odds-manager2">Jojo Guarnaccia</div><div class="odds-team2">Fortnite Grinder</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Jake Joyce</div><div class="odds-team2">Seal Team Nix</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Nick Hawkins</div><div class="odds-team2">Curse of Ra</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Nick Furnari</div><div class="odds-team2">Nick&rsquo;s Nitty Team</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Josh Sweeney</div><div class="odds-team2">Josh&rsquo;s Scary Team</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Nick Carullo</div><div class="odds-team2">Drake London and Friends</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Jalen Peretz</div><div class="odds-team2">Bourne with Downs</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Drew Sanford</div><div class="odds-team2">Team Sanford</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Brandon Beland</div><div class="odds-team2">Brandon&rsquo;s Brilliant Team</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Aidan Goss</div><div class="odds-team2">Aidan&rsquo;s Astounding Team</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Joseph Lisa</div><div class="odds-team2">Team Lisa</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
+          <tr><td><div class="odds-manager2">Ryan Dann</div><div class="odds-team2">Team Dann</div></td><td class="r"><span class="proj-total2">7.0</span></td></tr>
         </tbody></table>
-        <div class="odds-note2"><strong style="color:var(--ink)">Book rule:</strong> every manager gets the same 7.0 win-total line, regular season only. Straight bets are -120 with 7 wins graded a push. Parlay this market across legs: 2-leg parlays pay +200, 3-leg parlays pay +350. Wager tiers: $5 / $10 / $15 / $20.</div>
+        <div class="odds-note2"><strong style="color:var(--ink)">Book rule:</strong> every manager gets the same 7.0 win-total line, regular season only. Straight bets are -120 with 7 wins graded a push. </div>
       </div>
 
       <div class="odds-card2">
@@ -2987,7 +3277,7 @@ table.sch-table tr:last-child td{border-bottom:none}
           <tr><td><div class="odds-manager2">Ryan Dann</div><div class="odds-team2">Team Dann</div></td><td class="r"><span class="odds-num2">+600</span></td><td>Low 2026 line creates value if the draft hits.</td></tr>
           <tr><td><div class="odds-manager2">Jalen Peretz</div><div class="odds-team2">Bourne with Downs</div></td><td class="r"><span class="odds-num2">+700</span></td><td>Former finalist trying to stop the slide.</td></tr>
           <tr><td><div class="odds-manager2">Josh Sweeney</div><div class="odds-team2">Josh&rsquo;s Scary Team</div></td><td class="r"><span class="odds-num2">+850</span></td><td>2025 was ordinary after a strong profile. A top seed would count as a real bounce-back.</td></tr>
-          <tr><td><div class="odds-manager2">Goss / Beland / Sanford</div><div class="odds-team2">New managers</div></td><td class="r"><span class="odds-pill2">N/A</span></td><td>New managers compete for ROY because they have no down year yet.</td></tr>
+          <tr><td><div class="odds-manager2">Goss / Beland / Sanford</div><div class="odds-team2">New managers</div></td><td>New managers compete for ROY because they have no down year yet.</td></tr>
         </tbody></table>
         <div class="odds-note2"><strong style="color:var(--ink)">Comeback rule:</strong> has to clearly rise from a bad or disappointing previous regular season. Playoff wins are not counted for the award.</div>
       </div>
@@ -20131,9 +20421,8 @@ if (typeof module !== "undefined") {
 
       var spreadTxt = spread < 0.5 ? "PK" : esc(favName) + " -" + spread.toFixed(1);
       el.innerHTML =
-        '<div class="line-chip"><b>Spread</b><span>' + spreadTxt + '</span></div>'
-      + '<div class="line-chip total-line"><b>O/U</b><span>' + total.toFixed(1) + '</span></div>'
-      + '<div class="line-chip"><b>Win Prob</b><span>'
+        '<div class="line-chip"><b>Proj Spread</b><span>' + spreadTxt + '</span></div>'
+          + '<div class="line-chip"><b>Win Prob</b><span>'
         + (spread < 0.5 ? "50%" : Math.round(wp * 100) + "%") + '</span></div>';
       el.setAttribute("title",
         "Projected: " + pa.toFixed(1) + " vs " + ph.toFixed(1)
@@ -20331,6 +20620,7 @@ if (typeof module !== "undefined") {
 <script src="data.js"></script>
 <script src="records.js"></script>
 <script src="hawkins-cup.js"></script>
+<script src="analysis.js"></script>
 
 </body>
 </html>
