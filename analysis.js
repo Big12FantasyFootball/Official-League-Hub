@@ -116,6 +116,40 @@ async function ensureWeeklyData(data) {
   return WEEKLY.loading;
 }
 
+/*
+ * Last-resort name lookup.
+ *
+ * Draft names resolve in three tiers, because each one leaves a residue:
+ *   1. espn_pull.py, against CURRENT rosters  — misses anyone since dropped
+ *      (48 of 192 picks this season)
+ *   2. the weekly boxscores fetched above     — recovers 45 of those 48
+ *   3. this, ESPN's public athlete endpoint   — gets the rest
+ *
+ * The final three were drafted and dropped before Week 1 ever ran, so they
+ * appear on no roster in any week. This endpoint is keyed purely by athlete
+ * id and does not care whether anyone rosters them, which is exactly what is
+ * needed. It is a different host to the fantasy API; a failure here is not
+ * fatal, the pick simply stays labelled.
+ */
+const NAME_CACHE = {};
+async function resolvePlayerNames(ids) {
+  const out = {};
+  const todo = ids.filter((id) => id != null && !NAME_CACHE[id]);
+  for (const id of todo) {
+    try {
+      const r = await fetch(
+        `https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/athletes/${id}`
+        + "?lang=en&region=us", { cache: "force-cache" });
+      if (!r.ok) continue;
+      const d = await r.json();
+      const name = d.fullName || d.displayName;
+      if (name) NAME_CACHE[id] = { name, pos: (d.position || {}).abbreviation || "?" };
+    } catch (e) { /* leave it unresolved; the pick keeps its slot */ }
+  }
+  ids.forEach((id) => { if (NAME_CACHE[id]) out[id] = NAME_CACHE[id]; });
+  return out;
+}
+
 /* =========================================================================
  * LINEUP MISTAKES
  *
@@ -412,52 +446,103 @@ function renderTrades(data, impact) {
  * how far above or below that curve it landed. That way "steal" means beat
  * the expectation for where he was taken, which is the only fair standard.
  * ========================================================================= */
-function computeDraftGrades(data, byWeek) {
+function computeDraftGrades(data, byWeek, extraNames) {
   const live = data.live || {};
   const picks = live.draftPicks || [];
   if (!picks.length || !byWeek) return null;
   const season = live.season;
 
-  // Season points started + total scored, by player name.
+  /*
+   * NAME RESOLUTION, AND WHY IT IS DONE HERE RATHER THAN TRUSTED.
+   *
+   * espn_pull.py resolves draft picks against the CURRENT rosters, so any
+   * player drafted and later dropped comes back with a null name. That is 48
+   * of 192 picks this season — a quarter of the draft. The first version of
+   * this function filtered those out, which silently graded every manager on
+   * three-quarters of their picks and understated anyone who churned their
+   * roster. Aidan Goss was missing rounds 6, 10, 14 and 15.
+   *
+   * The weekly boxscores fetched above cover every roster in every week, so
+   * they recover 45 of the 48. The last three were dropped before Week 1 ever
+   * ran and appear nowhere; they keep their slot and are labelled, because a
+   * draft board that renumbers itself is worse than one with a gap in it.
+   *
+   * Points are keyed by playerId, not name — two players can share a name,
+   * and a pick with no name would otherwise silently match nothing.
+   */
+  const nameById = {}, posById = {};
+  Object.keys(byWeek).forEach((wk) => {
+    Object.keys(byWeek[wk]).forEach((tid) => {
+      byWeek[wk][tid].forEach((p) => {
+        if (p.id != null && !nameById[p.id]) { nameById[p.id] = p.name; posById[p.id] = p.pos; }
+      });
+    });
+  });
+
+  // Season totals, keyed by playerId.
   const total = {}, startedPts = {}, games = {};
   Object.keys(byWeek).forEach((wk) => {
     Object.keys(byWeek[wk]).forEach((tid) => {
       byWeek[wk][tid].forEach((p) => {
-        total[p.name] = (total[p.name] || 0) + p.pts;
+        total[p.id] = (total[p.id] || 0) + p.pts;
         if (p.started) {
-          startedPts[p.name] = (startedPts[p.name] || 0) + p.pts;
-          games[p.name] = (games[p.name] || 0) + 1;
+          startedPts[p.id] = (startedPts[p.id] || 0) + p.pts;
+          games[p.id] = (games[p.id] || 0) + 1;
         }
       });
     });
   });
 
-  const rows = picks.map((pk) => ({
-    pick: pk.overallPickNumber, round: pk.round, teamId: pk.teamId,
-    name: pk.name, pos: pk.pos,
-    points: total[pk.name] || 0,
-    started: startedPts[pk.name] || 0,
-    gamesStarted: games[pk.name] || 0,
-  })).filter((r) => r.name).sort((a, b) => a.pick - b.pick);
+  let recovered = 0, unresolved = 0;
+  const rows = picks.map((pk) => {
+    const pid = pk.playerId;
+    let name = pk.name, pos = pk.pos;
+    if (!name && nameById[pid]) { name = nameById[pid]; pos = posById[pid]; recovered++; }
+    if (!name && extraNames && extraNames[pid]) {
+      name = extraNames[pid].name; pos = extraNames[pid].pos; recovered++;
+    }
+    const missing = !name;
+    if (missing) unresolved++;
+    return {
+      pick: pk.overallPickNumber, round: pk.round, teamId: pk.teamId,
+      playerId: pid,
+      name: name || "Dropped before Week 1",
+      pos: pos || "\u2014",
+      missing,
+      points: total[pid] || 0,
+      started: startedPts[pid] || 0,
+      gamesStarted: games[pid] || 0,
+    };
+  }).sort((a, b) => a.pick - b.pick);
   if (!rows.length) return null;
 
-  // Expected points by pick: smooth the actual draft curve with a moving
-  // window so one bust doesn't define its neighbourhood.
+  /*
+   * Expected points by pick. The curve is the league's own draft: take the
+   * median return of the picks around each slot, which resists a single bust
+   * defining its neighbourhood. A pick's value is how far it beat that.
+   *
+   * Unidentifiable picks are held out of the window. They score 0 by
+   * definition, so leaving them in would drag the whole curve down and make
+   * every nearby pick look like a steal.
+   */
   const W = 12;
   const expected = rows.map((_, i) => {
     const lo = Math.max(0, i - W), hi = Math.min(rows.length, i + W + 1);
-    const slice = rows.slice(lo, hi).map((r) => r.points).sort((a, b) => a - b);
-    return slice[Math.floor(slice.length / 2)];   // median resists busts
+    const slice = rows.slice(lo, hi).filter((r) => !r.missing)
+      .map((r) => r.points).sort((a, b) => a - b);
+    if (!slice.length) return 0;
+    return slice[Math.floor(slice.length / 2)];
   });
   rows.forEach((r, i) => {
     r.expected = expected[i];
-    r.value = r.points - expected[i];
+    r.value = r.missing ? 0 : r.points - expected[i];
   });
 
   const byTeam = {};
   rows.forEach((r) => {
     const t = (byTeam[r.teamId] = byTeam[r.teamId] || {
       teamId: r.teamId, picks: 0, points: 0, expected: 0, started: 0 });
+    if (r.missing) { t.unknown = (t.unknown || 0) + 1; return; }
     t.picks++; t.points += r.points; t.expected += r.expected; t.started += r.started;
   });
   const teams = Object.values(byTeam).map((t) => ({
@@ -477,9 +562,13 @@ function computeDraftGrades(data, byWeek) {
     t.grade = (GRADES.find(([cut]) => z >= cut) || [0, "D"])[1];
   });
 
-  const steals = rows.slice().sort((a, b) => b.value - a.value).slice(0, 8);
-  const busts = rows.slice().sort((a, b) => a.value - b.value).slice(0, 8);
-  return { season, rows, teams, steals, busts };
+  // A pick whose player can't be identified is not a bust — it is unknown.
+  // Letting those sit at 0 points would manufacture fake busts.
+  const known = rows.filter((r) => !r.missing);
+  const steals = known.slice().sort((a, b) => b.value - a.value).slice(0, 8);
+  const busts = known.slice().sort((a, b) => a.value - b.value).slice(0, 8);
+  return { season, rows, teams, steals, busts,
+    recoveredNames: recovered, unresolvedPicks: unresolved };
 }
 
 function renderDraftGrades(data, g) {
@@ -521,6 +610,13 @@ function renderDraftGrades(data, g) {
       <div class="dg-col"><div class="dg-col-h">Steals</div>${pickList(g.steals, "steal")}</div>
       <div class="dg-col"><div class="dg-col-h">Busts</div>${pickList(g.busts, "bust")}</div>
     </div>
+    ${g.unresolvedPicks ? `<p class="note" style="border-left-color:#B3261E">
+      <strong>${g.unresolvedPicks} pick${g.unresolvedPicks === 1 ? "" : "s"}</strong> cannot be
+      identified &mdash; those players were dropped before Week 1 and appear on no roster ESPN
+      still serves. They keep their slot rather than being removed, and are excluded from the
+      steals and busts lists so they don't read as zero-point failures.
+      ${g.recoveredNames ? `A further <strong>${g.recoveredNames}</strong> were recovered from
+      weekly rosters after the league file came back without names.` : ""}</p>` : ""}
     <p class="note">A pick is measured against the <strong>median return of nearby picks</strong>
     in this league's own draft, so "steal" means beating the going rate for where he was taken
     rather than simply being good. Grades are curved across the twelve drafts.
@@ -801,17 +897,43 @@ function renderManagerProfiles(data, ctx) {
   const stat = (k, v, sub) => `<div class="mp-stat"><span>${k}</span><b>${v}</b>${
     sub ? `<i>${sub}</i>` : ""}</div>`;
 
-  const h2hRow = ctx.swap ? ctx.swap.teams.filter((t) => t !== id).map((t) => {
-    const rec = ctx.h2h && ctx.h2h[id] && ctx.h2h[id][t];
-    return `<div class="mp-h2h"><span>${nm(t)}</span><b>${
-      rec ? `${rec.w}&ndash;${rec.l}` : "&ndash;"}</b></div>`;
-  }).join("") : "";
+  /*
+   * All-time head-to-head, not just this season. Current managers first in
+   * descending win order, then anyone who has since left the league — those
+   * games happened and dropping them would understate the record.
+   */
+  const mine = (ctx.h2h && ctx.h2h[id]) || {};
+  const active = Object.keys(mine).filter((k) => !k.startsWith("slug:"))
+    .map((k) => ({ key: k, label: nm(Number(k)), rec: mine[k], gone: false }))
+    .filter((x) => Number(x.key) !== id);
+  const departed = Object.keys(mine).filter((k) => k.startsWith("slug:"))
+    .map((k) => ({ key: k, rec: mine[k], gone: true,
+      label: (ctx.h2hNames && ctx.h2hNames[k.slice(5)]) || k.slice(5) }));
+  const order = (x, y) => (y.rec.w - y.rec.l) - (x.rec.w - x.rec.l)
+    || (y.rec.w + y.rec.l) - (x.rec.w + x.rec.l);
+  active.sort(order); departed.sort(order);
+  const line = (x) => {
+    const n = x.rec.w + x.rec.l;
+    const cls = x.rec.w > x.rec.l ? " up" : x.rec.w < x.rec.l ? " down" : "";
+    return `<div class="mp-h2h${x.gone ? " gone" : ""}">
+      <span>${escHtml(x.label)}${x.gone ? "<i>inactive</i>" : ""}</span>
+      <b class="${cls.trim()}">${x.rec.w}&ndash;${x.rec.l}</b></div>`;
+  };
+  const tot = [...active, ...departed].reduce((a, x) =>
+    ({ w: a.w + x.rec.w, l: a.l + x.rec.l }), { w: 0, l: 0 });
+  const h2hRow = (active.map(line).join("") + departed.map(line).join(""))
+    || '<div class="mp-empty">No completed games on file.</div>';
 
+  // Every pick a manager made, in order — including ones whose player can no
+  // longer be identified. Omitting those renumbered the draft and hid four of
+  // Aidan Goss's sixteen picks.
   const myPicks = ctx.draft
-    ? ctx.draft.rows.filter((r) => r.teamId === id).slice(0, 16).map((r) => `
-        <div class="mp-pick"><span class="mp-pk">${r.round}.${String(((r.pick - 1) % 12) + 1).padStart(2, "0")}</span>
+    ? ctx.draft.rows.filter((r) => r.teamId === id).map((r) => `
+        <div class="mp-pick${r.missing ? " unknown" : ""}">
+        <span class="mp-pk">${r.round}.${String(((r.pick - 1) % 12) + 1).padStart(2, "0")}</span>
         <span class="mp-pn">${escHtml(r.name)}<i>${r.pos}</i></span>
-        <span class="mp-pv${r.value >= 0 ? " up" : " down"}">${r.value >= 0 ? "+" : ""}${r.value.toFixed(0)}</span></div>`).join("")
+        <span class="mp-pv${r.missing ? "" : r.value >= 0 ? " up" : " down"}">${
+          r.missing ? "&mdash;" : (r.value >= 0 ? "+" : "") + r.value.toFixed(0)}</span></div>`).join("")
     : "";
 
   const myTrades = ctx.impact
@@ -847,7 +969,10 @@ function renderManagerProfiles(data, ctx) {
             `vs ${sw.avgWins.toFixed(1)} avg wins`) : ""}
       </div>
       <div class="mp-cols">
-        <div class="mp-col"><div class="mp-col-h">Head to Head</div><div class="mp-h2hs">${h2hRow}</div></div>
+        <div class="mp-col"><div class="mp-col-h">Head to Head
+          <i>${ctx.h2hMeta && ctx.h2hMeta.complete
+              ? `all-time &middot; ${ctx.h2hMeta.seasons[0]}&ndash;${ctx.h2hMeta.seasons[ctx.h2hMeta.seasons.length - 1]} &middot; ${tot.w}&ndash;${tot.l}`
+              : "current season only"}</i></div><div class="mp-h2hs">${h2hRow}</div></div>
         <div class="mp-col"><div class="mp-col-h">Draft Class</div><div class="mp-picks">${myPicks || '<div class="mp-empty">No picks on file.</div>'}</div></div>
         <div class="mp-col"><div class="mp-col-h">Trades</div><div class="mp-trades">${myTrades || '<div class="mp-empty">No trades this season.</div>'}</div></div>
       </div>
@@ -861,12 +986,105 @@ document.addEventListener("click", function (e) {
   if (window.__ANALYSIS_CTX) renderManagerProfiles(window.B12Live, window.__ANALYSIS_CTX);
 });
 
+/* =========================================================================
+ * COMPLETE HEAD-TO-HEAD, for the manager profiles
+ *
+ * The first version of this counted only the current season's regular-season
+ * games, which is wrong for a league that has been running since 2023 — most
+ * of these managers have four years of history against each other, and the
+ * profile was quietly throwing it away.
+ *
+ * index.html already assembles the authoritative record in ALL_H2H: 2023 from
+ * the league's own transcript, 2024-25 from ESPN's history file, the current
+ * season live, plus real playoff games and Hawkins Cup results, with
+ * consolation-ladder games excluded. That is the record the Head-to-Head page
+ * shows, so the profiles must read the same array or the two will disagree.
+ *
+ * The join is fiddly for one reason: ALL_H2H keys managers by slug ("hawkins")
+ * while everything in this file keys by ESPN teamId. MGRS maps slug -> full
+ * name and TEAM_MANAGER_MAP maps teamId -> full name, so names are the bridge.
+ * Departed managers have no teamId at all, so they are carried by slug and
+ * surfaced separately — Hawkins really did play Dillon Jacobs in 2024, and
+ * dropping those games would misstate his record.
+ * ========================================================================= */
+function buildCompleteH2H(data) {
+  const season = (data.live || {}).season;
+  const empty = { byTeam: {}, names: {}, meta: { complete: false, seasons: [], games: 0 } };
+  const rows = (typeof ALL_H2H !== "undefined" && ALL_H2H.length) ? ALL_H2H : null;
+  if (!rows || typeof MGRS === "undefined") {
+    // Fall back to the current season so the panel still renders something
+    // truthful, clearly labelled as partial.
+    const byTeam = {};
+    (data.live.seasonMatchups || []).filter((g) =>
+      (g.playoffTierType || "NONE") === "NONE" && g.winner && g.winner !== "UNDECIDED")
+      .forEach((g) => {
+        const [a, b] = [g.homeTeamId, g.awayTeamId];
+        ((byTeam[a] = byTeam[a] || {})[b] = byTeam[a][b] || { w: 0, l: 0 });
+        ((byTeam[b] = byTeam[b] || {})[a] = byTeam[b][a] || { w: 0, l: 0 });
+        if (g.homeScore === g.awayScore) return;
+        if (g.homeScore > g.awayScore) { byTeam[a][b].w++; byTeam[b][a].l++; }
+        else { byTeam[b][a].w++; byTeam[a][b].l++; }
+      });
+    return { byTeam, names: {}, meta: { complete: false, seasons: [season], games: 0 } };
+  }
+
+  // slug <-> teamId, bridged by full name.
+  const slugByName = {}; MGRS.forEach((m) => { slugByName[m.name] = m.id; });
+  const nameBySlug = {}; MGRS.forEach((m) => { nameBySlug[m.id] = m.name; });
+  const teamBySlug = {}, slugByTeam = {};
+  Object.keys(TEAM_MANAGER_MAP).forEach((tid) => {
+    const slug = slugByName[TEAM_MANAGER_MAP[tid].manager];
+    if (slug) { teamBySlug[slug] = Number(tid); slugByTeam[tid] = slug; }
+  });
+
+  const bySlug = {};
+  const seasons = new Set();
+  let counted = 0;
+  rows.forEach((r) => {
+    const a = r[1], sa = r[2], b = r[3], sb = r[4];
+    if (sa === sb) return;                      // a tie moves neither record
+    seasons.add(r[6]);
+    counted++;
+    const w = sa > sb ? a : b, l = sa > sb ? b : a;
+    ((bySlug[w] = bySlug[w] || {})[l] = bySlug[w][l] || { w: 0, l: 0 }).w++;
+    ((bySlug[l] = bySlug[l] || {})[w] = bySlug[l][w] || { w: 0, l: 0 }).l++;
+  });
+
+  // Re-key to teamIds where a current manager exists; keep slugs for the rest
+  // so a profile can still show "vs Dillon Jacobs (inactive)".
+  const byTeam = {};
+  Object.keys(slugByTeam).forEach((tid) => {
+    const mySlug = slugByTeam[tid];
+    const mine = bySlug[mySlug] || {};
+    const out = {};
+    Object.keys(mine).forEach((oppSlug) => {
+      const oppTeam = teamBySlug[oppSlug];
+      out[oppTeam != null ? oppTeam : `slug:${oppSlug}`] = mine[oppSlug];
+    });
+    byTeam[tid] = out;
+  });
+
+  return { byTeam, names: nameBySlug,
+    meta: { complete: true, seasons: [...seasons].sort(), games: counted } };
+}
+
 /* ----------------------------------------------------------- bootstrap --- */
 async function runAnalysis(data) {
   if (!data || !data.live) return;
   const byWeek = await ensureWeeklyData(data);
   const mistakes = computeLineupMistakes(data, byWeek);
-  const draft = computeDraftGrades(data, byWeek);
+  /*
+   * Grade once to find which picks still have no name, resolve just those
+   * against ESPN's athlete endpoint, then grade again with the full set.
+   * Two passes rather than one so the lookup only ever fires for the handful
+   * that actually need it.
+   */
+  let draft = computeDraftGrades(data, byWeek);
+  if (draft && draft.unresolvedPicks) {
+    const missingIds = draft.rows.filter((r) => r.missing).map((r) => r.playerId);
+    const extra = await resolvePlayerNames(missingIds);
+    if (Object.keys(extra).length) draft = computeDraftGrades(data, byWeek, extra);
+  }
   let trades = null;
   try { trades = await fetch("trades_2026.json", { cache: "no-store" }).then((r) => r.json()); }
   catch (e) { console.warn("trades_2026.json not available:", e.message); }
@@ -875,20 +1093,10 @@ async function runAnalysis(data) {
   const seasonTable = typeof computeSeasonTable === "function" ? computeSeasonTable(data) : null;
   const playoff = typeof computePlayoffPath === "function" ? computePlayoffPath(data) : null;
 
-  // Head-to-head grid, per manager, from the same match list.
-  const h2h = {};
-  (data.live.seasonMatchups || []).filter((g) =>
-    (g.playoffTierType || "NONE") === "NONE" && g.winner && g.winner !== "UNDECIDED")
-    .forEach((g) => {
-      const [a, b] = [g.homeTeamId, g.awayTeamId];
-      const aw = g.homeScore > g.awayScore;
-      ((h2h[a] = h2h[a] || {})[b] = h2h[a][b] || { w: 0, l: 0 });
-      ((h2h[b] = h2h[b] || {})[a] = h2h[b][a] || { w: 0, l: 0 });
-      if (g.homeScore === g.awayScore) return;
-      if (aw) { h2h[a][b].w++; h2h[b][a].l++; } else { h2h[b][a].w++; h2h[a][b].l++; }
-    });
+  const h2h = buildCompleteH2H(data);
 
-  const ctx = { mistakes, draft, impact, swap, seasonTable, playoff, h2h };
+  const ctx = { mistakes, draft, impact, swap, seasonTable, playoff,
+    h2h: h2h.byTeam, h2hMeta: h2h.meta, h2hNames: h2h.names };
   window.__ANALYSIS_CTX = ctx;
 
   try { renderLineupMistakes(data, byWeek); } catch (e) { console.error(e); }
@@ -902,6 +1110,6 @@ async function runAnalysis(data) {
 document.addEventListener("b12live:ready", (e) => { runAnalysis(e.detail); });
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { optimalLineup, computeLineupMistakes, computeTradeImpact,
+  module.exports = { optimalLineup, computeLineupMistakes, computeTradeImpact, buildCompleteH2H,
     computeDraftGrades, computeAwards, computeWhatIf, gameKey, LINEUP, STARTER_COUNT };
 }
