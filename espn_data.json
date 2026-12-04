@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-04T13:31:15.256851+00:00",
+  "pulledAt": "2026-12-04T21:27:46.587297+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 13,
@@ -91,7 +91,7 @@
     },
     {
       "teamId": 1,
-      "name": "Joyce Copemaxxing Tuten",
+      "name": "Hawkins Copemaxxing Ripz",
       "abbrev": "NNT",
       "wins": 6,
       "losses": 6,
@@ -160,7 +160,7 @@
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 122.1,
+      "awayProjected": 125.66,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -169,11 +169,11 @@
       "homeTeamId": 9,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 105.44,
+      "homeProjected": 119.11,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 119.05,
+      "awayProjected": 119.52,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -182,11 +182,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 123.46,
+      "homeProjected": 123.49,
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 41.2,
-      "awayProjected": 110.48,
+      "awayProjected": 110.4,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 19.6,
-      "homeProjected": 113.05,
+      "homeProjected": 96.88,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 120.75,
+      "awayProjected": 120.74,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -208,11 +208,11 @@
       "homeTeamId": 12,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 105.04,
+      "homeProjected": 105.03,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 112.03,
+      "awayProjected": 112.14,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -221,11 +221,11 @@
       "homeTeamId": 10,
       "homeScore": 0.0,
       "homeLive": 2.5,
-      "homeProjected": 109.45,
+      "homeProjected": 109.49,
       "awayTeamId": 7,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 122.75,
+      "awayProjected": 122.78,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     }
@@ -1697,7 +1697,7 @@
         "proTeam": "SF",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 16.9
       },
       {
@@ -1829,7 +1829,7 @@
         "proTeam": "PIT",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 12.6
       },
       {
@@ -1989,7 +1989,7 @@
         "name": "Malik Nabers",
         "pos": "WR",
         "proTeam": "NYG",
-        "lineupSlotId": 4,
+        "lineupSlotId": 23,
         "starter": true,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 11.7
@@ -2001,7 +2001,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 0
       },
       {
@@ -2039,7 +2039,7 @@
         "name": "Matthew Golden",
         "pos": "WR",
         "proTeam": "GB",
-        "lineupSlotId": 23,
+        "lineupSlotId": 4,
         "starter": true,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 4.9
@@ -2233,7 +2233,7 @@
         "proTeam": "CIN",
         "lineupSlotId": 0,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 19.14
       },
       {
@@ -2265,16 +2265,6 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 11.0
-      },
-      {
-        "playerId": 4431268,
-        "name": "Chimere Dike",
-        "pos": "WR",
-        "proTeam": "TEN",
-        "lineupSlotId": 23,
-        "starter": true,
-        "injuryStatus": "QUESTIONABLE",
-        "appliedTotal": 8.9
       },
       {
         "playerId": 4576297,
@@ -2315,6 +2305,16 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 8.8
+      },
+      {
+        "playerId": 4241463,
+        "name": "Jerry Jeudy",
+        "pos": "WR",
+        "proTeam": "CLE",
+        "lineupSlotId": 23,
+        "starter": true,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 18.0
       }
     ],
     "5": [
@@ -2375,7 +2375,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 0
       },
       {
@@ -2485,7 +2485,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 10.8
       }
     ],
@@ -2657,7 +2657,7 @@
         "proTeam": "NE",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 12.2
       }
     ],
@@ -2699,7 +2699,7 @@
         "proTeam": "SF",
         "lineupSlotId": 0,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
@@ -2779,18 +2779,8 @@
         "proTeam": "CAR",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
-        "appliedTotal": 2.4
-      },
-      {
-        "playerId": 15864,
-        "name": "Geno Smith",
-        "pos": "QB",
-        "proTeam": "NYJ",
-        "lineupSlotId": 20,
-        "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 13.52
+        "appliedTotal": 2.4
       },
       {
         "playerId": 16737,
@@ -2831,6 +2821,16 @@
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 11.0
+      },
+      {
+        "playerId": 3117256,
+        "name": "Dalton Schultz",
+        "pos": "TE",
+        "proTeam": "HOU",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 11.6
       }
     ],
     "8": [
@@ -2931,7 +2931,7 @@
         "proTeam": "CLE",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 11.3
       },
       {
@@ -3013,7 +3013,7 @@
         "proTeam": "PHI",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0.7
       },
       {
@@ -3165,7 +3165,7 @@
         "proTeam": "BUF",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 19.5
       },
       {
@@ -3347,7 +3347,7 @@
         "proTeam": "NYG",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 7.3
       },
       {
@@ -3559,7 +3559,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 23,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 12.0
       },
       {
@@ -5629,9 +5629,9 @@
       "roundPickNumber": 11,
       "teamId": 10,
       "playerId": 4241463,
-      "name": null,
-      "pos": null,
-      "proTeam": null,
+      "name": "Jerry Jeudy",
+      "pos": "WR",
+      "proTeam": "CLE",
       "keeper": false
     },
     {
