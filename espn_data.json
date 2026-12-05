@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-04T21:27:46.587297+00:00",
+  "pulledAt": "2026-12-05T07:09:19.373714+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 13,
@@ -156,11 +156,11 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 114.37,
+      "homeProjected": 114.64,
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 125.66,
+      "awayProjected": 126.0,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -169,11 +169,11 @@
       "homeTeamId": 9,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 119.11,
+      "homeProjected": 119.69,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 119.52,
+      "awayProjected": 119.58,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -182,11 +182,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 123.49,
+      "homeProjected": 123.79,
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 41.2,
-      "awayProjected": 110.4,
+      "awayProjected": 110.35,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 19.6,
-      "homeProjected": 96.88,
+      "homeProjected": 96.4,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 120.74,
+      "awayProjected": 120.69,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -208,11 +208,11 @@
       "homeTeamId": 12,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 105.03,
+      "homeProjected": 105.14,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 112.14,
+      "awayProjected": 112.77,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -221,11 +221,11 @@
       "homeTeamId": 10,
       "homeScore": 0.0,
       "homeLive": 2.5,
-      "homeProjected": 109.49,
+      "homeProjected": 109.32,
       "awayTeamId": 7,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 122.78,
+      "awayProjected": 123.11,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     }
@@ -1949,7 +1949,7 @@
         "proTeam": "ARI",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 5.9
       },
       {
@@ -2011,7 +2011,7 @@
         "proTeam": "HOU",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 6.9
       },
       {
@@ -2699,7 +2699,7 @@
         "proTeam": "SF",
         "lineupSlotId": 0,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -2773,16 +2773,6 @@
         "appliedTotal": 6.1
       },
       {
-        "playerId": 2576925,
-        "name": "Darren Waller",
-        "pos": "TE",
-        "proTeam": "CAR",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 2.4
-      },
-      {
         "playerId": 16737,
         "name": "Mike Evans",
         "pos": "WR",
@@ -2831,6 +2821,16 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 11.6
+      },
+      {
+        "playerId": 14012,
+        "name": "Andy Dalton",
+        "pos": "QB",
+        "proTeam": "ATL",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 0
       }
     ],
     "8": [
@@ -3245,7 +3245,7 @@
         "proTeam": "PHI",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "DOUBTFUL",
+        "injuryStatus": "OUT",
         "appliedTotal": 1.9
       },
       {
@@ -3477,7 +3477,7 @@
         "proTeam": "PHI",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 4.6
       },
       {
@@ -3619,7 +3619,7 @@
         "proTeam": "WSH",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 5.9
       },
       {
