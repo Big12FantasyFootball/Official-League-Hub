@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-05T07:09:19.373714+00:00",
+  "pulledAt": "2026-12-05T21:15:30.930731+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 13,
@@ -156,11 +156,11 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 114.64,
+      "homeProjected": 114.04,
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 126.0,
+      "awayProjected": 125.11,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -169,11 +169,11 @@
       "homeTeamId": 9,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 119.69,
+      "homeProjected": 118.75,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 119.58,
+      "awayProjected": 117.66,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -182,11 +182,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 123.79,
+      "homeProjected": 123.74,
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 41.2,
-      "awayProjected": 110.35,
+      "awayProjected": 106.49,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 19.6,
-      "homeProjected": 96.4,
+      "homeProjected": 96.42,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 120.69,
+      "awayProjected": 120.81,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -208,11 +208,11 @@
       "homeTeamId": 12,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 105.14,
+      "homeProjected": 103.79,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 112.77,
+      "awayProjected": 112.35,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -221,11 +221,11 @@
       "homeTeamId": 10,
       "homeScore": 0.0,
       "homeLive": 2.5,
-      "homeProjected": 109.32,
+      "homeProjected": 107.59,
       "awayTeamId": 7,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 123.11,
+      "awayProjected": 122.91,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     }
@@ -2985,14 +2985,14 @@
         "appliedTotal": 13.1
       },
       {
-        "playerId": 5081335,
-        "name": "Drew Stevens",
+        "playerId": 2473037,
+        "name": "Jason Myers",
         "pos": "K",
-        "proTeam": "WSH",
+        "proTeam": "SEA",
         "lineupSlotId": 17,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 12.0
+        "appliedTotal": 6.0
       }
     ],
     "9": [
@@ -3205,7 +3205,7 @@
         "proTeam": "CLE",
         "lineupSlotId": 6,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 10.9
       },
       {
@@ -3237,16 +3237,6 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 16.42
-      },
-      {
-        "playerId": 3121023,
-        "name": "Dallas Goedert",
-        "pos": "TE",
-        "proTeam": "PHI",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "OUT",
-        "appliedTotal": 1.9
       },
       {
         "playerId": -16007,
@@ -3305,7 +3295,7 @@
         "proTeam": "SEA",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 4.4
       },
       {
@@ -3327,6 +3317,16 @@
         "starter": false,
         "injuryStatus": null,
         "appliedTotal": -4.0
+      },
+      {
+        "playerId": 4887558,
+        "name": "Emanuel Wilson",
+        "pos": "RB",
+        "proTeam": "SEA",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 0
       }
     ],
     "11": [
@@ -5101,9 +5101,9 @@
       "roundPickNumber": 11,
       "teamId": 10,
       "playerId": 3121023,
-      "name": "Dallas Goedert",
-      "pos": "TE",
-      "proTeam": "PHI",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
@@ -5266,9 +5266,9 @@
       "roundPickNumber": 2,
       "teamId": 4,
       "playerId": 2473037,
-      "name": null,
-      "pos": null,
-      "proTeam": null,
+      "name": "Jason Myers",
+      "pos": "K",
+      "proTeam": "SEA",
       "keeper": false
     },
     {
