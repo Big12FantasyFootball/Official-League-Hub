@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-05T21:15:30.930731+00:00",
+  "pulledAt": "2026-12-06T06:57:18.697305+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 13,
@@ -156,7 +156,7 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 114.04,
+      "homeProjected": 115.86,
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -169,7 +169,7 @@
       "homeTeamId": 9,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 118.75,
+      "homeProjected": 118.13,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -182,11 +182,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 123.74,
+      "homeProjected": 123.27,
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 41.2,
-      "awayProjected": 106.49,
+      "awayProjected": 106.44,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 19.6,
-      "homeProjected": 96.42,
+      "homeProjected": 96.34,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 120.81,
+      "awayProjected": 120.82,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -208,11 +208,11 @@
       "homeTeamId": 12,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 103.79,
+      "homeProjected": 103.34,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 112.35,
+      "awayProjected": 111.68,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -221,11 +221,11 @@
       "homeTeamId": 10,
       "homeScore": 0.0,
       "homeLive": 2.5,
-      "homeProjected": 107.59,
+      "homeProjected": 106.13,
       "awayTeamId": 7,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 122.91,
+      "awayProjected": 122.92,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     }
@@ -2383,8 +2383,8 @@
         "name": "Caleb Williams",
         "pos": "QB",
         "proTeam": "CHI",
-        "lineupSlotId": 0,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 25.3
       },
@@ -2423,8 +2423,8 @@
         "name": "Cairo Santos",
         "pos": "K",
         "proTeam": "CHI",
-        "lineupSlotId": 17,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 8.0
       },
@@ -2433,8 +2433,8 @@
         "name": "Jordan Love",
         "pos": "QB",
         "proTeam": "GB",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 0,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 8.62
       },
@@ -2459,16 +2459,6 @@
         "appliedTotal": 8.8
       },
       {
-        "playerId": -16019,
-        "name": "Giants D/ST",
-        "pos": "DST",
-        "proTeam": "NYG",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": null,
-        "appliedTotal": 6.0
-      },
-      {
         "playerId": 4361579,
         "name": "Javonte Williams",
         "pos": "RB",
@@ -2487,6 +2477,16 @@
         "starter": false,
         "injuryStatus": "OUT",
         "appliedTotal": 10.8
+      },
+      {
+        "playerId": 5082424,
+        "name": "Dominic Zvada",
+        "pos": "K",
+        "proTeam": "NYG",
+        "lineupSlotId": 17,
+        "starter": true,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 10.0
       }
     ],
     "6": [
@@ -2699,7 +2699,7 @@
         "proTeam": "SF",
         "lineupSlotId": 0,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
@@ -3225,7 +3225,7 @@
         "proTeam": "DEN",
         "lineupSlotId": 21,
         "starter": false,
-        "injuryStatus": "INJURY_RESERVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -3289,16 +3289,6 @@
         "appliedTotal": 6.8
       },
       {
-        "playerId": 4685512,
-        "name": "Jadarian Price",
-        "pos": "RB",
-        "proTeam": "SEA",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "OUT",
-        "appliedTotal": 4.4
-      },
-      {
         "playerId": 4871023,
         "name": "Carnell Tate",
         "pos": "WR",
@@ -3327,6 +3317,16 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0
+      },
+      {
+        "playerId": 15818,
+        "name": "Keenan Allen",
+        "pos": "WR",
+        "proTeam": "SF",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 3.3
       }
     ],
     "11": [
@@ -4188,9 +4188,9 @@
       "roundPickNumber": 12,
       "teamId": 7,
       "playerId": 4685512,
-      "name": "Jadarian Price",
-      "pos": "RB",
-      "proTeam": "SEA",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
@@ -5277,9 +5277,9 @@
       "roundPickNumber": 3,
       "teamId": 3,
       "playerId": 15818,
-      "name": null,
-      "pos": null,
-      "proTeam": null,
+      "name": "Keenan Allen",
+      "pos": "WR",
+      "proTeam": "SF",
       "keeper": false
     },
     {
