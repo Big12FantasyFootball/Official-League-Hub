@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-07T02:50:53.572948+00:00",
+  "pulledAt": "2026-12-07T07:32:35.164028+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 13,
@@ -155,8 +155,8 @@
       "matchupPeriodId": 13,
       "homeTeamId": 5,
       "homeScore": 0.0,
-      "homeLive": 96.36,
-      "homeProjected": 147.87,
+      "homeLive": 103.46,
+      "homeProjected": 148.01,
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 141.7,
@@ -172,8 +172,8 @@
       "homeProjected": 111.16,
       "awayTeamId": 4,
       "awayScore": 0.0,
-      "awayLive": 80.74,
-      "awayProjected": 94.3,
+      "awayLive": 86.74,
+      "awayProjected": 96.23,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -194,8 +194,8 @@
       "matchupPeriodId": 13,
       "homeTeamId": 3,
       "homeScore": 0.0,
-      "homeLive": 85.5,
-      "homeProjected": 106.24,
+      "homeLive": 84.5,
+      "homeProjected": 104.9,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 121.28,
@@ -211,8 +211,8 @@
       "homeProjected": 99.62,
       "awayTeamId": 6,
       "awayScore": 0.0,
-      "awayLive": 98.58,
-      "awayProjected": 112.5,
+      "awayLive": 106.02,
+      "awayProjected": 106.02,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -225,7 +225,7 @@
       "awayTeamId": 7,
       "awayScore": 0.0,
       "awayLive": 113.22,
-      "awayProjected": 117.25,
+      "awayProjected": 113.22,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     }
@@ -1830,7 +1830,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 21.3
+        "appliedTotal": 22.5
       },
       {
         "playerId": 3042519,
@@ -1850,7 +1850,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": null,
-        "appliedTotal": 35.0
+        "appliedTotal": 34.0
       },
       {
         "playerId": 4689936,
@@ -2012,7 +2012,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 11.2
+        "appliedTotal": 14.8
       },
       {
         "playerId": 4360248,
@@ -2132,7 +2132,7 @@
         "lineupSlotId": 16,
         "starter": true,
         "injuryStatus": null,
-        "appliedTotal": 6.0
+        "appliedTotal": 5.0
       },
       {
         "playerId": 4242512,
@@ -2224,7 +2224,7 @@
         "lineupSlotId": 17,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 11.0
+        "appliedTotal": 17.0
       },
       {
         "playerId": 3045147,
@@ -2314,7 +2314,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 13.4
+        "appliedTotal": 16.7
       },
       {
         "playerId": 4241463,
@@ -2376,7 +2376,7 @@
         "lineupSlotId": 2,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 10.2
+        "appliedTotal": 17.3
       },
       {
         "playerId": 4432620,
@@ -2548,7 +2548,7 @@
         "lineupSlotId": 0,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 28.92
+        "appliedTotal": 36.36
       },
       {
         "playerId": 3150744,
@@ -2830,7 +2830,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 11.6
+        "appliedTotal": 13.1
       },
       {
         "playerId": 4883647,
@@ -3499,6 +3499,16 @@
         "starter": false,
         "injuryStatus": "INJURY_RESERVE",
         "appliedTotal": 0
+      },
+      {
+        "playerId": 4249087,
+        "name": "Matt Gay",
+        "pos": "K",
+        "proTeam": "LV",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 13.0
       }
     ],
     "12": [
