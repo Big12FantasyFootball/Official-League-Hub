@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-09T00:01:24.014758+00:00",
+  "pulledAt": "2026-12-09T10:49:50.380384+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 14,
@@ -160,7 +160,7 @@
       "awayTeamId": 5,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 105.17,
+      "awayProjected": 112.19,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -212,7 +212,7 @@
       "awayTeamId": 7,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 128.52,
+      "awayProjected": 128.54,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -225,7 +225,7 @@
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 119.05,
+      "awayProjected": 117.91,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     }
@@ -1795,16 +1795,6 @@
         "appliedTotal": 22.42
       },
       {
-        "playerId": 4362619,
-        "name": "Chris Rodriguez Jr.",
-        "pos": "RB",
-        "proTeam": "JAX",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 3.2
-      },
-      {
         "playerId": 4360698,
         "name": "Joe Milton III",
         "pos": "QB",
@@ -1853,6 +1843,26 @@
         "starter": true,
         "injuryStatus": null,
         "appliedTotal": 11.0
+      },
+      {
+        "playerId": 4569559,
+        "name": "Devaughn Vele",
+        "pos": "WR",
+        "proTeam": "NO",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 12.0
+      },
+      {
+        "playerId": 4912274,
+        "name": "Sione Vaki",
+        "pos": "RB",
+        "proTeam": "DET",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 6.4
       }
     ],
     "2": [
@@ -2533,14 +2543,14 @@
         "appliedTotal": 0
       },
       {
-        "playerId": 5082424,
-        "name": "Dominic Zvada",
-        "pos": "K",
-        "proTeam": "NYG",
-        "lineupSlotId": 20,
-        "starter": false,
+        "playerId": 4569682,
+        "name": "Audric Estime",
+        "pos": "RB",
+        "proTeam": "NO",
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 5.0
+        "appliedTotal": 10.6
       }
     ],
     "6": [
@@ -2857,26 +2867,6 @@
         "appliedTotal": 0
       },
       {
-        "playerId": 4243331,
-        "name": "Cade Otton",
-        "pos": "TE",
-        "proTeam": "TB",
-        "lineupSlotId": 6,
-        "starter": true,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 9.8
-      },
-      {
-        "playerId": 3117256,
-        "name": "Dalton Schultz",
-        "pos": "TE",
-        "proTeam": "HOU",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 1.5
-      },
-      {
         "playerId": 4883647,
         "name": "Elic Ayomanor",
         "pos": "WR",
@@ -2885,6 +2875,26 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 10.4
+      },
+      {
+        "playerId": 4600981,
+        "name": "Pat Bryant",
+        "pos": "WR",
+        "proTeam": "DEN",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 31.5
+      },
+      {
+        "playerId": 3121023,
+        "name": "Dallas Goedert",
+        "pos": "TE",
+        "proTeam": "PHI",
+        "lineupSlotId": 6,
+        "starter": true,
+        "injuryStatus": "QUESTIONABLE",
+        "appliedTotal": 0
       }
     ],
     "8": [
@@ -3237,8 +3247,8 @@
         "name": "Kyren Williams",
         "pos": "RB",
         "proTeam": "LAR",
-        "lineupSlotId": 2,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 2.5
       },
@@ -3277,8 +3287,8 @@
         "name": "RJ Harvey",
         "pos": "RB",
         "proTeam": "DEN",
-        "lineupSlotId": 21,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 17.6
       },
@@ -3331,16 +3341,6 @@
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 3.0
-      },
-      {
-        "playerId": 4360635,
-        "name": "Chig Okonkwo",
-        "pos": "TE",
-        "proTeam": "WSH",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 3.2
       },
       {
         "playerId": 4871023,
@@ -3633,7 +3633,7 @@
         "proTeam": "MIN",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 6.1
       },
       {
@@ -5165,9 +5165,9 @@
       "roundPickNumber": 11,
       "teamId": 10,
       "playerId": 3121023,
-      "name": null,
-      "pos": null,
-      "proTeam": null,
+      "name": "Dallas Goedert",
+      "pos": "TE",
+      "proTeam": "PHI",
       "keeper": false
     },
     {
@@ -5352,9 +5352,9 @@
       "roundPickNumber": 4,
       "teamId": 6,
       "playerId": 4362619,
-      "name": "Chris Rodriguez Jr.",
-      "pos": "RB",
-      "proTeam": "JAX",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
