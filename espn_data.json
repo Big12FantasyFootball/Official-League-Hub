@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-08T10:37:35.302747+00:00",
+  "pulledAt": "2026-12-09T00:01:24.014758+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 14,
@@ -156,11 +156,11 @@
       "homeTeamId": 12,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 73.11,
+      "homeProjected": 76.56,
       "awayTeamId": 5,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 92.79,
+      "awayProjected": 105.17,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -169,11 +169,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 131.84,
+      "homeProjected": 131.85,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 111.16,
+      "awayProjected": 120.16,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -182,11 +182,11 @@
       "homeTeamId": 8,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 115.84,
+      "homeProjected": 115.64,
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 120.35,
+      "awayProjected": 120.54,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 105.21,
+      "homeProjected": 118.83,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 106.21,
+      "awayProjected": 121.92,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -208,11 +208,11 @@
       "homeTeamId": 9,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 88.5,
+      "homeProjected": 101.81,
       "awayTeamId": 7,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 120.89,
+      "awayProjected": 128.52,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -221,7 +221,7 @@
       "homeTeamId": 2,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 126.62,
+      "homeProjected": 126.63,
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -1751,7 +1751,7 @@
         "proTeam": "SF",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -1793,16 +1793,6 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 22.42
-      },
-      {
-        "playerId": -16004,
-        "name": "Bengals D/ST",
-        "pos": "DST",
-        "proTeam": "CIN",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": null,
-        "appliedTotal": 3.0
       },
       {
         "playerId": 4362619,
@@ -1933,7 +1923,7 @@
         "proTeam": "NYJ",
         "lineupSlotId": 21,
         "starter": false,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -2053,9 +2043,9 @@
         "name": "Bhayshul Tuten",
         "pos": "RB",
         "proTeam": "JAX",
-        "lineupSlotId": 21,
-        "starter": false,
-        "injuryStatus": "OUT",
+        "lineupSlotId": 23,
+        "starter": true,
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -2173,9 +2163,9 @@
         "name": "CeeDee Lamb",
         "pos": "WR",
         "proTeam": "DAL",
-        "lineupSlotId": 23,
-        "starter": true,
-        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 20.9
       },
       {
@@ -2193,7 +2183,7 @@
         "name": "Malik Willis",
         "pos": "QB",
         "proTeam": "MIA",
-        "lineupSlotId": 20,
+        "lineupSlotId": 21,
         "starter": false,
         "injuryStatus": "INJURY_RESERVE",
         "appliedTotal": 0
@@ -2245,7 +2235,7 @@
         "name": "Khalil Shakir",
         "pos": "WR",
         "proTeam": "BUF",
-        "lineupSlotId": 4,
+        "lineupSlotId": 23,
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 20.0
@@ -2255,8 +2245,8 @@
         "name": "Zay Flowers",
         "pos": "WR",
         "proTeam": "BAL",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 4,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
@@ -2375,8 +2365,8 @@
         "name": "Jerry Jeudy",
         "pos": "WR",
         "proTeam": "CLE",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 9.2
       }
@@ -2397,7 +2387,7 @@
         "name": "A.J. Brown",
         "pos": "WR",
         "proTeam": "NE",
-        "lineupSlotId": 20,
+        "lineupSlotId": 21,
         "starter": false,
         "injuryStatus": "INJURY_RESERVE",
         "appliedTotal": 0
@@ -2407,7 +2397,7 @@
         "name": "Jeremiyah Love",
         "pos": "RB",
         "proTeam": "ARI",
-        "lineupSlotId": 21,
+        "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "INJURY_RESERVE",
         "appliedTotal": 0
@@ -2439,7 +2429,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -2527,9 +2517,9 @@
         "name": "Javonte Williams",
         "pos": "RB",
         "proTeam": "DAL",
-        "lineupSlotId": 2,
-        "starter": true,
-        "injuryStatus": "ACTIVE",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 7.6
       },
       {
@@ -2539,7 +2529,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -2691,7 +2681,7 @@
         "proTeam": "LV",
         "lineupSlotId": 6,
         "starter": true,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -2741,7 +2731,7 @@
         "name": "Travis Etienne Jr.",
         "pos": "RB",
         "proTeam": "NO",
-        "lineupSlotId": 2,
+        "lineupSlotId": 23,
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 13.4
@@ -2831,8 +2821,8 @@
         "name": "Dylan Sampson",
         "pos": "RB",
         "proTeam": "CLE",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 10.1
       },
@@ -2861,8 +2851,8 @@
         "name": "Derrick Henry",
         "pos": "RB",
         "proTeam": "BAL",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
@@ -3087,7 +3077,7 @@
         "proTeam": "CIN",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -3411,7 +3401,7 @@
         "proTeam": "NYG",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "OUT",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
