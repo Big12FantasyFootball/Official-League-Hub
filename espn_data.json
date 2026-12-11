@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-10T14:01:57.128317+00:00",
+  "pulledAt": "2026-12-11T06:32:43.940674+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 14,
@@ -155,12 +155,12 @@
       "matchupPeriodId": 14,
       "homeTeamId": 12,
       "homeScore": 0.0,
-      "homeLive": 0.0,
-      "homeProjected": 99.21,
+      "homeLive": 10.0,
+      "homeProjected": 105.06,
       "awayTeamId": 5,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 112.2,
+      "awayProjected": 112.34,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -168,12 +168,12 @@
       "matchupPeriodId": 14,
       "homeTeamId": 1,
       "homeScore": 0.0,
-      "homeLive": 0.0,
-      "homeProjected": 130.72,
+      "homeLive": 13.5,
+      "homeProjected": 116.17,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 120.17,
+      "awayProjected": 120.08,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -181,12 +181,12 @@
       "matchupPeriodId": 14,
       "homeTeamId": 8,
       "homeScore": 0.0,
-      "homeLive": 0.0,
-      "homeProjected": 115.62,
+      "homeLive": 13.0,
+      "homeProjected": 121.1,
       "awayTeamId": 11,
       "awayScore": 0.0,
-      "awayLive": 0.0,
-      "awayProjected": 120.57,
+      "awayLive": 15.3,
+      "awayProjected": 116.29,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 119.58,
+      "homeProjected": 106.17,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 122.06,
+      "awayProjected": 122.13,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -208,11 +208,11 @@
       "homeTeamId": 9,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 108.94,
+      "homeProjected": 108.86,
       "awayTeamId": 7,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 128.53,
+      "awayProjected": 125.04,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -220,12 +220,12 @@
       "matchupPeriodId": 14,
       "homeTeamId": 2,
       "homeScore": 0.0,
-      "homeLive": 0.0,
-      "homeProjected": 126.62,
+      "homeLive": 9.8,
+      "homeProjected": 124.89,
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 117.9,
+      "awayProjected": 117.94,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     }
@@ -1742,15 +1742,15 @@
         "lineupSlotId": 2,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 15.6
+        "appliedTotal": 23.1
       },
       {
         "playerId": 3126486,
         "name": "Deebo Samuel Sr.",
         "pos": "WR",
         "proTeam": "SF",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
@@ -1762,15 +1762,15 @@
         "lineupSlotId": 17,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 13.0
+        "appliedTotal": 19.0
       },
       {
         "playerId": 4711533,
         "name": "Ollie Gordon II",
         "pos": "RB",
         "proTeam": "MIA",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 5.6
       },
@@ -1894,7 +1894,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 16.8
+        "appliedTotal": 26.5
       },
       {
         "playerId": -16023,
@@ -1924,7 +1924,7 @@
         "lineupSlotId": 6,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 10.8
+        "appliedTotal": 20.6
       },
       {
         "playerId": 4723820,
@@ -2297,7 +2297,7 @@
         "proTeam": "CIN",
         "lineupSlotId": 0,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 10.24
       },
       {
@@ -2371,14 +2371,14 @@
         "appliedTotal": 7.9
       },
       {
-        "playerId": 4241463,
-        "name": "Jerry Jeudy",
-        "pos": "WR",
-        "proTeam": "CLE",
+        "playerId": 4682745,
+        "name": "Jaylen Wright",
+        "pos": "RB",
+        "proTeam": "MIA",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
-        "appliedTotal": 9.2
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 2.4
       }
     ],
     "5": [
@@ -2437,7 +2437,7 @@
         "name": "Parker Washington",
         "pos": "WR",
         "proTeam": "JAX",
-        "lineupSlotId": 4,
+        "lineupSlotId": 23,
         "starter": true,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
@@ -2507,7 +2507,7 @@
         "name": "Rome Odunze",
         "pos": "WR",
         "proTeam": "CHI",
-        "lineupSlotId": 23,
+        "lineupSlotId": 4,
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 29.9
@@ -2520,7 +2520,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 11.3
+        "appliedTotal": 18.6
       },
       {
         "playerId": 4361579,
@@ -2539,7 +2539,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
@@ -2722,7 +2722,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 3.9
+        "appliedTotal": 13.3
       }
     ],
     "7": [
@@ -2804,7 +2804,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 12.6
+        "appliedTotal": 20.7
       },
       {
         "playerId": -16002,
@@ -2905,7 +2905,7 @@
         "proTeam": "WSH",
         "lineupSlotId": 0,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0.4
       },
       {
@@ -2926,7 +2926,7 @@
         "lineupSlotId": 16,
         "starter": true,
         "injuryStatus": null,
-        "appliedTotal": 6.0
+        "appliedTotal": 19.0
       },
       {
         "playerId": 4870795,
@@ -3087,7 +3087,7 @@
         "proTeam": "CIN",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
@@ -3108,7 +3108,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 11.5
+        "appliedTotal": 22.5
       },
       {
         "playerId": 3917232,
@@ -3237,7 +3237,7 @@
         "name": "Ladd McConkey",
         "pos": "WR",
         "proTeam": "LAC",
-        "lineupSlotId": 4,
+        "lineupSlotId": 23,
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 17.2
@@ -3347,7 +3347,7 @@
         "name": "Carnell Tate",
         "pos": "WR",
         "proTeam": "TEN",
-        "lineupSlotId": 23,
+        "lineupSlotId": 4,
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 30.7
@@ -3462,7 +3462,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 21.68
+        "appliedTotal": 26.22
       },
       {
         "playerId": 4837248,
@@ -3502,7 +3502,7 @@
         "lineupSlotId": 23,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 40.9
+        "appliedTotal": 56.2
       },
       {
         "playerId": 4426502,
@@ -3525,16 +3525,6 @@
         "appliedTotal": 11.2
       },
       {
-        "playerId": 4431545,
-        "name": "Will Shipley",
-        "pos": "RB",
-        "proTeam": "PHI",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 3.1
-      },
-      {
         "playerId": 4360516,
         "name": "Tyrone Tracy Jr.",
         "pos": "RB",
@@ -3545,14 +3535,24 @@
         "appliedTotal": 0
       },
       {
-        "playerId": 4249087,
-        "name": "Matt Gay",
+        "playerId": 15683,
+        "name": "Justin Tucker",
         "pos": "K",
-        "proTeam": "LV",
+        "proTeam": "KC",
         "lineupSlotId": 17,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 0
+        "appliedTotal": 9.0
+      },
+      {
+        "playerId": 2576336,
+        "name": "Ameer Abdullah",
+        "pos": "RB",
+        "proTeam": "JAX",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 8.9
       }
     ],
     "12": [
@@ -3623,7 +3623,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 23,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 17.3
       },
       {
@@ -3634,7 +3634,7 @@
         "lineupSlotId": 4,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 6.1
+        "appliedTotal": 16.1
       },
       {
         "playerId": 4426385,
@@ -3687,16 +3687,6 @@
         "appliedTotal": 5.2
       },
       {
-        "playerId": -16022,
-        "name": "Cardinals D/ST",
-        "pos": "DST",
-        "proTeam": "ARI",
-        "lineupSlotId": 16,
-        "starter": true,
-        "injuryStatus": null,
-        "appliedTotal": 6.0
-      },
-      {
         "playerId": 4432773,
         "name": "Brian Thomas Jr.",
         "pos": "WR",
@@ -3725,6 +3715,16 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 3.9
+      },
+      {
+        "playerId": -16011,
+        "name": "Colts D/ST",
+        "pos": "DST",
+        "proTeam": "IND",
+        "lineupSlotId": 16,
+        "starter": true,
+        "injuryStatus": null,
+        "appliedTotal": 0
       }
     ]
   },
@@ -5693,9 +5693,9 @@
       "roundPickNumber": 11,
       "teamId": 10,
       "playerId": 4241463,
-      "name": "Jerry Jeudy",
-      "pos": "WR",
-      "proTeam": "CLE",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
