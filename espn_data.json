@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-12T06:30:01.205875+00:00",
+  "pulledAt": "2026-12-12T14:26:57.376794+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 14,
@@ -225,7 +225,7 @@
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 118.29,
+      "awayProjected": 119.43,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     }
@@ -3247,8 +3247,8 @@
         "name": "Kyren Williams",
         "pos": "RB",
         "proTeam": "LAR",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 2.5
       },
@@ -3287,8 +3287,8 @@
         "name": "RJ Harvey",
         "pos": "RB",
         "proTeam": "DEN",
-        "lineupSlotId": 2,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 17.6
       },
