@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-12T14:26:57.376794+00:00",
+  "pulledAt": "2026-12-13T05:10:33.313092+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 14,
@@ -156,11 +156,11 @@
       "homeTeamId": 12,
       "homeScore": 0.0,
       "homeLive": 10.0,
-      "homeProjected": 105.07,
+      "homeProjected": 108.1,
       "awayTeamId": 5,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 112.32,
+      "awayProjected": 108.84,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -173,7 +173,7 @@
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 120.02,
+      "awayProjected": 120.01,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 112.78,
+      "homeProjected": 112.69,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 122.11,
+      "awayProjected": 121.5,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -1871,7 +1871,7 @@
         "name": "Quinshon Judkins",
         "pos": "RB",
         "proTeam": "CLE",
-        "lineupSlotId": 20,
+        "lineupSlotId": 21,
         "starter": false,
         "injuryStatus": "OUT",
         "appliedTotal": 10.4
@@ -1931,7 +1931,7 @@
         "name": "Omar Cooper Jr.",
         "pos": "WR",
         "proTeam": "NYJ",
-        "lineupSlotId": 21,
+        "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0
@@ -2027,14 +2027,14 @@
         "appliedTotal": 8.0
       },
       {
-        "playerId": 4361529,
-        "name": "Isiah Pacheco",
-        "pos": "RB",
-        "proTeam": "DET",
+        "playerId": 4686422,
+        "name": "Xavier Hutchinson",
+        "pos": "WR",
+        "proTeam": "HOU",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "INJURY_RESERVE",
-        "appliedTotal": 0
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 12.3
       }
     ],
     "3": [
@@ -2437,9 +2437,9 @@
         "name": "Parker Washington",
         "pos": "WR",
         "proTeam": "JAX",
-        "lineupSlotId": 23,
-        "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "OUT",
         "appliedTotal": 0
       },
       {
@@ -2457,8 +2457,8 @@
         "name": "Jalen Coker",
         "pos": "WR",
         "proTeam": "CAR",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 2.0
       },
@@ -2579,8 +2579,8 @@
         "name": "Jaylen Waddle",
         "pos": "WR",
         "proTeam": "DEN",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 10.6
       },
@@ -2639,8 +2639,8 @@
         "name": "Justice Hill",
         "pos": "RB",
         "proTeam": "BAL",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
@@ -3531,7 +3531,7 @@
         "proTeam": "NYG",
         "lineupSlotId": 21,
         "starter": false,
-        "injuryStatus": "INJURY_RESERVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
       {
@@ -3623,7 +3623,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 23,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 17.3
       },
       {
@@ -5242,9 +5242,9 @@
       "roundPickNumber": 6,
       "teamId": 1,
       "playerId": 4361529,
-      "name": "Isiah Pacheco",
-      "pos": "RB",
-      "proTeam": "DET",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
