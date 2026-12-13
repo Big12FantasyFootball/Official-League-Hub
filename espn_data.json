@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-13T05:10:33.313092+00:00",
+  "pulledAt": "2026-12-13T12:55:25.290799+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 14,
@@ -160,7 +160,7 @@
       "awayTeamId": 5,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 108.84,
+      "awayProjected": 109.15,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -169,7 +169,7 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 13.5,
-      "homeProjected": 116.21,
+      "homeProjected": 119.64,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -182,7 +182,7 @@
       "homeTeamId": 8,
       "homeScore": 0.0,
       "homeLive": 13.0,
-      "homeProjected": 121.47,
+      "homeProjected": 122.72,
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 15.3,
@@ -199,7 +199,7 @@
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 121.5,
+      "awayProjected": 121.69,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -212,7 +212,7 @@
       "awayTeamId": 7,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 121.2,
+      "awayProjected": 111.34,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     },
@@ -221,11 +221,11 @@
       "homeTeamId": 2,
       "homeScore": 0.0,
       "homeLive": 9.8,
-      "homeProjected": 120.65,
+      "homeProjected": 121.41,
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 119.43,
+      "awayProjected": 119.69,
       "winner": "UNDECIDED",
       "playoffTierType": "NONE"
     }
@@ -1809,8 +1809,8 @@
         "name": "D'Andre Swift",
         "pos": "RB",
         "proTeam": "CHI",
-        "lineupSlotId": 2,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 3.5
       },
@@ -1859,8 +1859,8 @@
         "name": "Sione Vaki",
         "pos": "RB",
         "proTeam": "DET",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 6.4
       }
@@ -2731,8 +2731,8 @@
         "name": "Jahmyr Gibbs",
         "pos": "RB",
         "proTeam": "DET",
-        "lineupSlotId": 2,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 23.5
       },
@@ -2861,8 +2861,8 @@
         "name": "Derrick Henry",
         "pos": "RB",
         "proTeam": "BAL",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
@@ -3247,8 +3247,8 @@
         "name": "Kyren Williams",
         "pos": "RB",
         "proTeam": "LAR",
-        "lineupSlotId": 2,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 2.5
       },
@@ -3287,8 +3287,8 @@
         "name": "RJ Harvey",
         "pos": "RB",
         "proTeam": "DEN",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 17.6
       },
