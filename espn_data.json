@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-16T06:30:17.717801+00:00",
+  "pulledAt": "2026-12-16T11:33:08.412732+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 15,
@@ -225,7 +225,7 @@
       "awayTeamId": 3,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 126.68,
+      "awayProjected": 130.9,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -2246,16 +2246,6 @@
         "appliedTotal": 0
       },
       {
-        "playerId": -16013,
-        "name": "Raiders D/ST",
-        "pos": "DST",
-        "proTeam": "LV",
-        "lineupSlotId": 16,
-        "starter": true,
-        "injuryStatus": null,
-        "appliedTotal": 1.0
-      },
-      {
         "playerId": 4362619,
         "name": "Chris Rodriguez Jr.",
         "pos": "RB",
@@ -2264,6 +2254,16 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0
+      },
+      {
+        "playerId": -16020,
+        "name": "Jets D/ST",
+        "pos": "DST",
+        "proTeam": "NYJ",
+        "lineupSlotId": 16,
+        "starter": true,
+        "injuryStatus": null,
+        "appliedTotal": 4.0
       }
     ],
     "4": [
@@ -2590,24 +2590,24 @@
         "appliedTotal": 0
       },
       {
-        "playerId": 4430539,
-        "name": "Brenton Strange",
-        "pos": "TE",
-        "proTeam": "JAX",
+        "playerId": 4038815,
+        "name": "Rico Dowdle",
+        "pos": "RB",
+        "proTeam": "PIT",
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 0
+        "appliedTotal": 4.5
       },
       {
-        "playerId": 4569682,
-        "name": "Audric Estime",
-        "pos": "RB",
-        "proTeam": "NO",
+        "playerId": -16004,
+        "name": "Bengals D/ST",
+        "pos": "DST",
+        "proTeam": "CIN",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 0.8
+        "injuryStatus": null,
+        "appliedTotal": 14.0
       }
     ],
     "6": [
@@ -3580,16 +3580,6 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 2.2
-      },
-      {
-        "playerId": 15683,
-        "name": "Justin Tucker",
-        "pos": "K",
-        "proTeam": "KC",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 9.0
       }
     ],
     "12": [
@@ -4795,9 +4785,9 @@
       "roundPickNumber": 10,
       "teamId": 3,
       "playerId": 4038815,
-      "name": null,
-      "pos": null,
-      "proTeam": null,
+      "name": "Rico Dowdle",
+      "pos": "RB",
+      "proTeam": "PIT",
       "keeper": false
     },
     {
@@ -5477,9 +5467,9 @@
       "roundPickNumber": 12,
       "teamId": 9,
       "playerId": 4430539,
-      "name": "Brenton Strange",
-      "pos": "TE",
-      "proTeam": "JAX",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
