@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-18T04:52:53.168609+00:00",
+  "pulledAt": "2026-12-18T18:04:00.023522+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 15,
@@ -156,7 +156,7 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 125.4,
+      "homeProjected": 125.3,
       "awayTeamId": null,
       "awayScore": null,
       "awayLive": null,
@@ -186,7 +186,7 @@
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 114.08,
+      "awayProjected": 114.62,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -208,11 +208,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 23.3,
-      "homeProjected": 118.35,
+      "homeProjected": 119.02,
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 4.3,
-      "awayProjected": 113.76,
+      "awayProjected": 112.36,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -1818,7 +1818,7 @@
         "proTeam": "SF",
         "lineupSlotId": 23,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 23.7
       },
       {
@@ -1958,8 +1958,8 @@
         "name": "Aaron Jones Sr.",
         "pos": "RB",
         "proTeam": "MIN",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 9.7
       },
@@ -1998,8 +1998,8 @@
         "name": "Caleb Douglas",
         "pos": "WR",
         "proTeam": "MIA",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 12.4
       },
@@ -2040,7 +2040,7 @@
         "proTeam": "TB",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 9.8
       },
       {
@@ -2354,7 +2354,7 @@
         "proTeam": "CIN",
         "lineupSlotId": 0,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 14.68
       },
       {
@@ -3354,9 +3354,9 @@
         "name": "Trevor Lawrence",
         "pos": "QB",
         "proTeam": "JAX",
-        "lineupSlotId": 0,
-        "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "OUT",
         "appliedTotal": 7.2
       },
       {
@@ -3374,8 +3374,8 @@
         "name": "Jared Goff",
         "pos": "QB",
         "proTeam": "DET",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 0,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 25.84
       },
