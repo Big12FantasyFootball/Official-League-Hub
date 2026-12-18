@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-17T18:21:41.922589+00:00",
+  "pulledAt": "2026-12-18T04:52:53.168609+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 15,
@@ -156,7 +156,7 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 125.41,
+      "homeProjected": 125.4,
       "awayTeamId": null,
       "awayScore": null,
       "awayLive": null,
@@ -169,11 +169,11 @@
       "homeTeamId": 4,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 133.14,
+      "homeProjected": 133.18,
       "awayTeamId": 6,
       "awayScore": 0.0,
-      "awayLive": 0.0,
-      "awayProjected": 124.31,
+      "awayLive": 28.2,
+      "awayProjected": 131.08,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -181,12 +181,12 @@
       "matchupPeriodId": 15,
       "homeTeamId": 7,
       "homeScore": 0.0,
-      "homeLive": 0.0,
-      "homeProjected": 122.64,
+      "homeLive": 38.18,
+      "homeProjected": 123.31,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 115.63,
+      "awayProjected": 114.08,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -194,8 +194,8 @@
       "matchupPeriodId": 15,
       "homeTeamId": 11,
       "homeScore": 0.0,
-      "homeLive": 0.0,
-      "homeProjected": 9.03,
+      "homeLive": 8.0,
+      "homeProjected": 130.55,
       "awayTeamId": null,
       "awayScore": null,
       "awayLive": null,
@@ -207,12 +207,12 @@
       "matchupPeriodId": 15,
       "homeTeamId": 1,
       "homeScore": 0.0,
-      "homeLive": 0.0,
-      "homeProjected": 123.47,
+      "homeLive": 23.3,
+      "homeProjected": 118.35,
       "awayTeamId": 10,
       "awayScore": 0.0,
-      "awayLive": 0.0,
-      "awayProjected": 120.87,
+      "awayLive": 4.3,
+      "awayProjected": 113.76,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -221,11 +221,11 @@
       "homeTeamId": 9,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 127.56,
+      "homeProjected": 127.49,
       "awayTeamId": 3,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 130.88,
+      "awayProjected": 122.33,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -234,11 +234,11 @@
       "homeTeamId": 8,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 118.34,
+      "homeProjected": 119.89,
       "awayTeamId": 12,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 120.61,
+      "awayProjected": 120.14,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     }
@@ -1799,7 +1799,7 @@
         "lineupSlotId": 6,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 11.0
+        "appliedTotal": 24.8
       },
       {
         "playerId": 4569173,
@@ -1808,7 +1808,7 @@
         "proTeam": "NE",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 7.5
       },
       {
@@ -1818,8 +1818,8 @@
         "proTeam": "SF",
         "lineupSlotId": 23,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
-        "appliedTotal": 14.2
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 23.7
       },
       {
         "playerId": 4567104,
@@ -1938,8 +1938,8 @@
         "name": "Quinshon Judkins",
         "pos": "RB",
         "proTeam": "CLE",
-        "lineupSlotId": 2,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
@@ -2000,7 +2000,7 @@
         "proTeam": "MIA",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 12.4
       },
       {
@@ -2010,7 +2010,7 @@
         "proTeam": "LAR",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 9.7
       },
       {
@@ -2074,16 +2074,6 @@
         "appliedTotal": 18.1
       },
       {
-        "playerId": 4686422,
-        "name": "Xavier Hutchinson",
-        "pos": "WR",
-        "proTeam": "HOU",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "QUESTIONABLE",
-        "appliedTotal": 16.7
-      },
-      {
         "playerId": 4568024,
         "name": "Josh Williams",
         "pos": "RB",
@@ -2092,6 +2082,16 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 7.7
+      },
+      {
+        "playerId": 4601080,
+        "name": "Raheim Sanders",
+        "pos": "RB",
+        "proTeam": "CLE",
+        "lineupSlotId": 2,
+        "starter": true,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 22.7
       }
     ],
     "3": [
@@ -2152,7 +2152,7 @@
         "proTeam": "KC",
         "lineupSlotId": 0,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 13.92
       },
       {
@@ -2193,7 +2193,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 12.9
+        "appliedTotal": 21.5
       },
       {
         "playerId": 4682648,
@@ -2243,7 +2243,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 0
+        "appliedTotal": 1.9
       },
       {
         "playerId": 4362619,
@@ -2354,7 +2354,7 @@
         "proTeam": "CIN",
         "lineupSlotId": 0,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 14.68
       },
       {
@@ -2496,7 +2496,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 23,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
@@ -2688,7 +2688,7 @@
         "proTeam": "CIN",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 3.1
       },
       {
@@ -2719,7 +2719,7 @@
         "lineupSlotId": 2,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 13.6
+        "appliedTotal": 41.8
       },
       {
         "playerId": -16014,
@@ -2758,7 +2758,7 @@
         "proTeam": "TEN",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 24.8
       },
       {
@@ -2821,7 +2821,7 @@
         "lineupSlotId": 0,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 19.48
+        "appliedTotal": 42.06
       },
       {
         "playerId": 4683062,
@@ -2860,7 +2860,7 @@
         "proTeam": "NE",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 8.1
       },
       {
@@ -2881,7 +2881,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 13.0
+        "appliedTotal": 22.1
       },
       {
         "playerId": 5081397,
@@ -2901,7 +2901,7 @@
         "lineupSlotId": 4,
         "starter": true,
         "injuryStatus": "QUESTIONABLE",
-        "appliedTotal": 2.8
+        "appliedTotal": 18.4
       },
       {
         "playerId": 4597500,
@@ -2910,7 +2910,7 @@
         "proTeam": "NYJ",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 7.1
       },
       {
@@ -3154,7 +3154,7 @@
         "proTeam": "GB",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 16.8
       },
       {
@@ -3297,7 +3297,7 @@
         "lineupSlotId": 23,
         "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 18.0
+        "appliedTotal": 22.3
       },
       {
         "playerId": 4430737,
@@ -3306,7 +3306,7 @@
         "proTeam": "LAR",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 3.5
       },
       {
@@ -3437,7 +3437,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 5.9
+        "appliedTotal": 9.2
       }
     ],
     "11": [
@@ -3446,8 +3446,8 @@
         "name": "Breece Hall",
         "pos": "RB",
         "proTeam": "NYJ",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 8.6
       },
@@ -3476,8 +3476,8 @@
         "name": "Isaiah Likely",
         "pos": "TE",
         "proTeam": "NYG",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 6,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 19.6
       },
@@ -3496,8 +3496,8 @@
         "name": "Ja'Marr Chase",
         "pos": "WR",
         "proTeam": "CIN",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 4,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 15.0
       },
@@ -3506,10 +3506,10 @@
         "name": "49ers D/ST",
         "pos": "DST",
         "proTeam": "SF",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 16,
+        "starter": true,
         "injuryStatus": null,
-        "appliedTotal": 11.0
+        "appliedTotal": 19.0
       },
       {
         "playerId": 14880,
@@ -3536,8 +3536,8 @@
         "name": "Dak Prescott",
         "pos": "QB",
         "proTeam": "DAL",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 0,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
@@ -3546,8 +3546,8 @@
         "name": "Jacory Croskey-Merritt",
         "pos": "RB",
         "proTeam": "WSH",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 14.4
       },
@@ -3556,8 +3556,8 @@
         "name": "Justin Jefferson",
         "pos": "WR",
         "proTeam": "MIN",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 4,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 15.3
       },
@@ -3566,8 +3566,8 @@
         "name": "Drake London",
         "pos": "WR",
         "proTeam": "ATL",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 26.6
       },
@@ -3680,7 +3680,7 @@
         "proTeam": "SEA",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 16.9
       },
       {
@@ -3691,7 +3691,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 32.58
+        "appliedTotal": 55.02
       },
       {
         "playerId": 4258620,
@@ -3741,7 +3741,7 @@
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 24.6
+        "appliedTotal": 36.8
       },
       {
         "playerId": 2573401,
