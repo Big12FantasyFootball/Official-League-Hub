@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-23T05:38:58.137216+00:00",
+  "pulledAt": "2026-12-23T19:33:14.434471+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 16,
@@ -156,7 +156,7 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 126.8,
+      "homeProjected": 126.81,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -169,11 +169,11 @@
       "homeTeamId": 11,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 125.26,
+      "homeProjected": 128.02,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 104.88,
+      "awayProjected": 105.97,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -186,7 +186,7 @@
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 121.24,
+      "awayProjected": 121.03,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_CONSOLATION_LADDER"
     },
@@ -199,7 +199,7 @@
       "awayTeamId": 9,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 113.83,
+      "awayProjected": 114.1,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -208,11 +208,11 @@
       "homeTeamId": 10,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 101.02,
+      "homeProjected": 100.95,
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 107.65,
+      "awayProjected": 106.9,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -2000,8 +2000,8 @@
         "name": "Steelers D/ST",
         "pos": "DST",
         "proTeam": "PIT",
-        "lineupSlotId": 16,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": null,
         "appliedTotal": 10.0
       },
@@ -2036,16 +2036,6 @@
         "appliedTotal": 3.6
       },
       {
-        "playerId": 4710855,
-        "name": "Konata Mumpfield",
-        "pos": "WR",
-        "proTeam": "LAR",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 16.9
-      },
-      {
         "playerId": 3918298,
         "name": "Josh Allen",
         "pos": "QB",
@@ -2070,9 +2060,9 @@
         "name": "Bucky Irving",
         "pos": "RB",
         "proTeam": "TB",
-        "lineupSlotId": 2,
-        "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "DOUBTFUL",
         "appliedTotal": 0
       },
       {
@@ -2120,10 +2110,20 @@
         "name": "Raheim Sanders",
         "pos": "RB",
         "proTeam": "CLE",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 12.2
+      },
+      {
+        "playerId": -16024,
+        "name": "Chargers D/ST",
+        "pos": "DST",
+        "proTeam": "LAC",
+        "lineupSlotId": 16,
+        "starter": true,
+        "injuryStatus": null,
+        "appliedTotal": 10.0
       }
     ],
     "3": [
@@ -2404,8 +2404,8 @@
         "name": "Mike Gesicki",
         "pos": "TE",
         "proTeam": "CIN",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 6,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
@@ -2424,8 +2424,8 @@
         "name": "AJ Barner",
         "pos": "TE",
         "proTeam": "SEA",
-        "lineupSlotId": 6,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 8.0
       },
@@ -2632,14 +2632,14 @@
         "appliedTotal": 6.8
       },
       {
-        "playerId": -16004,
-        "name": "Bengals D/ST",
+        "playerId": -16018,
+        "name": "Saints D/ST",
         "pos": "DST",
-        "proTeam": "CIN",
+        "proTeam": "NO",
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": null,
-        "appliedTotal": -8.0
+        "appliedTotal": 15.0
       }
     ],
     "6": [
@@ -3002,8 +3002,8 @@
         "name": "Jordyn Tyson",
         "pos": "WR",
         "proTeam": "NO",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 4,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 7.8
       },
@@ -3132,8 +3132,8 @@
         "name": "Rashee Rice",
         "pos": "WR",
         "proTeam": "KC",
-        "lineupSlotId": 4,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 2.7
       },
@@ -3300,14 +3300,14 @@
         "appliedTotal": 5.2
       },
       {
-        "playerId": 4360635,
-        "name": "Chig Okonkwo",
-        "pos": "TE",
-        "proTeam": "WSH",
+        "playerId": 4431353,
+        "name": "Xavier Restrepo",
+        "pos": "WR",
+        "proTeam": "TEN",
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 1.9
+        "appliedTotal": 14.6
       }
     ],
     "10": [
@@ -3498,8 +3498,8 @@
         "name": "Brandon Aubrey",
         "pos": "K",
         "proTeam": "DAL",
-        "lineupSlotId": 17,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 6.0
       },
@@ -3612,6 +3612,26 @@
         "starter": true,
         "injuryStatus": null,
         "appliedTotal": 6.0
+      },
+      {
+        "playerId": 4883647,
+        "name": "Elic Ayomanor",
+        "pos": "WR",
+        "proTeam": "TEN",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 19.0
+      },
+      {
+        "playerId": 4249087,
+        "name": "Matt Gay",
+        "pos": "K",
+        "proTeam": "LV",
+        "lineupSlotId": 17,
+        "starter": true,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 14.0
       }
     ],
     "12": [
@@ -5741,9 +5761,9 @@
       "roundPickNumber": 10,
       "teamId": 8,
       "playerId": -16024,
-      "name": null,
-      "pos": null,
-      "proTeam": null,
+      "name": "Chargers D/ST",
+      "pos": "DST",
+      "proTeam": "LAC",
       "keeper": false
     },
     {
