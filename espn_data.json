@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-23T19:33:14.434471+00:00",
+  "pulledAt": "2026-12-24T05:42:03.431840+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 16,
@@ -156,11 +156,11 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 126.81,
+      "homeProjected": 125.97,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 135.32,
+      "awayProjected": 135.22,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -169,11 +169,11 @@
       "homeTeamId": 11,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 128.02,
+      "homeProjected": 129.61,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 105.97,
+      "awayProjected": 117.19,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -182,11 +182,11 @@
       "homeTeamId": 7,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 122.33,
+      "homeProjected": 127.86,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 121.03,
+      "awayProjected": 121.04,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_CONSOLATION_LADDER"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 121.16,
+      "homeProjected": 121.85,
       "awayTeamId": 9,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 114.1,
+      "awayProjected": 119.32,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -208,11 +208,11 @@
       "homeTeamId": 10,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 100.95,
+      "homeProjected": 112.51,
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 106.9,
+      "awayProjected": 106.92,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -221,11 +221,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 127.31,
+      "homeProjected": 127.43,
       "awayTeamId": 12,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 107.89,
+      "awayProjected": 92.88,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     }
@@ -1840,7 +1840,7 @@
         "proTeam": "NE",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 16.4
       },
       {
@@ -1960,7 +1960,7 @@
         "proTeam": "PIT",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 9.4
       }
     ],
@@ -2022,18 +2022,8 @@
         "proTeam": "MIN",
         "lineupSlotId": 6,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
-        "appliedTotal": 15.2
-      },
-      {
-        "playerId": 4869645,
-        "name": "Caleb Douglas",
-        "pos": "WR",
-        "proTeam": "MIA",
-        "lineupSlotId": 20,
-        "starter": false,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 3.6
+        "appliedTotal": 15.2
       },
       {
         "playerId": 3918298,
@@ -2106,16 +2096,6 @@
         "appliedTotal": 8.2
       },
       {
-        "playerId": 4601080,
-        "name": "Raheim Sanders",
-        "pos": "RB",
-        "proTeam": "CLE",
-        "lineupSlotId": 2,
-        "starter": true,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 12.2
-      },
-      {
         "playerId": -16024,
         "name": "Chargers D/ST",
         "pos": "DST",
@@ -2124,6 +2104,26 @@
         "starter": true,
         "injuryStatus": null,
         "appliedTotal": 10.0
+      },
+      {
+        "playerId": 4429013,
+        "name": "Tank Bigsby",
+        "pos": "RB",
+        "proTeam": "PHI",
+        "lineupSlotId": 2,
+        "starter": true,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 1.3
+      },
+      {
+        "playerId": 4241474,
+        "name": "Brian Robinson Jr.",
+        "pos": "RB",
+        "proTeam": "ATL",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 6.8
       }
     ],
     "3": [
@@ -2144,7 +2144,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 13.9
       },
       {
@@ -2164,7 +2164,7 @@
         "proTeam": "ATL",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 17.7
       },
       {
@@ -2284,7 +2284,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 1.5
       },
       {
@@ -2770,7 +2770,7 @@
         "proTeam": "LV",
         "lineupSlotId": 6,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 20.0
       },
       {
@@ -2840,9 +2840,9 @@
         "name": "Colston Loveland",
         "pos": "TE",
         "proTeam": "CHI",
-        "lineupSlotId": 21,
-        "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "lineupSlotId": 6,
+        "starter": true,
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
@@ -2854,16 +2854,6 @@
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 22.58
-      },
-      {
-        "playerId": 4683062,
-        "name": "Xavier Worthy",
-        "pos": "WR",
-        "proTeam": "KC",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 2.2
       },
       {
         "playerId": 2971573,
@@ -2892,18 +2882,8 @@
         "proTeam": "NE",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 4.5
-      },
-      {
-        "playerId": -16002,
-        "name": "Bills D/ST",
-        "pos": "DST",
-        "proTeam": "BUF",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": null,
-        "appliedTotal": -1.0
       },
       {
         "playerId": 4696044,
@@ -2970,8 +2950,8 @@
         "name": "Cade Otton",
         "pos": "TE",
         "proTeam": "TB",
-        "lineupSlotId": 6,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 5.2
       },
@@ -2980,10 +2960,20 @@
         "name": "Giants D/ST",
         "pos": "DST",
         "proTeam": "NYG",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": null,
+        "appliedTotal": 13.0
+      },
+      {
+        "playerId": -16033,
+        "name": "Ravens D/ST",
+        "pos": "DST",
+        "proTeam": "BAL",
         "lineupSlotId": 16,
         "starter": true,
         "injuryStatus": null,
-        "appliedTotal": 13.0
+        "appliedTotal": 10.0
       }
     ],
     "8": [
@@ -3004,7 +2994,7 @@
         "proTeam": "NO",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 7.8
       },
       {
@@ -3054,7 +3044,7 @@
         "proTeam": "LV",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 3.8
       },
       {
@@ -3084,7 +3074,7 @@
         "proTeam": "CLE",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 5.6
       },
       {
@@ -3154,8 +3144,8 @@
         "name": "Chase Brown",
         "pos": "RB",
         "proTeam": "CIN",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 11.1
       },
@@ -3164,9 +3154,9 @@
         "name": "Saquon Barkley",
         "pos": "RB",
         "proTeam": "PHI",
-        "lineupSlotId": 2,
-        "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "INJURY_RESERVE",
         "appliedTotal": 7.6
       },
       {
@@ -3264,8 +3254,8 @@
         "name": "Josh Downs",
         "pos": "WR",
         "proTeam": "KC",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 1.6
       },
@@ -3304,8 +3294,8 @@
         "name": "Xavier Restrepo",
         "pos": "WR",
         "proTeam": "TEN",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 14.6
       }
@@ -3326,7 +3316,7 @@
         "name": "Ladd McConkey",
         "pos": "WR",
         "proTeam": "LAC",
-        "lineupSlotId": 23,
+        "lineupSlotId": 4,
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 4.3
@@ -3416,8 +3406,8 @@
         "name": "Denzel Boston",
         "pos": "WR",
         "proTeam": "CLE",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 2.6
       },
@@ -3436,8 +3426,8 @@
         "name": "Carnell Tate",
         "pos": "WR",
         "proTeam": "TEN",
-        "lineupSlotId": 4,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 5.1
       },
@@ -3478,8 +3468,8 @@
         "name": "Breece Hall",
         "pos": "RB",
         "proTeam": "NYJ",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 5.9
       },
@@ -3588,8 +3578,8 @@
         "name": "Drake London",
         "pos": "WR",
         "proTeam": "ATL",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
@@ -5134,9 +5124,9 @@
       "roundPickNumber": 1,
       "teamId": 7,
       "playerId": 4683062,
-      "name": "Xavier Worthy",
-      "pos": "WR",
-      "proTeam": "KC",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
@@ -5596,9 +5586,9 @@
       "roundPickNumber": 7,
       "teamId": 5,
       "playerId": 4241474,
-      "name": null,
-      "pos": null,
-      "proTeam": null,
+      "name": "Brian Robinson Jr.",
+      "pos": "RB",
+      "proTeam": "ATL",
       "keeper": false
     },
     {
@@ -5684,9 +5674,9 @@
       "roundPickNumber": 3,
       "teamId": 3,
       "playerId": 4429013,
-      "name": null,
-      "pos": null,
-      "proTeam": null,
+      "name": "Tank Bigsby",
+      "pos": "RB",
+      "proTeam": "PHI",
       "keeper": false
     },
     {
@@ -5838,9 +5828,9 @@
       "roundPickNumber": 5,
       "teamId": 12,
       "playerId": -16033,
-      "name": null,
-      "pos": null,
-      "proTeam": null,
+      "name": "Ravens D/ST",
+      "pos": "DST",
+      "proTeam": "BAL",
       "keeper": false
     },
     {
