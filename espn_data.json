@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-26T05:27:58.352055+00:00",
+  "pulledAt": "2026-12-26T18:01:08.575382+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 16,
@@ -156,11 +156,11 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 56.2,
-      "homeProjected": 113.46,
+      "homeProjected": 113.47,
       "awayTeamId": 6,
       "awayScore": 0.0,
       "awayLive": 24.56,
-      "awayProjected": 109.08,
+      "awayProjected": 109.75,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -173,7 +173,7 @@
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 39.84,
-      "awayProjected": 128.5,
+      "awayProjected": 128.38,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 29.4,
-      "homeProjected": 128.45,
+      "homeProjected": 128.4,
       "awayTeamId": 9,
       "awayScore": 0.0,
       "awayLive": 24.26,
-      "awayProjected": 103.95,
+      "awayProjected": 103.9,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -208,7 +208,7 @@
       "homeTeamId": 10,
       "homeScore": 0.0,
       "homeLive": 54.7,
-      "homeProjected": 115.44,
+      "homeProjected": 115.26,
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 23.8,
@@ -1960,7 +1960,7 @@
         "proTeam": "PIT",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 9.4
       }
     ],
@@ -2376,7 +2376,7 @@
         "proTeam": "PIT",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
@@ -2690,7 +2690,7 @@
         "proTeam": "BUF",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 19.7
       },
       {
