@@ -1,19 +1,10 @@
 {
- "pulledAt": "2026-12-25T17:55:08.888272+00:00",
+ "pulledAt": "2026-12-26T16:57:47.407966+00:00",
  "season": 2026,
  "source": "espn-kona_player_info",
  "scoring": "league-applied",
- "count": 701,
+ "count": 699,
  "players": [
-  {
-   "playerId": 4430807,
-   "name": "Bijan Robinson",
-   "pos": "RB",
-   "proTeam": "ATL",
-   "seasonProj": 57.33,
-   "weekly": 28.663,
-   "injuryStatus": "QUESTIONABLE"
-  },
   {
    "playerId": 4374302,
    "name": "Amon-Ra St. Brown",
@@ -37,26 +28,8 @@
    "name": "Rhamondre Stevenson",
    "pos": "RB",
    "proTeam": "NE",
-   "seasonProj": 49.13,
-   "weekly": 24.567,
-   "injuryStatus": "QUESTIONABLE"
-  },
-  {
-   "playerId": 4882093,
-   "name": "Bhayshul Tuten",
-   "pos": "RB",
-   "proTeam": "JAX",
-   "seasonProj": 48.96,
-   "weekly": 24.479,
-   "injuryStatus": "QUESTIONABLE"
-  },
-  {
-   "playerId": 4426502,
-   "name": "Drake London",
-   "pos": "WR",
-   "proTeam": "ATL",
-   "seasonProj": 45.47,
-   "weekly": 22.735,
+   "seasonProj": 49.1,
+   "weekly": 24.549,
    "injuryStatus": "QUESTIONABLE"
   },
   {
@@ -69,6 +42,15 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 3117251,
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "proTeam": "SF",
+   "seasonProj": 65.65,
+   "weekly": 21.884,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4362238,
    "name": "Chase Brown",
    "pos": "RB",
@@ -78,31 +60,13 @@
    "injuryStatus": "QUESTIONABLE"
   },
   {
-   "playerId": 3117251,
-   "name": "Christian McCaffrey",
-   "pos": "RB",
-   "proTeam": "SF",
-   "seasonProj": 65.31,
-   "weekly": 21.769,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 4241416,
    "name": "Chuba Hubbard",
    "pos": "RB",
    "proTeam": "CAR",
-   "seasonProj": 63.57,
-   "weekly": 21.19,
+   "seasonProj": 64.15,
+   "weekly": 21.382,
    "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 3126486,
-   "name": "Deebo Samuel Sr.",
-   "pos": "WR",
-   "proTeam": "SF",
-   "seasonProj": 41.15,
-   "weekly": 20.577,
-   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 4430878,
@@ -127,27 +91,9 @@
    "name": "CeeDee Lamb",
    "pos": "WR",
    "proTeam": "DAL",
-   "seasonProj": 60.71,
-   "weekly": 20.236,
+   "seasonProj": 60.69,
+   "weekly": 20.229,
    "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4685702,
-   "name": "Quinshon Judkins",
-   "pos": "RB",
-   "proTeam": "CLE",
-   "seasonProj": 40.25,
-   "weekly": 20.126,
-   "injuryStatus": "QUESTIONABLE"
-  },
-  {
-   "playerId": 16737,
-   "name": "Mike Evans",
-   "pos": "WR",
-   "proTeam": "SF",
-   "seasonProj": 39.96,
-   "weekly": 19.98,
-   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 4262921,
@@ -159,13 +105,13 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4711533,
-   "name": "Ollie Gordon II",
+   "playerId": 4430807,
+   "name": "Bijan Robinson",
    "pos": "RB",
-   "proTeam": "MIA",
-   "seasonProj": 38.03,
-   "weekly": 19.014,
-   "injuryStatus": "QUESTIONABLE"
+   "proTeam": "ATL",
+   "seasonProj": 38.71,
+   "weekly": 19.355,
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4596448,
@@ -174,7 +120,7 @@
    "proTeam": "TB",
    "seasonProj": 37.37,
    "weekly": 18.683,
-   "injuryStatus": "DOUBTFUL"
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 3916148,
@@ -190,18 +136,9 @@
    "name": "Javonte Williams",
    "pos": "RB",
    "proTeam": "DAL",
-   "seasonProj": 54.27,
-   "weekly": 18.091,
+   "seasonProj": 54.12,
+   "weekly": 18.04,
    "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4695883,
-   "name": "Jalen Coker",
-   "pos": "WR",
-   "proTeam": "CAR",
-   "seasonProj": 35.77,
-   "weekly": 17.883,
-   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 4429096,
@@ -217,8 +154,8 @@
    "name": "Ashton Jeanty",
    "pos": "RB",
    "proTeam": "LV",
-   "seasonProj": 51.75,
-   "weekly": 17.249,
+   "seasonProj": 51.78,
+   "weekly": 17.26,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -229,15 +166,6 @@
    "seasonProj": 51.47,
    "weekly": 17.156,
    "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4870653,
-   "name": "KC Concepcion",
-   "pos": "WR",
-   "proTeam": "CLE",
-   "seasonProj": 33.67,
-   "weekly": 16.833,
-   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 4426385,
@@ -253,8 +181,8 @@
    "name": "Matthew Golden",
    "pos": "WR",
    "proTeam": "GB",
-   "seasonProj": 49.74,
-   "weekly": 16.578,
+   "seasonProj": 49.68,
+   "weekly": 16.559,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -262,8 +190,17 @@
    "name": "Christian Watson",
    "pos": "WR",
    "proTeam": "GB",
-   "seasonProj": 49.06,
-   "weekly": 16.353,
+   "seasonProj": 49.01,
+   "weekly": 16.335,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4882093,
+   "name": "Bhayshul Tuten",
+   "pos": "RB",
+   "proTeam": "JAX",
+   "seasonProj": 48.96,
+   "weekly": 16.319,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -273,15 +210,15 @@
    "proTeam": "TEN",
    "seasonProj": 32.11,
    "weekly": 16.055,
-   "injuryStatus": "QUESTIONABLE"
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4047365,
    "name": "Josh Jacobs",
    "pos": "RB",
    "proTeam": "GB",
-   "seasonProj": 47.13,
-   "weekly": 15.711,
+   "seasonProj": 47.1,
+   "weekly": 15.7,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -291,6 +228,15 @@
    "proTeam": "NYG",
    "seasonProj": 47.08,
    "weekly": 15.693,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4432665,
+   "name": "Brock Bowers",
+   "pos": "TE",
+   "proTeam": "LV",
+   "seasonProj": 46.87,
+   "weekly": 15.624,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -325,26 +271,26 @@
    "name": "Parker Washington",
    "pos": "WR",
    "proTeam": "JAX",
-   "seasonProj": 46.27,
-   "weekly": 15.422,
+   "seasonProj": 46.28,
+   "weekly": 15.426,
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4432665,
-   "name": "Brock Bowers",
-   "pos": "TE",
-   "proTeam": "LV",
-   "seasonProj": 46.19,
-   "weekly": 15.398,
-   "injuryStatus": "ACTIVE"
+   "playerId": 4426502,
+   "name": "Drake London",
+   "pos": "WR",
+   "proTeam": "ATL",
+   "seasonProj": 30.8,
+   "weekly": 15.402,
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4426354,
    "name": "George Pickens",
    "pos": "WR",
    "proTeam": "DAL",
-   "seasonProj": 45.03,
-   "weekly": 15.01,
+   "seasonProj": 45.02,
+   "weekly": 15.006,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -361,8 +307,8 @@
    "name": "Trey McBride",
    "pos": "TE",
    "proTeam": "ARI",
-   "seasonProj": 44.38,
-   "weekly": 14.793,
+   "seasonProj": 44.37,
+   "weekly": 14.791,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -370,7 +316,7 @@
    "name": "Derrick Henry",
    "pos": "RB",
    "proTeam": "BAL",
-   "seasonProj": 44.32,
+   "seasonProj": 44.33,
    "weekly": 14.775,
    "injuryStatus": "ACTIVE"
   },
@@ -384,6 +330,15 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4685472,
+   "name": "Tetairoa McMillan",
+   "pos": "WR",
+   "proTeam": "CAR",
+   "seasonProj": 44.18,
+   "weekly": 14.727,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4361050,
    "name": "Isaiah Likely",
    "pos": "TE",
@@ -393,22 +348,13 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4870808,
-   "name": "Jeremiyah Love",
-   "pos": "RB",
-   "proTeam": "ARI",
-   "seasonProj": 29.04,
-   "weekly": 14.519,
-   "injuryStatus": "QUESTIONABLE"
-  },
-  {
-   "playerId": 4685472,
-   "name": "Tetairoa McMillan",
+   "playerId": 3126486,
+   "name": "Deebo Samuel Sr.",
    "pos": "WR",
-   "proTeam": "CAR",
-   "seasonProj": 43.39,
-   "weekly": 14.462,
-   "injuryStatus": "ACTIVE"
+   "proTeam": "SF",
+   "seasonProj": 28.52,
+   "weekly": 14.261,
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4239996,
@@ -425,7 +371,7 @@
    "pos": "WR",
    "proTeam": "BAL",
    "seasonProj": 42.44,
-   "weekly": 14.146,
+   "weekly": 14.148,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -435,7 +381,7 @@
    "proTeam": "BUF",
    "seasonProj": 42.0,
    "weekly": 13.999,
-   "injuryStatus": "ACTIVE"
+   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 4239993,
@@ -447,12 +393,30 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 16737,
+   "name": "Mike Evans",
+   "pos": "WR",
+   "proTeam": "SF",
+   "seasonProj": 27.55,
+   "weekly": 13.777,
+   "injuryStatus": "OUT"
+  },
+  {
+   "playerId": 4685702,
+   "name": "Quinshon Judkins",
+   "pos": "RB",
+   "proTeam": "CLE",
+   "seasonProj": 40.26,
+   "weekly": 13.419,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4569987,
    "name": "Jaylen Warren",
    "pos": "RB",
    "proTeam": "PIT",
    "seasonProj": 40.24,
-   "weekly": 13.414,
+   "weekly": 13.413,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -460,8 +424,8 @@
    "name": "Nico Collins",
    "pos": "WR",
    "proTeam": "HOU",
-   "seasonProj": 40.15,
-   "weekly": 13.384,
+   "seasonProj": 40.17,
+   "weekly": 13.388,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -469,8 +433,8 @@
    "name": "George Kittle",
    "pos": "TE",
    "proTeam": "SF",
-   "seasonProj": 39.17,
-   "weekly": 13.058,
+   "seasonProj": 39.98,
+   "weekly": 13.328,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -488,7 +452,7 @@
    "pos": "RB",
    "proTeam": "LAC",
    "seasonProj": 38.76,
-   "weekly": 12.918,
+   "weekly": 12.92,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -519,12 +483,21 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4711533,
+   "name": "Ollie Gordon II",
+   "pos": "RB",
+   "proTeam": "MIA",
+   "seasonProj": 38.02,
+   "weekly": 12.675,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4612826,
    "name": "Ladd McConkey",
    "pos": "WR",
    "proTeam": "LAC",
-   "seasonProj": 37.83,
-   "weekly": 12.609,
+   "seasonProj": 37.82,
+   "weekly": 12.607,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -533,7 +506,7 @@
    "pos": "TE",
    "proTeam": "KC",
    "seasonProj": 37.42,
-   "weekly": 12.474,
+   "weekly": 12.473,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -562,6 +535,15 @@
    "seasonProj": 37.0,
    "weekly": 12.332,
    "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4695883,
+   "name": "Jalen Coker",
+   "pos": "WR",
+   "proTeam": "CAR",
+   "seasonProj": 24.5,
+   "weekly": 12.25,
+   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 3124679,
@@ -595,18 +577,9 @@
    "name": "Woody Marks",
    "pos": "RB",
    "proTeam": "HOU",
-   "seasonProj": 36.25,
-   "weekly": 12.082,
+   "seasonProj": 36.17,
+   "weekly": 12.057,
    "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4360248,
-   "name": "Kyle Pitts Sr.",
-   "pos": "TE",
-   "proTeam": "ATL",
-   "seasonProj": 23.66,
-   "weekly": 11.832,
-   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 4036133,
@@ -622,8 +595,8 @@
    "name": "Harold Fannin Jr.",
    "pos": "TE",
    "proTeam": "CLE",
-   "seasonProj": 34.85,
-   "weekly": 11.616,
+   "seasonProj": 34.87,
+   "weekly": 11.623,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -631,8 +604,8 @@
    "name": "Denzel Boston",
    "pos": "WR",
    "proTeam": "CLE",
-   "seasonProj": 34.67,
-   "weekly": 11.556,
+   "seasonProj": 34.69,
+   "weekly": 11.563,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -676,8 +649,17 @@
    "name": "Brock Purdy",
    "pos": "QB",
    "proTeam": "SF",
-   "seasonProj": 67.54,
-   "weekly": 11.256,
+   "seasonProj": 67.55,
+   "weekly": 11.258,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4870653,
+   "name": "KC Concepcion",
+   "pos": "WR",
+   "proTeam": "CLE",
+   "seasonProj": 33.69,
+   "weekly": 11.23,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -688,15 +670,6 @@
    "seasonProj": 33.56,
    "weekly": 11.187,
    "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4429086,
-   "name": "Michael Mayer",
-   "pos": "TE",
-   "proTeam": "LV",
-   "seasonProj": 22.32,
-   "weekly": 11.158,
-   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 3042519,
@@ -722,7 +695,7 @@
    "pos": "TE",
    "proTeam": "PIT",
    "seasonProj": 21.78,
-   "weekly": 10.892,
+   "weekly": 10.889,
    "injuryStatus": "QUESTIONABLE"
   },
   {
@@ -740,7 +713,7 @@
    "pos": "WR",
    "proTeam": "PIT",
    "seasonProj": 31.73,
-   "weekly": 10.578,
+   "weekly": 10.576,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -749,7 +722,7 @@
    "pos": "WR",
    "proTeam": "JAX",
    "seasonProj": 31.52,
-   "weekly": 10.505,
+   "weekly": 10.507,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -757,8 +730,8 @@
    "name": "Harrison Wallace III",
    "pos": "WR",
    "proTeam": "ARI",
-   "seasonProj": 30.99,
-   "weekly": 10.33,
+   "seasonProj": 30.98,
+   "weekly": 10.328,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -768,7 +741,7 @@
    "proTeam": "CHI",
    "seasonProj": 30.47,
    "weekly": 10.156,
-   "injuryStatus": "ACTIVE"
+   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 2971573,
@@ -812,7 +785,7 @@
    "pos": "RB",
    "proTeam": "BAL",
    "seasonProj": 29.89,
-   "weekly": 9.963,
+   "weekly": 9.964,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -820,8 +793,8 @@
    "name": "Caleb Douglas",
    "pos": "WR",
    "proTeam": "MIA",
-   "seasonProj": 29.88,
-   "weekly": 9.961,
+   "seasonProj": 29.89,
+   "weekly": 9.963,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -829,8 +802,8 @@
    "name": "Tommy DeVito",
    "pos": "QB",
    "proTeam": "NE",
-   "seasonProj": 49.5,
-   "weekly": 9.9,
+   "seasonProj": 49.49,
+   "weekly": 9.899,
    "injuryStatus": "QUESTIONABLE"
   },
   {
@@ -856,8 +829,8 @@
    "name": "Xavier Hutchinson",
    "pos": "WR",
    "proTeam": "HOU",
-   "seasonProj": 29.44,
-   "weekly": 9.812,
+   "seasonProj": 29.45,
+   "weekly": 9.816,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -865,8 +838,8 @@
    "name": "Dak Prescott",
    "pos": "QB",
    "proTeam": "DAL",
-   "seasonProj": 58.8,
-   "weekly": 9.8,
+   "seasonProj": 58.75,
+   "weekly": 9.791,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -912,7 +885,7 @@
    "proTeam": "PIT",
    "seasonProj": 28.82,
    "weekly": 9.605,
-   "injuryStatus": "ACTIVE"
+   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 4567750,
@@ -965,7 +938,7 @@
    "pos": "WR",
    "proTeam": "HOU",
    "seasonProj": 28.41,
-   "weekly": 9.469,
+   "weekly": 9.471,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -973,8 +946,8 @@
    "name": "Savion Williams",
    "pos": "WR",
    "proTeam": "GB",
-   "seasonProj": 28.32,
-   "weekly": 9.44,
+   "seasonProj": 28.29,
+   "weekly": 9.431,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -992,7 +965,7 @@
    "pos": "WR",
    "proTeam": "ARI",
    "seasonProj": 28.07,
-   "weekly": 9.357,
+   "weekly": 9.355,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1028,7 +1001,16 @@
    "pos": "WR",
    "proTeam": "KC",
    "seasonProj": 27.79,
-   "weekly": 9.263,
+   "weekly": 9.262,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4870808,
+   "name": "Jeremiyah Love",
+   "pos": "RB",
+   "proTeam": "ARI",
+   "seasonProj": 27.76,
+   "weekly": 9.252,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1045,8 +1027,8 @@
    "name": "C.J. Stroud",
    "pos": "QB",
    "proTeam": "HOU",
-   "seasonProj": 55.34,
-   "weekly": 9.223,
+   "seasonProj": 55.32,
+   "weekly": 9.221,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1055,7 +1037,7 @@
    "pos": "RB",
    "proTeam": "PIT",
    "seasonProj": 27.66,
-   "weekly": 9.22,
+   "weekly": 9.219,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1090,8 +1072,8 @@
    "name": "Tank Dell",
    "pos": "WR",
    "proTeam": "HOU",
-   "seasonProj": 18.27,
-   "weekly": 9.134,
+   "seasonProj": 18.33,
+   "weekly": 9.163,
    "injuryStatus": "OUT"
   },
   {
@@ -1118,7 +1100,7 @@
    "pos": "QB",
    "proTeam": "LV",
    "seasonProj": 54.55,
-   "weekly": 9.091,
+   "weekly": 9.092,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1153,9 +1135,18 @@
    "name": "Dylan Sampson",
    "pos": "RB",
    "proTeam": "CLE",
-   "seasonProj": 26.96,
-   "weekly": 8.987,
+   "seasonProj": 26.98,
+   "weekly": 8.992,
    "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 3123076,
+   "name": "David Njoku",
+   "pos": "TE",
+   "proTeam": "LAC",
+   "seasonProj": 17.9,
+   "weekly": 8.951,
+   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 4431353,
@@ -1172,7 +1163,7 @@
    "pos": "WR",
    "proTeam": "KC",
    "seasonProj": 26.79,
-   "weekly": 8.93,
+   "weekly": 8.929,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1225,8 +1216,26 @@
    "name": "Patrick Mahomes",
    "pos": "QB",
    "proTeam": "KC",
-   "seasonProj": 51.72,
-   "weekly": 8.62,
+   "seasonProj": 51.73,
+   "weekly": 8.622,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 15818,
+   "name": "Keenan Allen",
+   "pos": "WR",
+   "proTeam": "SF",
+   "seasonProj": 25.68,
+   "weekly": 8.561,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4428718,
+   "name": "Tre Tucker",
+   "pos": "WR",
+   "proTeam": "LV",
+   "seasonProj": 25.65,
+   "weekly": 8.551,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1248,15 +1257,6 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4688380,
-   "name": "Cam Ward",
-   "pos": "QB",
-   "proTeam": "TEN",
-   "seasonProj": 50.86,
-   "weekly": 8.477,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 4685720,
    "name": "Bryce Young",
    "pos": "QB",
@@ -1266,12 +1266,21 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4688380,
+   "name": "Cam Ward",
+   "pos": "QB",
+   "proTeam": "TEN",
+   "seasonProj": 50.81,
+   "weekly": 8.469,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4034949,
    "name": "Eddy Pineiro",
    "pos": "K",
    "proTeam": "SF",
    "seasonProj": 25.4,
-   "weekly": 8.468,
+   "weekly": 8.467,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1288,8 +1297,17 @@
    "name": "Romeo Doubs",
    "pos": "WR",
    "proTeam": "NE",
-   "seasonProj": 25.32,
-   "weekly": 8.439,
+   "seasonProj": 25.31,
+   "weekly": 8.438,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4360248,
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
+   "proTeam": "ATL",
+   "seasonProj": 25.29,
+   "weekly": 8.43,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1329,12 +1347,21 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4429939,
-   "name": "Jawhar Jordan",
+   "playerId": 4241474,
+   "name": "Brian Robinson Jr.",
    "pos": "RB",
-   "proTeam": "HOU",
-   "seasonProj": 25.15,
-   "weekly": 8.385,
+   "proTeam": "ATL",
+   "seasonProj": 25.09,
+   "weekly": 8.364,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4373626,
+   "name": "Tyler Allgeier",
+   "pos": "RB",
+   "proTeam": "ARI",
+   "seasonProj": 25.06,
+   "weekly": 8.353,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1360,17 +1387,8 @@
    "name": "Ryan Flournoy",
    "pos": "WR",
    "proTeam": "DAL",
-   "seasonProj": 24.57,
-   "weekly": 8.189,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4373626,
-   "name": "Tyler Allgeier",
-   "pos": "RB",
-   "proTeam": "ARI",
-   "seasonProj": 24.52,
-   "weekly": 8.173,
+   "seasonProj": 24.56,
+   "weekly": 8.186,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1378,17 +1396,8 @@
    "name": "Dalton Schultz",
    "pos": "TE",
    "proTeam": "HOU",
-   "seasonProj": 24.5,
-   "weekly": 8.166,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4428718,
-   "name": "Tre Tucker",
-   "pos": "WR",
-   "proTeam": "LV",
-   "seasonProj": 24.45,
-   "weekly": 8.149,
+   "seasonProj": 24.51,
+   "weekly": 8.17,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1397,7 +1406,7 @@
    "pos": "WR",
    "proTeam": "BAL",
    "seasonProj": 24.37,
-   "weekly": 8.122,
+   "weekly": 8.123,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1414,7 +1423,7 @@
    "name": "Hunter Henry",
    "pos": "TE",
    "proTeam": "NE",
-   "seasonProj": 24.32,
+   "seasonProj": 24.31,
    "weekly": 8.105,
    "injuryStatus": "ACTIVE"
   },
@@ -1424,7 +1433,7 @@
    "pos": "TE",
    "proTeam": "TEN",
    "seasonProj": 24.3,
-   "weekly": 8.101,
+   "weekly": 8.102,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1437,21 +1446,21 @@
    "injuryStatus": "OUT"
   },
   {
+   "playerId": 4372780,
+   "name": "Tommy Tremble",
+   "pos": "TE",
+   "proTeam": "CAR",
+   "seasonProj": 24.28,
+   "weekly": 8.094,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4880281,
    "name": "Jordyn Tyson",
    "pos": "WR",
    "proTeam": "NO",
    "seasonProj": 24.27,
    "weekly": 8.089,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4372780,
-   "name": "Tommy Tremble",
-   "pos": "TE",
-   "proTeam": "CAR",
-   "seasonProj": 24.16,
-   "weekly": 8.055,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1497,7 +1506,7 @@
    "proTeam": "BUF",
    "seasonProj": 23.9,
    "weekly": 7.968,
-   "injuryStatus": "ACTIVE"
+   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 16339,
@@ -1550,7 +1559,7 @@
    "pos": "WR",
    "proTeam": "LAC",
    "seasonProj": 23.43,
-   "weekly": 7.811,
+   "weekly": 7.809,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1558,8 +1567,8 @@
    "name": "Shedeur Sanders",
    "pos": "QB",
    "proTeam": "CLE",
-   "seasonProj": 46.79,
-   "weekly": 7.798,
+   "seasonProj": 46.75,
+   "weekly": 7.792,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1569,6 +1578,15 @@
    "proTeam": "PHI",
    "seasonProj": 23.33,
    "weekly": 7.777,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4361409,
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "proTeam": "ATL",
+   "seasonProj": 23.33,
+   "weekly": 7.776,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1595,7 +1613,7 @@
    "pos": "WR",
    "proTeam": "MIA",
    "seasonProj": 23.02,
-   "weekly": 7.672,
+   "weekly": 7.673,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1621,8 +1639,8 @@
    "name": "Justin Herbert",
    "pos": "QB",
    "proTeam": "LAC",
-   "seasonProj": 45.09,
-   "weekly": 7.514,
+   "seasonProj": 45.11,
+   "weekly": 7.518,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1667,7 +1685,7 @@
    "pos": "TE",
    "proTeam": "MIA",
    "seasonProj": 22.25,
-   "weekly": 7.415,
+   "weekly": 7.417,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1703,7 +1721,7 @@
    "pos": "WR",
    "proTeam": "NE",
    "seasonProj": 22.09,
-   "weekly": 7.364,
+   "weekly": 7.363,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1765,8 +1783,8 @@
    "name": "Daniel Carlson",
    "pos": "K",
    "proTeam": "MIA",
-   "seasonProj": 21.73,
-   "weekly": 7.243,
+   "seasonProj": 21.72,
+   "weekly": 7.24,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1774,8 +1792,8 @@
    "name": "Daniel Jones",
    "pos": "QB",
    "proTeam": "ATL",
-   "seasonProj": 43.35,
-   "weekly": 7.226,
+   "seasonProj": 43.41,
+   "weekly": 7.235,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1792,8 +1810,17 @@
    "name": "Germie Bernard",
    "pos": "WR",
    "proTeam": "PIT",
-   "seasonProj": 21.66,
-   "weekly": 7.218,
+   "seasonProj": 21.65,
+   "weekly": 7.217,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4870612,
+   "name": "Zachariah Branch",
+   "pos": "WR",
+   "proTeam": "ATL",
+   "seasonProj": 21.37,
+   "weekly": 7.125,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1806,21 +1833,21 @@
    "injuryStatus": "OUT"
   },
   {
+   "playerId": 4429086,
+   "name": "Michael Mayer",
+   "pos": "TE",
+   "proTeam": "LV",
+   "seasonProj": 14.2,
+   "weekly": 7.1,
+   "injuryStatus": "OUT"
+  },
+  {
    "playerId": 4242512,
    "name": "Malik Willis",
    "pos": "QB",
    "proTeam": "MIA",
-   "seasonProj": 42.19,
-   "weekly": 7.031,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4361409,
-   "name": "Jahan Dotson",
-   "pos": "WR",
-   "proTeam": "ATL",
-   "seasonProj": 21.06,
-   "weekly": 7.021,
+   "seasonProj": 42.2,
+   "weekly": 7.033,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1842,6 +1869,15 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4362478,
+   "name": "Emari Demercado",
+   "pos": "RB",
+   "proTeam": "HOU",
+   "seasonProj": 20.71,
+   "weekly": 6.902,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 3051889,
    "name": "Laquon Treadwell",
    "pos": "WR",
@@ -1855,8 +1891,8 @@
    "name": "Kevin Coleman Jr.",
    "pos": "WR",
    "proTeam": "MIA",
-   "seasonProj": 20.36,
-   "weekly": 6.788,
+   "seasonProj": 20.4,
+   "weekly": 6.799,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1887,12 +1923,12 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 15818,
-   "name": "Keenan Allen",
+   "playerId": 4429022,
+   "name": "Kayshon Boutte",
    "pos": "WR",
-   "proTeam": "SF",
-   "seasonProj": 20.17,
-   "weekly": 6.725,
+   "proTeam": "HOU",
+   "seasonProj": 6.75,
+   "weekly": 6.746,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1909,8 +1945,8 @@
    "name": "Will Howard",
    "pos": "QB",
    "proTeam": "PIT",
-   "seasonProj": 40.23,
-   "weekly": 6.705,
+   "seasonProj": 40.22,
+   "weekly": 6.704,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1929,25 +1965,7 @@
    "proTeam": "CAR",
    "seasonProj": 13.17,
    "weekly": 6.587,
-   "injuryStatus": "QUESTIONABLE"
-  },
-  {
-   "playerId": 4870612,
-   "name": "Zachariah Branch",
-   "pos": "WR",
-   "proTeam": "ATL",
-   "seasonProj": 19.29,
-   "weekly": 6.43,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4362478,
-   "name": "Emari Demercado",
-   "pos": "RB",
-   "proTeam": "HOU",
-   "seasonProj": 19.24,
-   "weekly": 6.413,
-   "injuryStatus": "ACTIVE"
+   "injuryStatus": "DOUBTFUL"
   },
   {
    "playerId": 3128429,
@@ -1962,7 +1980,7 @@
    "playerId": 3116385,
    "name": "Joe Mixon",
    "pos": "RB",
-   "proTeam": "FA",
+   "proTeam": "SEA",
    "seasonProj": 6.36,
    "weekly": 6.356,
    "injuryStatus": "ACTIVE"
@@ -1973,16 +1991,16 @@
    "pos": "RB",
    "proTeam": "LV",
    "seasonProj": 18.98,
-   "weekly": 6.326,
+   "weekly": 6.328,
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4429022,
-   "name": "Kayshon Boutte",
-   "pos": "WR",
-   "proTeam": "HOU",
-   "seasonProj": 6.26,
-   "weekly": 6.257,
+   "playerId": 4696044,
+   "name": "Kaelon Black",
+   "pos": "RB",
+   "proTeam": "SF",
+   "seasonProj": 18.81,
+   "weekly": 6.27,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -1995,12 +2013,12 @@
    "injuryStatus": "OUT"
   },
   {
-   "playerId": 4360739,
-   "name": "Simi Fehoko",
-   "pos": "WR",
-   "proTeam": "ARI",
-   "seasonProj": 18.53,
-   "weekly": 6.176,
+   "playerId": 4241985,
+   "name": "J.K. Dobbins",
+   "pos": "RB",
+   "proTeam": "JAX",
+   "seasonProj": 18.67,
+   "weekly": 6.224,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2010,15 +2028,15 @@
    "proTeam": "LAC",
    "seasonProj": 12.35,
    "weekly": 6.175,
-   "injuryStatus": "QUESTIONABLE"
+   "injuryStatus": "OUT"
   },
   {
-   "playerId": 4696044,
-   "name": "Kaelon Black",
-   "pos": "RB",
-   "proTeam": "SF",
-   "seasonProj": 18.21,
-   "weekly": 6.071,
+   "playerId": 4360739,
+   "name": "Simi Fehoko",
+   "pos": "WR",
+   "proTeam": "ARI",
+   "seasonProj": 18.52,
+   "weekly": 6.175,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2031,15 +2049,6 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 3123076,
-   "name": "David Njoku",
-   "pos": "TE",
-   "proTeam": "LAC",
-   "seasonProj": 17.91,
-   "weekly": 5.968,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 2578570,
    "name": "Jacoby Brissett",
    "pos": "QB",
@@ -2049,12 +2058,12 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4241985,
-   "name": "J.K. Dobbins",
-   "pos": "RB",
-   "proTeam": "JAX",
-   "seasonProj": 17.77,
-   "weekly": 5.924,
+   "playerId": 4567096,
+   "name": "John Metchie III",
+   "pos": "WR",
+   "proTeam": "CAR",
+   "seasonProj": 17.36,
+   "weekly": 5.785,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2089,8 +2098,8 @@
    "name": "Chris Brooks",
    "pos": "RB",
    "proTeam": "GB",
-   "seasonProj": 16.63,
-   "weekly": 5.543,
+   "seasonProj": 16.62,
+   "weekly": 5.539,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2100,15 +2109,6 @@
    "proTeam": "KC",
    "seasonProj": 16.56,
    "weekly": 5.521,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4241474,
-   "name": "Brian Robinson Jr.",
-   "pos": "RB",
-   "proTeam": "ATL",
-   "seasonProj": 16.56,
-   "weekly": 5.52,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2134,8 +2134,8 @@
    "name": "Jonnu Smith",
    "pos": "TE",
    "proTeam": "GB",
-   "seasonProj": 16.5,
-   "weekly": 5.502,
+   "seasonProj": 16.48,
+   "weekly": 5.494,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2189,7 +2189,16 @@
    "pos": "WR",
    "proTeam": "KC",
    "seasonProj": 15.48,
-   "weekly": 5.16,
+   "weekly": 5.159,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4678008,
+   "name": "Jonathon Brooks",
+   "pos": "RB",
+   "proTeam": "CAR",
+   "seasonProj": 15.41,
+   "weekly": 5.135,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2202,22 +2211,13 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4678008,
-   "name": "Jonathon Brooks",
-   "pos": "RB",
-   "proTeam": "CAR",
-   "seasonProj": 15.25,
-   "weekly": 5.084,
+   "playerId": 4431466,
+   "name": "Jordan Watkins",
+   "pos": "WR",
+   "proTeam": "SF",
+   "seasonProj": 15.3,
+   "weekly": 5.099,
    "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4682745,
-   "name": "Jaylen Wright",
-   "pos": "RB",
-   "proTeam": "MIA",
-   "seasonProj": 10.15,
-   "weekly": 5.077,
-   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": 4240472,
@@ -2225,7 +2225,7 @@
    "pos": "TE",
    "proTeam": "KC",
    "seasonProj": 15.16,
-   "weekly": 5.054,
+   "weekly": 5.053,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2233,8 +2233,8 @@
    "name": "Josh Cameron",
    "pos": "WR",
    "proTeam": "JAX",
-   "seasonProj": 14.59,
-   "weekly": 4.864,
+   "seasonProj": 14.6,
+   "weekly": 4.865,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2242,6 +2242,15 @@
    "name": "Isaac TeSlaa",
    "pos": "WR",
    "proTeam": "DET",
+   "seasonProj": 14.45,
+   "weekly": 4.818,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4382466,
+   "name": "Jalen Nailor",
+   "pos": "WR",
+   "proTeam": "LV",
    "seasonProj": 14.45,
    "weekly": 4.818,
    "injuryStatus": "ACTIVE"
@@ -2270,7 +2279,7 @@
    "pos": "WR",
    "proTeam": "JAX",
    "seasonProj": 14.27,
-   "weekly": 4.755,
+   "weekly": 4.757,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2278,17 +2287,8 @@
    "name": "Jerry Jeudy",
    "pos": "WR",
    "proTeam": "CLE",
-   "seasonProj": 14.2,
-   "weekly": 4.733,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4567096,
-   "name": "John Metchie III",
-   "pos": "WR",
-   "proTeam": "CAR",
-   "seasonProj": 14.12,
-   "weekly": 4.708,
+   "seasonProj": 14.21,
+   "weekly": 4.736,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2297,7 +2297,7 @@
    "pos": "TE",
    "proTeam": "BAL",
    "seasonProj": 14.06,
-   "weekly": 4.686,
+   "weekly": 4.687,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2310,21 +2310,21 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4382466,
-   "name": "Jalen Nailor",
-   "pos": "WR",
-   "proTeam": "LV",
-   "seasonProj": 13.33,
-   "weekly": 4.443,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 4249417,
    "name": "Jalen Tolbert",
    "pos": "WR",
    "proTeam": "MIA",
-   "seasonProj": 13.28,
-   "weekly": 4.428,
+   "seasonProj": 13.29,
+   "weekly": 4.429,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4603186,
+   "name": "Jack Bech",
+   "pos": "WR",
+   "proTeam": "LV",
+   "seasonProj": 13.17,
+   "weekly": 4.39,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2346,12 +2346,30 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4429676,
+   "name": "Tyler Goodson",
+   "pos": "RB",
+   "proTeam": "DAL",
+   "seasonProj": 8.54,
+   "weekly": 4.27,
+   "injuryStatus": "INJURY_RESERVE"
+  },
+  {
    "playerId": 3054850,
    "name": "Alvin Kamara",
    "pos": "RB",
    "proTeam": "NO",
    "seasonProj": 12.71,
    "weekly": 4.236,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 3917914,
+   "name": "Olamide Zaccheaus",
+   "pos": "WR",
+   "proTeam": "ATL",
+   "seasonProj": 4.13,
+   "weekly": 4.129,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2373,30 +2391,12 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4603186,
-   "name": "Jack Bech",
-   "pos": "WR",
-   "proTeam": "LV",
-   "seasonProj": 12.03,
-   "weekly": 4.009,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4876132,
-   "name": "Josh Cuevas",
-   "pos": "TE",
-   "proTeam": "BAL",
-   "seasonProj": 7.98,
-   "weekly": 3.992,
-   "injuryStatus": "QUESTIONABLE"
-  },
-  {
    "playerId": 4360967,
    "name": "Brevyn Spann-Ford",
    "pos": "TE",
    "proTeam": "DAL",
    "seasonProj": 11.92,
-   "weekly": 3.975,
+   "weekly": 3.974,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2405,7 +2405,7 @@
    "pos": "WR",
    "proTeam": "JAX",
    "seasonProj": 7.93,
-   "weekly": 3.963,
+   "weekly": 3.964,
    "injuryStatus": "QUESTIONABLE"
   },
   {
@@ -2418,6 +2418,15 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4695705,
+   "name": "Marlin Klein",
+   "pos": "TE",
+   "proTeam": "HOU",
+   "seasonProj": 7.86,
+   "weekly": 3.929,
+   "injuryStatus": "OUT"
+  },
+  {
    "playerId": 4430802,
    "name": "Darnell Washington",
    "pos": "TE",
@@ -2425,15 +2434,6 @@
    "seasonProj": 11.76,
    "weekly": 3.919,
    "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4695705,
-   "name": "Marlin Klein",
-   "pos": "TE",
-   "proTeam": "HOU",
-   "seasonProj": 7.83,
-   "weekly": 3.916,
-   "injuryStatus": "OUT"
   },
   {
    "playerId": 3930086,
@@ -2445,21 +2445,12 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4429676,
-   "name": "Tyler Goodson",
-   "pos": "RB",
-   "proTeam": "DAL",
-   "seasonProj": 7.8,
-   "weekly": 3.902,
-   "injuryStatus": "INJURY_RESERVE"
-  },
-  {
    "playerId": 3676833,
    "name": "KaVontae Turpin",
    "pos": "WR",
    "proTeam": "DAL",
-   "seasonProj": 11.57,
-   "weekly": 3.857,
+   "seasonProj": 11.56,
+   "weekly": 3.853,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2467,7 +2458,7 @@
    "name": "Charlie Kolar",
    "pos": "TE",
    "proTeam": "LAC",
-   "seasonProj": 11.48,
+   "seasonProj": 11.47,
    "weekly": 3.825,
    "injuryStatus": "ACTIVE"
   },
@@ -2476,8 +2467,8 @@
    "name": "Bo Melton",
    "pos": "WR",
    "proTeam": "GB",
-   "seasonProj": 11.47,
-   "weekly": 3.823,
+   "seasonProj": 11.45,
+   "weekly": 3.818,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2488,6 +2479,24 @@
    "seasonProj": 7.56,
    "weekly": 3.78,
    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+   "playerId": 4369886,
+   "name": "Chris Blair",
+   "pos": "WR",
+   "proTeam": "ATL",
+   "seasonProj": 11.08,
+   "weekly": 3.694,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4683243,
+   "name": "Mitchell Evans",
+   "pos": "TE",
+   "proTeam": "CAR",
+   "seasonProj": 11.07,
+   "weekly": 3.691,
+   "injuryStatus": "ACTIVE"
   },
   {
    "playerId": 5085189,
@@ -2508,12 +2517,12 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4683243,
-   "name": "Mitchell Evans",
-   "pos": "TE",
-   "proTeam": "CAR",
-   "seasonProj": 10.5,
-   "weekly": 3.499,
+   "playerId": 4682745,
+   "name": "Jaylen Wright",
+   "pos": "RB",
+   "proTeam": "MIA",
+   "seasonProj": 10.15,
+   "weekly": 3.384,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2541,6 +2550,15 @@
    "proTeam": "PHI",
    "seasonProj": 10.07,
    "weekly": 3.356,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4360763,
+   "name": "Brycen Tremayne",
+   "pos": "WR",
+   "proTeam": "CAR",
+   "seasonProj": 10.04,
+   "weekly": 3.345,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2620,8 +2638,17 @@
    "name": "Kyle Juszczyk",
    "pos": "RB",
    "proTeam": "SF",
-   "seasonProj": 8.73,
-   "weekly": 2.911,
+   "seasonProj": 8.76,
+   "weekly": 2.921,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 16731,
+   "name": "Brandin Cooks",
+   "pos": "WR",
+   "proTeam": "SF",
+   "seasonProj": 2.91,
+   "weekly": 2.906,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2643,12 +2670,12 @@
    "injuryStatus": "QUESTIONABLE"
   },
   {
-   "playerId": 4431431,
-   "name": "Corey Kiner",
-   "pos": "RB",
-   "proTeam": "NE",
-   "seasonProj": 8.46,
-   "weekly": 2.82,
+   "playerId": 3043116,
+   "name": "Demarcus Robinson",
+   "pos": "WR",
+   "proTeam": "SF",
+   "seasonProj": 8.52,
+   "weekly": 2.839,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2661,12 +2688,30 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4431431,
+   "name": "Corey Kiner",
+   "pos": "RB",
+   "proTeam": "NE",
+   "seasonProj": 8.45,
+   "weekly": 2.817,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4426844,
    "name": "Elijah Higgins",
    "pos": "TE",
    "proTeam": "ARI",
    "seasonProj": 8.14,
-   "weekly": 2.713,
+   "weekly": 2.712,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4876132,
+   "name": "Josh Cuevas",
+   "pos": "TE",
+   "proTeam": "BAL",
+   "seasonProj": 7.99,
+   "weekly": 2.662,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2676,6 +2721,15 @@
    "proTeam": "NE",
    "seasonProj": 7.98,
    "weekly": 2.66,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4035886,
+   "name": "Khalil Herbert",
+   "pos": "RB",
+   "proTeam": "ATL",
+   "seasonProj": 7.92,
+   "weekly": 2.64,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2701,8 +2755,8 @@
    "name": "Oronde Gadsden",
    "pos": "TE",
    "proTeam": "LAC",
-   "seasonProj": 7.62,
-   "weekly": 2.539,
+   "seasonProj": 7.61,
+   "weekly": 2.538,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2719,7 +2773,7 @@
    "name": "Derius Davis",
    "pos": "WR",
    "proTeam": "LAC",
-   "seasonProj": 7.37,
+   "seasonProj": 7.36,
    "weekly": 2.455,
    "injuryStatus": "ACTIVE"
   },
@@ -2729,7 +2783,7 @@
    "pos": "WR",
    "proTeam": "PIT",
    "seasonProj": 7.18,
-   "weekly": 2.394,
+   "weekly": 2.393,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2737,17 +2791,8 @@
    "name": "Will Kacmarek",
    "pos": "TE",
    "proTeam": "MIA",
-   "seasonProj": 7.13,
+   "seasonProj": 7.14,
    "weekly": 2.378,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4431466,
-   "name": "Jordan Watkins",
-   "pos": "WR",
-   "proTeam": "SF",
-   "seasonProj": 7.07,
-   "weekly": 2.356,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2769,21 +2814,21 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4362504,
-   "name": "Brevin Jordan",
-   "pos": "TE",
-   "proTeam": "HOU",
-   "seasonProj": 2.3,
-   "weekly": 2.297,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 3127310,
    "name": "Drew Sample",
    "pos": "TE",
    "proTeam": "CIN",
    "seasonProj": 6.85,
    "weekly": 2.282,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4362504,
+   "name": "Brevin Jordan",
+   "pos": "TE",
+   "proTeam": "HOU",
+   "seasonProj": 2.28,
+   "weekly": 2.279,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2886,11 +2931,20 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4045305,
+   "name": "Ian Thomas",
+   "pos": "TE",
+   "proTeam": "LV",
+   "seasonProj": 5.99,
+   "weekly": 1.996,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4430870,
    "name": "KeAndre Lambert-Smith",
    "pos": "WR",
    "proTeam": "LAC",
-   "seasonProj": 5.96,
+   "seasonProj": 5.95,
    "weekly": 1.985,
    "injuryStatus": "ACTIVE"
   },
@@ -2949,12 +3003,21 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4035020,
+   "name": "Charlie Woerner",
+   "pos": "TE",
+   "proTeam": "ATL",
+   "seasonProj": 5.19,
+   "weekly": 1.73,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4431346,
    "name": "Mark Redman",
    "pos": "TE",
    "proTeam": "GB",
-   "seasonProj": 5.16,
-   "weekly": 1.721,
+   "seasonProj": 5.15,
+   "weekly": 1.718,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -2985,6 +3048,15 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4575665,
+   "name": "Jacob Cowing",
+   "pos": "WR",
+   "proTeam": "SF",
+   "seasonProj": 1.62,
+   "weekly": 1.62,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4362619,
    "name": "Chris Rodriguez Jr.",
    "pos": "RB",
@@ -2994,21 +3066,12 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4360763,
-   "name": "Brycen Tremayne",
-   "pos": "WR",
-   "proTeam": "CAR",
-   "seasonProj": 4.76,
-   "weekly": 1.586,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4369886,
-   "name": "Chris Blair",
-   "pos": "WR",
+   "playerId": 3043275,
+   "name": "Austin Hooper",
+   "pos": "TE",
    "proTeam": "ATL",
-   "seasonProj": 4.75,
-   "weekly": 1.583,
+   "seasonProj": 4.73,
+   "weekly": 1.578,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3021,21 +3084,21 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4035020,
-   "name": "Charlie Woerner",
-   "pos": "TE",
-   "proTeam": "ATL",
-   "seasonProj": 4.71,
-   "weekly": 1.569,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 4690923,
    "name": "Ben Sinnott",
    "pos": "TE",
    "proTeam": "WSH",
    "seasonProj": 4.63,
    "weekly": 1.545,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4431588,
+   "name": "Ja'Tavion Sanders",
+   "pos": "TE",
+   "proTeam": "CAR",
+   "seasonProj": 1.53,
+   "weekly": 1.535,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3088,18 +3151,9 @@
    "name": "49ers D/ST",
    "pos": "DST",
    "proTeam": "SF",
-   "seasonProj": 24.06,
+   "seasonProj": 24.05,
    "weekly": 1.415,
    "injuryStatus": null
-  },
-  {
-   "playerId": 3043275,
-   "name": "Austin Hooper",
-   "pos": "TE",
-   "proTeam": "ATL",
-   "seasonProj": 4.23,
-   "weekly": 1.411,
-   "injuryStatus": "ACTIVE"
   },
   {
    "playerId": 15835,
@@ -3120,12 +3174,12 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 3043116,
-   "name": "Demarcus Robinson",
+   "playerId": 4401805,
+   "name": "Dareke Young",
    "pos": "WR",
-   "proTeam": "SF",
-   "seasonProj": 4.03,
-   "weekly": 1.342,
+   "proTeam": "LV",
+   "seasonProj": 4.04,
+   "weekly": 1.346,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3154,15 +3208,6 @@
    "seasonProj": 22.26,
    "weekly": 1.31,
    "injuryStatus": null
-  },
-  {
-   "playerId": 4911851,
-   "name": "LeQuint Allen Jr.",
-   "pos": "RB",
-   "proTeam": "JAX",
-   "seasonProj": 2.61,
-   "weekly": 1.304,
-   "injuryStatus": "QUESTIONABLE"
   },
   {
    "playerId": -16012,
@@ -3205,8 +3250,8 @@
    "name": "Connor Heyward",
    "pos": "RB",
    "proTeam": "LV",
-   "seasonProj": 3.56,
-   "weekly": 1.188,
+   "seasonProj": 3.57,
+   "weekly": 1.19,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3214,8 +3259,8 @@
    "name": "Foster Moreau",
    "pos": "TE",
    "proTeam": "HOU",
-   "seasonProj": 3.56,
-   "weekly": 1.185,
+   "seasonProj": 3.55,
+   "weekly": 1.182,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3232,8 +3277,17 @@
    "name": "Luke Farrell",
    "pos": "TE",
    "proTeam": "SF",
-   "seasonProj": 3.47,
-   "weekly": 1.158,
+   "seasonProj": 3.49,
+   "weekly": 1.162,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4427728,
+   "name": "Bam Knight",
+   "pos": "RB",
+   "proTeam": "ARI",
+   "seasonProj": 3.46,
+   "weekly": 1.153,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3250,8 +3304,8 @@
    "name": "Ravens D/ST",
    "pos": "DST",
    "proTeam": "BAL",
-   "seasonProj": 18.63,
-   "weekly": 1.096,
+   "seasonProj": 18.71,
+   "weekly": 1.101,
    "injuryStatus": null
   },
   {
@@ -3268,8 +3322,8 @@
    "name": "Browns D/ST",
    "pos": "DST",
    "proTeam": "CLE",
-   "seasonProj": 18.38,
-   "weekly": 1.081,
+   "seasonProj": 18.36,
+   "weekly": 1.08,
    "injuryStatus": null
   },
   {
@@ -3291,21 +3345,21 @@
    "injuryStatus": null
   },
   {
+   "playerId": 4429023,
+   "name": "MarShawn Lloyd",
+   "pos": "RB",
+   "proTeam": "GB",
+   "seasonProj": 3.17,
+   "weekly": 1.056,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4048228,
    "name": "John Bates",
    "pos": "TE",
    "proTeam": "WSH",
    "seasonProj": 3.12,
    "weekly": 1.041,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4045305,
-   "name": "Ian Thomas",
-   "pos": "TE",
-   "proTeam": "LV",
-   "seasonProj": 3.12,
-   "weekly": 1.039,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3327,15 +3381,6 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4431588,
-   "name": "Ja'Tavion Sanders",
-   "pos": "TE",
-   "proTeam": "CAR",
-   "seasonProj": 1.02,
-   "weekly": 1.017,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": -16002,
    "name": "Bills D/ST",
    "pos": "DST",
@@ -3349,8 +3394,8 @@
    "name": "Saints D/ST",
    "pos": "DST",
    "proTeam": "NO",
-   "seasonProj": 17.02,
-   "weekly": 1.001,
+   "seasonProj": 16.98,
+   "weekly": 0.999,
    "injuryStatus": null
   },
   {
@@ -3363,15 +3408,6 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4401805,
-   "name": "Dareke Young",
-   "pos": "WR",
-   "proTeam": "LV",
-   "seasonProj": 2.96,
-   "weekly": 0.986,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": -16028,
    "name": "Commanders D/ST",
    "pos": "DST",
@@ -3379,24 +3415,6 @@
    "seasonProj": 16.72,
    "weekly": 0.983,
    "injuryStatus": null
-  },
-  {
-   "playerId": -16029,
-   "name": "Panthers D/ST",
-   "pos": "DST",
-   "proTeam": "CAR",
-   "seasonProj": 16.71,
-   "weekly": 0.983,
-   "injuryStatus": null
-  },
-  {
-   "playerId": 4819231,
-   "name": "Kaleb Johnson",
-   "pos": "RB",
-   "proTeam": "GB",
-   "seasonProj": 2.94,
-   "weekly": 0.979,
-   "injuryStatus": "OUT"
   },
   {
    "playerId": 4573699,
@@ -3415,6 +3433,15 @@
    "seasonProj": 2.93,
    "weekly": 0.975,
    "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": -16029,
+   "name": "Panthers D/ST",
+   "pos": "DST",
+   "proTeam": "CAR",
+   "seasonProj": 16.51,
+   "weekly": 0.971,
+   "injuryStatus": null
   },
   {
    "playerId": -16004,
@@ -3444,6 +3471,15 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": -16027,
+   "name": "Buccaneers D/ST",
+   "pos": "DST",
+   "proTeam": "TB",
+   "seasonProj": 16.14,
+   "weekly": 0.949,
+   "injuryStatus": null
+  },
+  {
    "playerId": 4569547,
    "name": "Nick Kallerup",
    "pos": "TE",
@@ -3462,15 +3498,6 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": -16027,
-   "name": "Buccaneers D/ST",
-   "pos": "DST",
-   "proTeam": "TB",
-   "seasonProj": 15.92,
-   "weekly": 0.937,
-   "injuryStatus": null
-  },
-  {
    "playerId": -16017,
    "name": "Patriots D/ST",
    "pos": "DST",
@@ -3486,15 +3513,6 @@
    "proTeam": "CLE",
    "seasonProj": 2.71,
    "weekly": 0.902,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4427728,
-   "name": "Bam Knight",
-   "pos": "RB",
-   "proTeam": "ARI",
-   "seasonProj": 2.7,
-   "weekly": 0.901,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3534,12 +3552,21 @@
    "injuryStatus": null
   },
   {
+   "playerId": 4911851,
+   "name": "LeQuint Allen Jr.",
+   "pos": "RB",
+   "proTeam": "JAX",
+   "seasonProj": 1.68,
+   "weekly": 0.84,
+   "injuryStatus": "OUT"
+  },
+  {
    "playerId": 4383396,
    "name": "Hunter Luepke",
    "pos": "RB",
    "proTeam": "DAL",
-   "seasonProj": 2.43,
-   "weekly": 0.808,
+   "seasonProj": 2.42,
+   "weekly": 0.807,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3570,15 +3597,6 @@
    "injuryStatus": "QUESTIONABLE"
   },
   {
-   "playerId": -16024,
-   "name": "Chargers D/ST",
-   "pos": "DST",
-   "proTeam": "LAC",
-   "seasonProj": 13.07,
-   "weekly": 0.769,
-   "injuryStatus": null
-  },
-  {
    "playerId": -16019,
    "name": "Giants D/ST",
    "pos": "DST",
@@ -3588,12 +3606,21 @@
    "injuryStatus": null
   },
   {
+   "playerId": -16024,
+   "name": "Chargers D/ST",
+   "pos": "DST",
+   "proTeam": "LAC",
+   "seasonProj": 12.99,
+   "weekly": 0.764,
+   "injuryStatus": null
+  },
+  {
    "playerId": -16015,
    "name": "Dolphins D/ST",
    "pos": "DST",
    "proTeam": "MIA",
-   "seasonProj": 12.88,
-   "weekly": 0.757,
+   "seasonProj": 12.76,
+   "weekly": 0.751,
    "injuryStatus": null
   },
   {
@@ -3615,21 +3642,12 @@
    "injuryStatus": null
   },
   {
-   "playerId": 4613104,
-   "name": "Malachi Corley",
-   "pos": "WR",
-   "proTeam": "CLE",
-   "seasonProj": 1.33,
-   "weekly": 0.665,
-   "injuryStatus": "QUESTIONABLE"
-  },
-  {
    "playerId": -16010,
    "name": "Titans D/ST",
    "pos": "DST",
    "proTeam": "TEN",
-   "seasonProj": 9.98,
-   "weekly": 0.587,
+   "seasonProj": 9.95,
+   "weekly": 0.586,
    "injuryStatus": null
   },
   {
@@ -3642,19 +3660,19 @@
    "injuryStatus": null
   },
   {
-   "playerId": -16021,
-   "name": "Eagles D/ST",
-   "pos": "DST",
-   "proTeam": "PHI",
-   "seasonProj": 9.79,
-   "weekly": 0.576,
-   "injuryStatus": null
-  },
-  {
    "playerId": -16013,
    "name": "Raiders D/ST",
    "pos": "DST",
    "proTeam": "LV",
+   "seasonProj": 9.75,
+   "weekly": 0.574,
+   "injuryStatus": null
+  },
+  {
+   "playerId": -16021,
+   "name": "Eagles D/ST",
+   "pos": "DST",
+   "proTeam": "PHI",
    "seasonProj": 9.54,
    "weekly": 0.561,
    "injuryStatus": null
@@ -3750,12 +3768,12 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4035886,
-   "name": "Khalil Herbert",
+   "playerId": 4698253,
+   "name": "Lan Larison",
    "pos": "RB",
-   "proTeam": "ATL",
-   "seasonProj": 1.36,
-   "weekly": 0.454,
+   "proTeam": "NE",
+   "seasonProj": 1.4,
+   "weekly": 0.466,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3768,12 +3786,12 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4698253,
-   "name": "Lan Larison",
-   "pos": "RB",
-   "proTeam": "NE",
-   "seasonProj": 1.29,
-   "weekly": 0.431,
+   "playerId": 4613104,
+   "name": "Malachi Corley",
+   "pos": "WR",
+   "proTeam": "CLE",
+   "seasonProj": 1.33,
+   "weekly": 0.443,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -3822,15 +3840,6 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4241802,
-   "name": "Jalen Reagor",
-   "pos": "WR",
-   "proTeam": "MIA",
-   "seasonProj": 0.35,
-   "weekly": 0.177,
-   "injuryStatus": "DOUBTFUL"
-  },
-  {
    "playerId": 4570738,
    "name": "Ke'Shawn Williams",
    "pos": "WR",
@@ -3838,6 +3847,15 @@
    "seasonProj": 0.3,
    "weekly": 0.148,
    "injuryStatus": "QUESTIONABLE"
+  },
+  {
+   "playerId": 4241802,
+   "name": "Jalen Reagor",
+   "pos": "WR",
+   "proTeam": "MIA",
+   "seasonProj": 0.25,
+   "weekly": 0.124,
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4698597,
@@ -3921,6 +3939,15 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4685397,
+   "name": "Jordan James",
+   "pos": "RB",
+   "proTeam": "SF",
+   "seasonProj": 0.07,
+   "weekly": 0.024,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4712579,
    "name": "Dillon Bell",
    "pos": "WR",
@@ -3936,15 +3963,6 @@
    "proTeam": "PIT",
    "seasonProj": 0.05,
    "weekly": 0.018,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4685397,
-   "name": "Jordan James",
-   "pos": "RB",
-   "proTeam": "SF",
-   "seasonProj": 0.05,
-   "weekly": 0.017,
    "injuryStatus": "ACTIVE"
   },
   {
@@ -4065,15 +4083,6 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
-   "playerId": 3055899,
-   "name": "Harrison Butker",
-   "pos": "K",
-   "proTeam": "KC",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 4569587,
    "name": "Wan'Dale Robinson",
    "pos": "WR",
@@ -4081,6 +4090,15 @@
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+   "playerId": 3055899,
+   "name": "Harrison Butker",
+   "pos": "K",
+   "proTeam": "KC",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "ACTIVE"
   },
   {
    "playerId": 3121422,
@@ -4092,28 +4110,19 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
-   "playerId": 4242355,
-   "name": "Jake Ferguson",
-   "pos": "TE",
-   "proTeam": "DAL",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "INJURY_RESERVE"
-  },
-  {
-   "playerId": 5081335,
-   "name": "Drew Stevens",
-   "pos": "K",
-   "proTeam": "WSH",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "INJURY_RESERVE"
-  },
-  {
    "playerId": 4429160,
    "name": "De'Von Achane",
    "pos": "RB",
    "proTeam": "MIA",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+   "playerId": 4242355,
+   "name": "Jake Ferguson",
+   "pos": "TE",
+   "proTeam": "DAL",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "INJURY_RESERVE"
@@ -4137,19 +4146,19 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
+   "playerId": 5081335,
+   "name": "Drew Stevens",
+   "pos": "K",
+   "proTeam": "WSH",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "INJURY_RESERVE"
+  },
+  {
    "playerId": 5082424,
    "name": "Dominic Zvada",
    "pos": "K",
    "proTeam": "NYG",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4429023,
-   "name": "MarShawn Lloyd",
-   "pos": "RB",
-   "proTeam": "GB",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -4317,6 +4326,15 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
+   "playerId": 3924327,
+   "name": "Drew Lock",
+   "pos": "QB",
+   "proTeam": "SEA",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "INJURY_RESERVE"
+  },
+  {
    "playerId": 3116407,
    "name": "Mason Rudolph",
    "pos": "QB",
@@ -4326,13 +4344,22 @@
    "injuryStatus": "OUT"
   },
   {
-   "playerId": 3924327,
-   "name": "Drew Lock",
-   "pos": "QB",
-   "proTeam": "SEA",
+   "playerId": 4429939,
+   "name": "Jawhar Jordan",
+   "pos": "RB",
+   "proTeam": "HOU",
    "seasonProj": 0.0,
    "weekly": 0.0,
-   "injuryStatus": "INJURY_RESERVE"
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4819231,
+   "name": "Kaleb Johnson",
+   "pos": "RB",
+   "proTeam": "GB",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4241464,
@@ -4407,15 +4434,6 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4428512,
-   "name": "Kedon Slovis",
-   "pos": "QB",
-   "proTeam": "ARI",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "QUESTIONABLE"
-  },
-  {
    "playerId": 4241457,
    "name": "Najee Harris",
    "pos": "RB",
@@ -4423,6 +4441,15 @@
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4428512,
+   "name": "Kedon Slovis",
+   "pos": "QB",
+   "proTeam": "ARI",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 3123052,
@@ -4524,19 +4551,19 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
-   "playerId": 4383429,
-   "name": "Jacob Saylors",
-   "pos": "RB",
-   "proTeam": "DET",
+   "playerId": 2573079,
+   "name": "Carson Wentz",
+   "pos": "QB",
+   "proTeam": "MIN",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 2573079,
-   "name": "Carson Wentz",
-   "pos": "QB",
-   "proTeam": "MIN",
+   "playerId": 4383429,
+   "name": "Jacob Saylors",
+   "pos": "RB",
+   "proTeam": "DET",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -4620,7 +4647,7 @@
    "proTeam": "JAX",
    "seasonProj": 0.0,
    "weekly": 0.0,
-   "injuryStatus": "QUESTIONABLE"
+   "injuryStatus": "ACTIVE"
   },
   {
    "playerId": 4243315,
@@ -4659,15 +4686,6 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
-   "playerId": 4429299,
-   "name": "Tahj Brooks",
-   "pos": "RB",
-   "proTeam": "CIN",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 4832846,
    "name": "Demond Claiborne",
    "pos": "RB",
@@ -4695,13 +4713,22 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4429299,
+   "name": "Tahj Brooks",
+   "pos": "RB",
+   "proTeam": "CIN",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4685522,
    "name": "Ty Simpson",
    "pos": "QB",
    "proTeam": "LAR",
    "seasonProj": 0.0,
    "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 5081508,
@@ -4755,7 +4782,7 @@
    "proTeam": "BUF",
    "seasonProj": 0.0,
    "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4685526,
@@ -4821,15 +4848,6 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 16731,
-   "name": "Brandin Cooks",
-   "pos": "WR",
-   "proTeam": "SF",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 3049899,
    "name": "Younghoe Koo",
    "pos": "K",
@@ -4852,15 +4870,6 @@
    "name": "Hollywood Brown",
    "pos": "WR",
    "proTeam": "FA",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4575665,
-   "name": "Jacob Cowing",
-   "pos": "WR",
-   "proTeam": "SF",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -4897,15 +4906,6 @@
    "name": "Rasheen Ali",
    "pos": "RB",
    "proTeam": "BAL",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 3917914,
-   "name": "Olamide Zaccheaus",
-   "pos": "WR",
-   "proTeam": "ATL",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -4971,22 +4971,13 @@
    "proTeam": "DAL",
    "seasonProj": 0.0,
    "weekly": 0.0,
-   "injuryStatus": "QUESTIONABLE"
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4427834,
    "name": "Erick All Jr.",
    "pos": "TE",
    "proTeam": "CIN",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "INJURY_RESERVE"
-  },
-  {
-   "playerId": 3127586,
-   "name": "Jeremy McNichols",
-   "pos": "RB",
-   "proTeam": "WSH",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "INJURY_RESERVE"
@@ -5005,6 +4996,15 @@
    "name": "Jordan Whittington",
    "pos": "WR",
    "proTeam": "LAR",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+   "playerId": 3127586,
+   "name": "Jeremy McNichols",
+   "pos": "RB",
+   "proTeam": "WSH",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "INJURY_RESERVE"
@@ -5127,15 +5127,6 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
-   "playerId": 4691889,
-   "name": "Greg Desrosiers Jr.",
-   "pos": "RB",
-   "proTeam": "LAC",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
    "playerId": 5081999,
    "name": "CJ Donaldson",
    "pos": "RB",
@@ -5143,6 +5134,15 @@
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "INJURY_RESERVE"
+  },
+  {
+   "playerId": 3120348,
+   "name": "JuJu Smith-Schuster",
+   "pos": "WR",
+   "proTeam": "FA",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "ACTIVE"
   },
   {
    "playerId": 4240703,
@@ -5185,6 +5185,15 @@
    "name": "Nate Carter",
    "pos": "RB",
    "proTeam": "KC",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4691889,
+   "name": "Greg Desrosiers Jr.",
+   "pos": "RB",
+   "proTeam": "LAC",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -5253,19 +5262,19 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
-   "playerId": 3120348,
-   "name": "JuJu Smith-Schuster",
-   "pos": "WR",
-   "proTeam": "FA",
+   "playerId": 4240657,
+   "name": "Michael Carter",
+   "pos": "RB",
+   "proTeam": "TEN",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4240657,
-   "name": "Michael Carter",
+   "playerId": 4243176,
+   "name": "Brady Russell",
    "pos": "RB",
-   "proTeam": "TEN",
+   "proTeam": "SEA",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -5388,6 +5397,15 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
+   "playerId": 4426496,
+   "name": "Cade Stover",
+   "pos": "TE",
+   "proTeam": "HOU",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4602667,
    "name": "Jaylin Lane",
    "pos": "WR",
@@ -5403,7 +5421,7 @@
    "proTeam": "NE",
    "seasonProj": 0.0,
    "weekly": 0.0,
-   "injuryStatus": "DOUBTFUL"
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 3134353,
@@ -5433,10 +5451,10 @@
    "injuryStatus": "ACTIVE"
   },
   {
-   "playerId": 4243176,
-   "name": "Brady Russell",
-   "pos": "RB",
-   "proTeam": "SEA",
+   "playerId": 3929785,
+   "name": "Nick Westbrook-Ikhine",
+   "pos": "WR",
+   "proTeam": "FA",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -5514,10 +5532,10 @@
    "injuryStatus": "INJURY_RESERVE"
   },
   {
-   "playerId": 4426496,
-   "name": "Cade Stover",
-   "pos": "TE",
-   "proTeam": "HOU",
+   "playerId": 4260394,
+   "name": "Aidan O'Connell",
+   "pos": "QB",
+   "proTeam": "LV",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -5610,7 +5628,7 @@
    "proTeam": "LAR",
    "seasonProj": 0.0,
    "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4683159,
@@ -5671,15 +5689,6 @@
    "name": "Cameron Latu",
    "pos": "TE",
    "proTeam": "NE",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 3929785,
-   "name": "Nick Westbrook-Ikhine",
-   "pos": "WR",
-   "proTeam": "FA",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -5790,7 +5799,7 @@
    "proTeam": "SEA",
    "seasonProj": 0.0,
    "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4360637,
@@ -5806,15 +5815,6 @@
    "name": "Jalin Hyatt",
    "pos": "WR",
    "proTeam": "NYG",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4260394,
-   "name": "Aidan O'Connell",
-   "pos": "QB",
-   "proTeam": "LV",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -5919,6 +5919,15 @@
    "injuryStatus": "ACTIVE"
   },
   {
+   "playerId": 4431210,
+   "name": "Beaux Collins",
+   "pos": "WR",
+   "proTeam": "FA",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "ACTIVE"
+  },
+  {
    "playerId": 4429105,
    "name": "Arian Smith",
    "pos": "WR",
@@ -5952,7 +5961,7 @@
    "proTeam": "SEA",
    "seasonProj": 0.0,
    "weekly": 0.0,
-   "injuryStatus": "QUESTIONABLE"
+   "injuryStatus": "OUT"
   },
   {
    "playerId": 4683308,
@@ -6049,6 +6058,15 @@
    "name": "Zay Jones",
    "pos": "WR",
    "proTeam": "ARI",
+   "seasonProj": 0.0,
+   "weekly": 0.0,
+   "injuryStatus": "ACTIVE"
+  },
+  {
+   "playerId": 4057082,
+   "name": "Mason Kinsey",
+   "pos": "WR",
+   "proTeam": "FA",
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
@@ -6277,42 +6295,6 @@
    "seasonProj": 0.0,
    "weekly": 0.0,
    "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4877203,
-   "name": "Gage Larvadain",
-   "pos": "WR",
-   "proTeam": "FA",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 3050481,
-   "name": "Tanner Hudson",
-   "pos": "TE",
-   "proTeam": "CIN",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "INJURY_RESERVE"
-  },
-  {
-   "playerId": 4361112,
-   "name": "Devin Culp",
-   "pos": "TE",
-   "proTeam": "MIN",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "ACTIVE"
-  },
-  {
-   "playerId": 4602788,
-   "name": "Jackson Meeks",
-   "pos": "TE",
-   "proTeam": "FA",
-   "seasonProj": 0.0,
-   "weekly": 0.0,
-   "injuryStatus": "OUT"
   }
  ]
 }
