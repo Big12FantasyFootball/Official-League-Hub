@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-30T05:50:04.730098+00:00",
+  "pulledAt": "2026-12-30T23:11:55.618463+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 17,
@@ -156,7 +156,7 @@
       "homeTeamId": 6,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 130.24,
+      "homeProjected": 130.31,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -173,7 +173,7 @@
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 130.85,
+      "awayProjected": 128.75,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_CONSOLATION_LADDER"
     },
@@ -182,7 +182,7 @@
       "homeTeamId": 7,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 123.51,
+      "homeProjected": 124.14,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -199,7 +199,7 @@
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 114.61,
+      "awayProjected": 118.44,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -208,7 +208,7 @@
       "homeTeamId": 9,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 109.03,
+      "homeProjected": 114.31,
       "awayTeamId": 12,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -225,7 +225,7 @@
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 97.33,
+      "awayProjected": 108.11,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     }
@@ -1864,7 +1864,7 @@
         "proTeam": "PHI",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 7.4
       },
       {
@@ -1894,7 +1894,7 @@
         "proTeam": "NE",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 8.4
       },
       {
@@ -1924,7 +1924,7 @@
         "proTeam": "MIA",
         "lineupSlotId": 23,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 15.8
       },
       {
@@ -2150,16 +2150,6 @@
         "appliedTotal": 0.5
       },
       {
-        "playerId": -16024,
-        "name": "Chargers D/ST",
-        "pos": "DST",
-        "proTeam": "LAC",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": null,
-        "appliedTotal": 8.0
-      },
-      {
         "playerId": 4429013,
         "name": "Tank Bigsby",
         "pos": "RB",
@@ -2188,6 +2178,16 @@
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 26.0
+      },
+      {
+        "playerId": 4362478,
+        "name": "Emari Demercado",
+        "pos": "RB",
+        "proTeam": "HOU",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 7.2
       }
     ],
     "3": [
@@ -2228,7 +2228,7 @@
         "proTeam": "ATL",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 6.6
       },
       {
@@ -2348,7 +2348,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0.3
       },
       {
@@ -2370,7 +2370,7 @@
         "proTeam": "ATL",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
@@ -2430,7 +2430,7 @@
         "proTeam": "PIT",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": -1.0
       },
       {
@@ -2484,16 +2484,6 @@
         "appliedTotal": 10.3
       },
       {
-        "playerId": -16008,
-        "name": "Lions D/ST",
-        "pos": "DST",
-        "proTeam": "DET",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": null,
-        "appliedTotal": 7.0
-      },
-      {
         "playerId": 4426339,
         "name": "Spencer Rattler",
         "pos": "QB",
@@ -2532,6 +2522,16 @@
         "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 2.7
+      },
+      {
+        "playerId": -16004,
+        "name": "Bengals D/ST",
+        "pos": "DST",
+        "proTeam": "CIN",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": null,
+        "appliedTotal": 10.0
       }
     ],
     "5": [
@@ -2758,23 +2758,13 @@
         "appliedTotal": 14.06
       },
       {
-        "playerId": 3150744,
-        "name": "Chase McLaughlin",
-        "pos": "K",
-        "proTeam": "TB",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 16.0
-      },
-      {
         "playerId": 3116389,
         "name": "Samaje Perine",
         "pos": "RB",
         "proTeam": "CIN",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 31.6
       },
       {
@@ -2812,8 +2802,8 @@
         "name": "Rams D/ST",
         "pos": "DST",
         "proTeam": "LAR",
-        "lineupSlotId": 16,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": null,
         "appliedTotal": 1.0
       },
@@ -2858,16 +2848,6 @@
         "appliedTotal": 21.9
       },
       {
-        "playerId": 4686728,
-        "name": "Gunnar Helm",
-        "pos": "TE",
-        "proTeam": "TEN",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 1.7
-      },
-      {
         "playerId": 4360234,
         "name": "Evan McPherson",
         "pos": "K",
@@ -2876,6 +2856,26 @@
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 13.0
+      },
+      {
+        "playerId": -16002,
+        "name": "Bills D/ST",
+        "pos": "DST",
+        "proTeam": "BUF",
+        "lineupSlotId": 16,
+        "starter": true,
+        "injuryStatus": null,
+        "appliedTotal": 1.0
+      },
+      {
+        "playerId": 4569682,
+        "name": "Audric Estime",
+        "pos": "RB",
+        "proTeam": "NO",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "QUESTIONABLE",
+        "appliedTotal": 23.7
       }
     ],
     "7": [
@@ -2886,7 +2886,7 @@
         "proTeam": "DET",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 24.4
       },
       {
@@ -2964,8 +2964,8 @@
         "name": "Dylan Sampson",
         "pos": "RB",
         "proTeam": "CLE",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 8.6
       },
@@ -2994,8 +2994,8 @@
         "name": "Derrick Henry",
         "pos": "RB",
         "proTeam": "BAL",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 0.4
       },
@@ -3030,14 +3030,14 @@
         "appliedTotal": 7.0
       },
       {
-        "playerId": -16033,
-        "name": "Ravens D/ST",
+        "playerId": -16010,
+        "name": "Titans D/ST",
         "pos": "DST",
-        "proTeam": "BAL",
+        "proTeam": "TEN",
         "lineupSlotId": 16,
         "starter": true,
         "injuryStatus": null,
-        "appliedTotal": 10.0
+        "appliedTotal": 4.0
       }
     ],
     "8": [
@@ -3096,8 +3096,8 @@
         "name": "Kyle Monangai",
         "pos": "RB",
         "proTeam": "CHI",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "OUT",
         "appliedTotal": 8.3
       },
@@ -3126,8 +3126,8 @@
         "name": "Antonio Williams",
         "pos": "WR",
         "proTeam": "WSH",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 21.3
       },
@@ -3304,22 +3304,12 @@
         "appliedTotal": 13.28
       },
       {
-        "playerId": 12483,
-        "name": "Matthew Stafford",
-        "pos": "QB",
-        "proTeam": "LAR",
-        "lineupSlotId": 20,
-        "starter": false,
-        "injuryStatus": "ACTIVE",
-        "appliedTotal": 3.64
-      },
-      {
         "playerId": 4688813,
         "name": "Josh Downs",
         "pos": "WR",
         "proTeam": "KC",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 6.2
       },
@@ -3330,7 +3320,7 @@
         "proTeam": "ARI",
         "lineupSlotId": 6,
         "starter": true,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 4.2
       },
       {
@@ -3338,8 +3328,8 @@
         "name": "Anthony Richardson Sr.",
         "pos": "QB",
         "proTeam": "IND",
-        "lineupSlotId": 0,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 16.42
       },
@@ -3354,14 +3344,24 @@
         "appliedTotal": 7.0
       },
       {
-        "playerId": 4241985,
-        "name": "J.K. Dobbins",
-        "pos": "RB",
-        "proTeam": "JAX",
-        "lineupSlotId": 20,
-        "starter": false,
+        "playerId": 2969939,
+        "name": "Jameis Winston",
+        "pos": "QB",
+        "proTeam": "NYG",
+        "lineupSlotId": 0,
+        "starter": true,
         "injuryStatus": "ACTIVE",
-        "appliedTotal": 9.9
+        "appliedTotal": 1.04
+      },
+      {
+        "playerId": 4710855,
+        "name": "Konata Mumpfield",
+        "pos": "WR",
+        "proTeam": "LAR",
+        "lineupSlotId": 23,
+        "starter": true,
+        "injuryStatus": "ACTIVE",
+        "appliedTotal": 13.3
       }
     ],
     "10": [
@@ -3390,8 +3390,8 @@
         "name": "Kyren Williams",
         "pos": "RB",
         "proTeam": "LAR",
-        "lineupSlotId": 23,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 10.6
       },
@@ -3440,8 +3440,8 @@
         "name": "Trevor Lawrence",
         "pos": "QB",
         "proTeam": "JAX",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 0,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 13.64
       },
@@ -3460,8 +3460,8 @@
         "name": "Jared Goff",
         "pos": "QB",
         "proTeam": "DET",
-        "lineupSlotId": 0,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 13.0
       },
@@ -3470,7 +3470,7 @@
         "name": "Denzel Boston",
         "pos": "WR",
         "proTeam": "CLE",
-        "lineupSlotId": 4,
+        "lineupSlotId": 23,
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 18.9
@@ -3490,8 +3490,8 @@
         "name": "Carnell Tate",
         "pos": "WR",
         "proTeam": "TEN",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 4,
+        "starter": true,
         "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0
       },
@@ -3516,14 +3516,14 @@
         "appliedTotal": 14.9
       },
       {
-        "playerId": -16015,
-        "name": "Dolphins D/ST",
+        "playerId": -16013,
+        "name": "Raiders D/ST",
         "pos": "DST",
-        "proTeam": "MIA",
+        "proTeam": "LV",
         "lineupSlotId": 20,
         "starter": false,
         "injuryStatus": null,
-        "appliedTotal": 5.0
+        "appliedTotal": 13.0
       }
     ],
     "11": [
@@ -3532,8 +3532,8 @@
         "name": "Breece Hall",
         "pos": "RB",
         "proTeam": "NYJ",
-        "lineupSlotId": 2,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 8.0
       },
@@ -3572,8 +3572,8 @@
         "name": "Braelon Allen",
         "pos": "RB",
         "proTeam": "NYJ",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 2,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 20.0
       },
@@ -4781,9 +4781,9 @@
       "roundPickNumber": 12,
       "teamId": 9,
       "playerId": 4241985,
-      "name": "J.K. Dobbins",
-      "pos": "RB",
-      "proTeam": "JAX",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
@@ -5133,9 +5133,9 @@
       "roundPickNumber": 8,
       "teamId": 2,
       "playerId": 12483,
-      "name": "Matthew Stafford",
-      "pos": "QB",
-      "proTeam": "LAR",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
@@ -5815,9 +5815,9 @@
       "roundPickNumber": 10,
       "teamId": 8,
       "playerId": -16024,
-      "name": "Chargers D/ST",
-      "pos": "DST",
-      "proTeam": "LAC",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
@@ -5892,9 +5892,9 @@
       "roundPickNumber": 5,
       "teamId": 12,
       "playerId": -16033,
-      "name": "Ravens D/ST",
-      "pos": "DST",
-      "proTeam": "BAL",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
@@ -5947,9 +5947,9 @@
       "roundPickNumber": 10,
       "teamId": 3,
       "playerId": -16008,
-      "name": "Lions D/ST",
-      "pos": "DST",
-      "proTeam": "DET",
+      "name": null,
+      "pos": null,
+      "proTeam": null,
       "keeper": false
     },
     {
