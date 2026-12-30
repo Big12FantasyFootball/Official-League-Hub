@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2026-12-29T20:44:40.516867+00:00",
+  "pulledAt": "2026-12-30T05:50:04.730098+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 17,
@@ -156,11 +156,11 @@
       "homeTeamId": 6,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 129.52,
+      "homeProjected": 130.24,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 122.51,
+      "awayProjected": 122.57,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -182,11 +182,11 @@
       "homeTeamId": 7,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 123.45,
+      "homeProjected": 123.51,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 127.67,
+      "awayProjected": 127.66,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_CONSOLATION_LADDER"
     },
@@ -195,7 +195,7 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 121.81,
+      "homeProjected": 121.31,
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -208,7 +208,7 @@
       "homeTeamId": 9,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 109.05,
+      "homeProjected": 109.03,
       "awayTeamId": 12,
       "awayScore": 0.0,
       "awayLive": 0.0,
@@ -221,11 +221,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 124.26,
+      "homeProjected": 124.27,
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 97.32,
+      "awayProjected": 97.33,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     }
@@ -2348,7 +2348,7 @@
         "proTeam": "JAX",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 0.3
       },
       {
@@ -3098,7 +3098,7 @@
         "proTeam": "CHI",
         "lineupSlotId": 23,
         "starter": true,
-        "injuryStatus": "DOUBTFUL",
+        "injuryStatus": "OUT",
         "appliedTotal": 8.3
       },
       {
@@ -3108,7 +3108,7 @@
         "proTeam": "LV",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "INJURY_RESERVE",
         "appliedTotal": 0
       },
       {
@@ -3422,7 +3422,7 @@
         "proTeam": "WSH",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "ACTIVE",
+        "injuryStatus": "QUESTIONABLE",
         "appliedTotal": 1.7
       },
       {
