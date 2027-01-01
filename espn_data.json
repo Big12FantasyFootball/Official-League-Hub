@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2027-01-01T06:15:40.175871+00:00",
+  "pulledAt": "2027-01-01T20:49:49.613192+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 17,
@@ -156,11 +156,11 @@
       "homeTeamId": 6,
       "homeScore": 0.0,
       "homeLive": 32.0,
-      "homeProjected": 131.46,
+      "homeProjected": 132.06,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 122.58,
+      "awayProjected": 122.55,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -169,11 +169,11 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 121.41,
+      "homeProjected": 121.89,
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 48.5,
-      "awayProjected": 156.3,
+      "awayProjected": 156.65,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_CONSOLATION_LADDER"
     },
@@ -182,11 +182,11 @@
       "homeTeamId": 7,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 129.65,
+      "homeProjected": 129.45,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 61.0,
-      "awayProjected": 146.54,
+      "awayProjected": 146.53,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_CONSOLATION_LADDER"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 122.01,
+      "homeProjected": 122.09,
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 118.44,
+      "awayProjected": 89.29,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -212,7 +212,7 @@
       "awayTeamId": 12,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 103.52,
+      "awayProjected": 108.44,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -221,11 +221,11 @@
       "homeTeamId": 3,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 124.24,
+      "homeProjected": 116.22,
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 108.31,
+      "awayProjected": 106.67,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     }
@@ -2014,7 +2014,7 @@
         "proTeam": "PIT",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       }
     ],
@@ -2196,7 +2196,7 @@
         "name": "Malik Nabers",
         "pos": "WR",
         "proTeam": "NYG",
-        "lineupSlotId": 23,
+        "lineupSlotId": 4,
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 6.6
@@ -2228,7 +2228,7 @@
         "proTeam": "ATL",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 6.6
       },
       {
@@ -2286,8 +2286,8 @@
         "name": "Omarion Hampton",
         "pos": "RB",
         "proTeam": "LAC",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 10.8
       },
@@ -2316,9 +2316,9 @@
         "name": "CeeDee Lamb",
         "pos": "WR",
         "proTeam": "DAL",
-        "lineupSlotId": 4,
-        "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "DOUBTFUL",
         "appliedTotal": 11.2
       },
       {
@@ -2430,7 +2430,7 @@
         "proTeam": "PIT",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": -1.0
       },
       {
@@ -3402,7 +3402,7 @@
         "proTeam": "BUF",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 14.0
       },
       {
@@ -3472,7 +3472,7 @@
         "proTeam": "CLE",
         "lineupSlotId": 23,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 18.9
       },
       {
@@ -3492,7 +3492,7 @@
         "proTeam": "TEN",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 0
       },
       {
@@ -3644,7 +3644,7 @@
         "proTeam": "ATL",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
