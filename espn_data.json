@@ -1,5 +1,5 @@
 {
-  "pulledAt": "2027-01-01T20:49:49.613192+00:00",
+  "pulledAt": "2027-01-02T05:41:53.064664+00:00",
   "leagueId": 1480327482,
   "season": 2026,
   "currentMatchupPeriod": 17,
@@ -156,11 +156,11 @@
       "homeTeamId": 6,
       "homeScore": 0.0,
       "homeLive": 32.0,
-      "homeProjected": 132.06,
+      "homeProjected": 132.74,
       "awayTeamId": 2,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 122.55,
+      "awayProjected": 125.41,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_BRACKET"
     },
@@ -169,11 +169,11 @@
       "homeTeamId": 5,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 121.89,
+      "homeProjected": 121.86,
       "awayTeamId": 11,
       "awayScore": 0.0,
       "awayLive": 48.5,
-      "awayProjected": 156.65,
+      "awayProjected": 156.64,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_CONSOLATION_LADDER"
     },
@@ -182,11 +182,11 @@
       "homeTeamId": 7,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 129.45,
+      "homeProjected": 116.79,
       "awayTeamId": 4,
       "awayScore": 0.0,
       "awayLive": 61.0,
-      "awayProjected": 146.53,
+      "awayProjected": 147.58,
       "winner": "UNDECIDED",
       "playoffTierType": "WINNERS_CONSOLATION_LADDER"
     },
@@ -195,11 +195,11 @@
       "homeTeamId": 1,
       "homeScore": 0.0,
       "homeLive": 0.0,
-      "homeProjected": 122.09,
+      "homeProjected": 118.9,
       "awayTeamId": 10,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 89.29,
+      "awayProjected": 115.14,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -212,7 +212,7 @@
       "awayTeamId": 12,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 108.44,
+      "awayProjected": 108.37,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     },
@@ -225,7 +225,7 @@
       "awayTeamId": 8,
       "awayScore": 0.0,
       "awayLive": 0.0,
-      "awayProjected": 106.67,
+      "awayProjected": 106.65,
       "winner": "UNDECIDED",
       "playoffTierType": "LOSERS_CONSOLATION_LADDER"
     }
@@ -1862,9 +1862,9 @@
         "name": "DeVonta Smith",
         "pos": "WR",
         "proTeam": "PHI",
-        "lineupSlotId": 4,
-        "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "lineupSlotId": 20,
+        "starter": false,
+        "injuryStatus": "OUT",
         "appliedTotal": 7.4
       },
       {
@@ -1904,7 +1904,7 @@
         "proTeam": "SF",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 0
       },
       {
@@ -1992,8 +1992,8 @@
         "name": "Ted Hurst III",
         "pos": "WR",
         "proTeam": "TB",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 4,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 10.1
       },
@@ -2328,7 +2328,7 @@
         "proTeam": "NYG",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "OUT",
+        "injuryStatus": "INJURY_RESERVE",
         "appliedTotal": 11.78
       },
       {
@@ -2794,7 +2794,7 @@
         "proTeam": "SF",
         "lineupSlotId": 20,
         "starter": false,
-        "injuryStatus": "DOUBTFUL",
+        "injuryStatus": "OUT",
         "appliedTotal": 9.7
       },
       {
@@ -2976,7 +2976,7 @@
         "proTeam": "SF",
         "lineupSlotId": 4,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "OUT",
         "appliedTotal": 0
       },
       {
@@ -3320,7 +3320,7 @@
         "proTeam": "ARI",
         "lineupSlotId": 6,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 4.2
       },
       {
@@ -3390,8 +3390,8 @@
         "name": "Kyren Williams",
         "pos": "RB",
         "proTeam": "LAR",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 23,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 10.6
       },
@@ -3400,8 +3400,8 @@
         "name": "DJ Moore",
         "pos": "WR",
         "proTeam": "BUF",
-        "lineupSlotId": 4,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "OUT",
         "appliedTotal": 14.0
       },
@@ -3470,7 +3470,7 @@
         "name": "Denzel Boston",
         "pos": "WR",
         "proTeam": "CLE",
-        "lineupSlotId": 23,
+        "lineupSlotId": 4,
         "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 18.9
@@ -3490,8 +3490,8 @@
         "name": "Carnell Tate",
         "pos": "WR",
         "proTeam": "TEN",
-        "lineupSlotId": 4,
-        "starter": true,
+        "lineupSlotId": 20,
+        "starter": false,
         "injuryStatus": "OUT",
         "appliedTotal": 0
       },
@@ -3510,8 +3510,8 @@
         "name": "Keenan Allen",
         "pos": "WR",
         "proTeam": "SF",
-        "lineupSlotId": 20,
-        "starter": false,
+        "lineupSlotId": 4,
+        "starter": true,
         "injuryStatus": "ACTIVE",
         "appliedTotal": 14.9
       },
@@ -3776,7 +3776,7 @@
         "proTeam": "SEA",
         "lineupSlotId": 2,
         "starter": true,
-        "injuryStatus": "QUESTIONABLE",
+        "injuryStatus": "ACTIVE",
         "appliedTotal": 0
       },
       {
